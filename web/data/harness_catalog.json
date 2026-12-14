@@ -1,0 +1,327 @@
+{
+  "generated_utc": "2026-12-13T20:00:22Z",
+  "base_layers": [
+    {
+      "id": "copernicus_glo90",
+      "name": "Copernicus DEM GLO-90 (Pan-India)",
+      "resolution": "90 m (3 arcsec COG)",
+      "coverage": "100% India (422 tiles, 1\u00b0\u00d71\u00b0)",
+      "local_path": "~/hydrodata/raw/dem_copernicus_glo90",
+      "symlink": "main/base/dem_copernicus_glo90",
+      "size_mb": 1808.6,
+      "status": "ready"
+    },
+    {
+      "id": "copernicus_glo30",
+      "name": "Copernicus DEM GLO-30 (Corridor Pack + On-Demand)",
+      "resolution": "30 m (1 arcsec COG)",
+      "coverage": "Western Ghats / Mumbai\u2013Pune (18 local; 422 S3 tiles available)",
+      "local_path": "~/hydrodata/raw/dem_copernicus_glo30",
+      "symlink": "main/base/dem_copernicus_glo30",
+      "size_mb": 598.4,
+      "status": "ready"
+    },
+    {
+      "id": "terrarium_z7",
+      "name": "AWS Terrarium DEM Tiles (z7)",
+      "resolution": "~1.2 km web tiles",
+      "coverage": "Pan-India (143 tiles)",
+      "local_path": "~/projects/TeraIndia/main/base/dem_terrarium_z7",
+      "symlink": "main/base/dem_terrarium_z7",
+      "size_mb": 9.9,
+      "status": "ready"
+    },
+    {
+      "id": "osm_spine",
+      "name": "OSM India Built-Environment Spine",
+      "resolution": "Vector Parquet (single-pass extract)",
+      "coverage": "106,768 rail ways \u00b7 162,612 NH/trunk \u00b7 17,138 substations \u00b7 91,923 waterways \u00b7 10,430 quarries \u00b7 1,288 forests/reserves",
+      "local_path": "~/hydrodata/derived/osm_spine",
+      "symlink": "main/base/osm_spine",
+      "size_mb": 15.6,
+      "status": "ready"
+    },
+    {
+      "id": "imd_rain_temp",
+      "name": "IMD Gridded Rainfall (0.25\u00b0) & Temperature (1.0\u00b0)",
+      "resolution": "Daily 1901\u20132025 (rain), 1951\u20132025 (temp)",
+      "coverage": "All-India gridded NetCDF",
+      "local_path": "~/hydrodata/raw/{imd_rain,imd_temp}",
+      "symlink": "main/base/{imd_rain,imd_temp}",
+      "size_mb": 3233.9,
+      "status": "ready"
+    },
+    {
+      "id": "datameet_maps",
+      "name": "DataMeet Administrative Boundaries",
+      "resolution": "641 Census Districts + 36 States",
+      "coverage": "Pan-India vector",
+      "local_path": "~/hydrodata/raw/datameet_maps",
+      "symlink": "main/base/datameet_maps",
+      "size_mb": 637.3,
+      "status": "ready"
+    }
+  ],
+  "osm_spine": {
+    "source_pbf": "./data/hydrodata/raw/osm/india-261115.osm.pbf",
+    "pbf_bytes": 1715493476,
+    "extracted_utc": "2026-12-13T18:53:03Z",
+    "extract_seconds": 114.0,
+    "filtered_objects": 14678890,
+    "layers": {
+      "rail_corridors": {
+        "count": 106768,
+        "parquet": "./data/hydrodata/derived/osm_spine/rail_corridors.parquet",
+        "bytes": 7378580,
+        "total_length_km": 139454.7
+      },
+      "nh_trunk_corridors": {
+        "count": 162612,
+        "parquet": "./data/hydrodata/derived/osm_spine/nh_trunk_corridors.parquet",
+        "bytes": 4916313,
+        "total_length_km": 197325.5
+      },
+      "power_substations": {
+        "count": 17138,
+        "parquet": "./data/hydrodata/derived/osm_spine/power_substations.parquet",
+        "bytes": 583934
+      },
+      "waterways_major": {
+        "count": 91923,
+        "parquet": "./data/hydrodata/derived/osm_spine/waterways_major.parquet",
+        "bytes": 3115300,
+        "total_length_km": 495370.4
+      },
+      "quarries": {
+        "count": 10430,
+        "parquet": "./data/hydrodata/derived/osm_spine/quarries.parquet",
+        "bytes": 294440
+      },
+      "protected_forests": {
+        "count": 1288,
+        "parquet": "./data/hydrodata/derived/osm_spine/protected_forests.parquet",
+        "bytes": 56366
+      }
+    },
+    "deccan_basalt_quarries": 1703,
+    "mumbai_pune_substations": 305
+  },
+  "dem_index_summary": {
+    "glo90_tiles": 422,
+    "glo30_local_tiles": 18,
+    "glo30_available_india_tiles": 422,
+    "grid_4km": {
+      "path": "./data/india_dem_4km.json",
+      "rows": 790,
+      "cols": 740,
+      "valid_cells": 261000,
+      "min_elev_m": -4,
+      "max_elev_m": 7972,
+      "size_bytes": 1559242
+    }
+  },
+  "projects": [
+    {
+      "id": "india-rail-sim",
+      "layer": "Transport & Mobility",
+      "title": "IndiaRailSim",
+      "status": "live \u00b7 GitHub Day 14",
+      "url": "https://india-rail-sim.aih2o.workers.dev/",
+      "path": "~/projects/TeraIndia/main/themes/rail/",
+      "uses_layers": [
+        "datameet_maps",
+        "osm_spine (rail_corridors)",
+        "copernicus_glo90 (grade/tunnels)"
+      ],
+      "notes": "8,986 stations, 9,999 trains; future pipe/basalt-ERW freight RoW backbone."
+    },
+    {
+      "id": "mumbai-rail-sim",
+      "layer": "Transport & Mobility",
+      "title": "MumbaiRailSim",
+      "status": "published \u00b7 GitHub Pages",
+      "url": "https://sanh2o.github.io/mumbai-rail-sim/",
+      "path": "~/projects/MumbaiRailSim/",
+      "uses_layers": [
+        "copernicus_glo30 (Mumbai basin)",
+        "osm_spine (rail, forests)"
+      ],
+      "notes": "6 suburban corridors; urban transit counterfactual precedent (Aarey / Mithi)."
+    },
+    {
+      "id": "indiabus",
+      "layer": "Transport & Mobility",
+      "title": "IndiaBusAtlas",
+      "status": "live \u00b7 Cloudflare Worker",
+      "url": "https://indiabus.aih2o.workers.dev/",
+      "path": "~/projects/TeraIndia/main/themes/bus/",
+      "uses_layers": [
+        "terrarium_z7 (143 tiles)",
+        "datameet_maps",
+        "copernicus_glo90"
+      ],
+      "notes": "68,066 GTFS routes across 26 states; 8,497 DEM hill routes."
+    },
+    {
+      "id": "mahabus",
+      "layer": "Transport & Mobility",
+      "title": "MahaBus",
+      "status": "live \u00b7 GitHub Day 12",
+      "url": "https://mahabus.aih2o.workers.dev/",
+      "path": "~/projects/TeraIndia/main/themes/bus/states/maharashtra/",
+      "uses_layers": [
+        "copernicus_glo30 (Western Ghats)",
+        "terrarium_z7"
+      ],
+      "notes": "3,884 MH routes, 717 Ghat routes, 18 solar/swap hubs."
+    },
+    {
+      "id": "ferry",
+      "layer": "Transport & Mobility",
+      "title": "Maharashtra Hydrofoil Ferry",
+      "status": "video complete",
+      "url": null,
+      "path": "~/projects/TeraIndia/main/themes/ferry/",
+      "uses_layers": [
+        "osm_spine (waterways)",
+        "copernicus_glo30 (coastline)"
+      ],
+      "notes": "Marathi explainer on electric hydrofoils along Konkan/Mumbai waterways."
+    },
+    {
+      "id": "monsoon-water",
+      "layer": "Water & Climate",
+      "title": "IndiaMonsoonWater",
+      "status": "staged \u00b7 GitHub ready",
+      "url": null,
+      "path": "~/projects/TeraIndia/main/themes/monsoon-water/",
+      "uses_layers": [
+        "imd_rain_temp",
+        "datameet_maps"
+      ],
+      "notes": "641-district monsoon whiplash (1901\u20132025) + 365-day storage simulator."
+    },
+    {
+      "id": "india-water-sim",
+      "layer": "Water & Climate",
+      "title": "IndiaWaterSim",
+      "status": "paused (HydroSHEDS 403)",
+      "url": null,
+      "path": "~/projects/IndiaWaterSim/",
+      "uses_layers": [
+        "copernicus_glo90 (unblocks DEM!)",
+        "osm_spine (waterways)",
+        "imd_rain_temp"
+      ],
+      "notes": "Copernicus GLO-90 + OSM hydro-burning unblocks sub-basin delineation."
+    },
+    {
+      "id": "india-earth-atlas",
+      "layer": "Water & Climate",
+      "title": "IndiaEarthAtlas",
+      "status": "live (tailnet P4 active)",
+      "url": null,
+      "path": "~/projects/IndiaEarthAtlas/",
+      "uses_layers": [
+        "imd_rain_temp",
+        "copernicus_glo30 (P2/P6)",
+        "osm_spine"
+      ],
+      "notes": "P1\u2013P8 open hydromet archive, P2 MahaRain circle drought, P6 Western Ghats landslides."
+    },
+    {
+      "id": "drought-interp-lab",
+      "layer": "Water & Climate",
+      "title": "DroughtInterpLab",
+      "status": "live \u00b7 Cloudflare + GitHub Pages",
+      "url": "https://drought-interp-lab.aih2o.workers.dev/",
+      "path": "~/projects/DroughtInterpLab/",
+      "uses_layers": [
+        "Spatial CV & conformal UQ benchmark"
+      ],
+      "notes": "Proved gauge density (+500 COOP) beats ML complexity; feeds P2 & IndiaWaterSim."
+    },
+    {
+      "id": "heat-grid",
+      "layer": "Energy & Agriculture",
+      "title": "IndiaHeatGrid",
+      "status": "seeded (Stage 00)",
+      "url": null,
+      "path": "~/projects/TeraIndia/main/themes/heat-grid/",
+      "uses_layers": [
+        "imd_rain_temp",
+        "osm_spine (power_substations)",
+        "datameet_maps"
+      ],
+      "notes": "Wet-bulb stress vs. peak cooling demand & substation grid vulnerability."
+    },
+    {
+      "id": "solar-agri",
+      "layer": "Energy & Agriculture",
+      "title": "IndiaSolarAgri",
+      "status": "seeded (Stage 00)",
+      "url": null,
+      "path": "~/projects/TeraIndia/main/themes/solar-agri/",
+      "uses_layers": [
+        "osm_spine (power_substations)",
+        "copernicus_glo90 (pumping head)"
+      ],
+      "notes": "PM-KUSUM daytime solar pump shifting across 641 districts."
+    },
+    {
+      "id": "agri-ceiling",
+      "layer": "Energy & Agriculture",
+      "title": "IndiaAgriCeiling",
+      "status": "seeded (Stage 00)",
+      "url": null,
+      "path": "~/projects/TeraIndia/main/themes/agri-ceiling/",
+      "uses_layers": [
+        "imd_rain_temp",
+        "osm_spine (quarries for Deccan ERW)",
+        "datameet_maps"
+      ],
+      "notes": "641-district 7-layer crop yield ceiling waterfall; natural base for basalt ERW."
+    },
+    {
+      "id": "sandbox-ghats-tunnel",
+      "layer": "Counterfactual Sandboxes",
+      "title": "Western Ghats 20 km Tunnel Sandbox",
+      "status": "live in IndiaGeoHarness",
+      "url": "https://india-geo-harness.aih2o.workers.dev/#transects",
+      "path": "~/projects/IndiaGeoHarness/",
+      "uses_layers": [
+        "copernicus_glo30",
+        "osm_spine (waterways, forests, substations)"
+      ],
+      "notes": "Quantifies Konkan-to-Deccan gravity vs. 600 m lift pumping kWh/m^3 vs. SWRO."
+    },
+    {
+      "id": "sandbox-desal-pipe",
+      "layer": "Counterfactual Sandboxes",
+      "title": "Desalination + Inland Trunk Pipe Lab",
+      "status": "live in IndiaGeoHarness",
+      "url": "https://india-geo-harness.aih2o.workers.dev/#transects",
+      "path": "~/projects/IndiaGeoHarness/",
+      "uses_layers": [
+        "copernicus_glo30",
+        "copernicus_glo90",
+        "osm_spine (rail/NH RoW)"
+      ],
+      "notes": "Compares SWRO (~3.0 kWh/m^3) + coastal-to-Deccan RoW pipe lift & friction."
+    },
+    {
+      "id": "sandbox-kutch-rajasthan-reverse-river",
+      "layer": "Counterfactual Sandboxes",
+      "title": "Kutch-Rajasthan Reverse River & Desalination Study",
+      "status": "live in IndiaGeoHarness",
+      "url": "https://india-geo-harness.aih2o.workers.dev/reverse-river/",
+      "path": "~/projects/IndiaGeoHarness/",
+      "uses_layers": [
+        "copernicus_glo90",
+        "osm_spine (rail/NH/substations/quarries)",
+        "imd_rain_temp"
+      ],
+      "notes": "Models 80%-cheaper SWRO/CCRO + Kutch solar + 4 low-head GJ->RJ reverse river spines + industry/urban viability."
+    }
+  ]
+}

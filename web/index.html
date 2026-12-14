@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IndiaGeoHarness · Pan-India DEM, OSM Spine &amp; Infrastructure Counterfactuals</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="vendor/d3.v7.min.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap">
+      <div class="masthead-top">
+        <div>
+          <div class="kicker">IndiaGeoHarness · Non-Destructive Base-Layer Spine</div>
+          <h1>Pan-India DEM, OSM Corridor Spine &amp; Counterfactual Twin</h1>
+          <p class="subtitle">
+            Unified open geospatial foundation — 100% India Copernicus GLO-90 (90 m), Western Ghats GLO-30 (30 m),
+            single-pass OSM built-environment Parquet spine, IMD climate grids, and DataMeet districts — linked
+            without disturbing published or scheduled projects.
+          </p>
+        </div>
+        <div class="mono" style="font-size:12px;color:#9CC7C4">
+          Copernicus DEM + OSM India + IMD
+        </div>
+      </div>
+      <nav class="tabs" aria-label="Primary views">
+        <button class="tab-btn active" data-tab="transects">DEM &amp; Tunnel/Pipe Lab</button>
+        <button class="tab-btn" data-tab="reverse-river">Kutch&ndash;Rajasthan Reverse River</button>
+        <a class="tab-btn" href="reverse-river/" style="text-decoration:none;border-color:rgba(156,199,196,0.55)">Dedicated Kutch&ndash;RJ Dashboard &rarr;</a>
+        <button class="tab-btn" data-tab="layers">Base Layers &amp; OSM Spine</button>
+        <button class="tab-btn" data-tab="architecture">Project Architecture Map</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="kpi-strip" id="kpi-strip"></section>
+
+    <section id="tab-transects" class="panel active">
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <h2>Interactive Pan-India DEM &amp; Engineering Transect Sandbox</h2>
+            <p class="lead">
+              Hover anywhere on the Copernicus GLO-90 elevation raster to inspect elevation. Click any two points
+              (A then B) or pick a preset counterfactual below to compute straight-line tunnel overburden and pumping kWh/m&#179;.
+            </p>
+          </div>
+          <button class="pill" id="btn-reset-ab" type="button">Reset Click A/B</button>
+        </div>
+        <div class="pill-bar" id="preset-pills"></div>
+        <div class="grid-2">
+          <div class="map-box">
+            <canvas id="dem-canvas" width="740" height="790"></canvas>
+            <svg id="map-overlay" viewBox="0 0 740 790" preserveAspectRatio="none"></svg>
+            <div class="readout-bar">
+              <span id="hover-readout">Hover map for Copernicus elevation</span>
+              <span id="ab-readout">Click A &rarr; B on map for custom transect</span>
+            </div>
+          </div>
+          <div>
+            <h3 id="tr-title" style="margin:0 0 4px;font:600 19px var(--serif)"></h3>
+            <p id="tr-sub" style="margin:0 0 10px;font-size:13px;color:var(--ink-2)"></p>
+            <div class="stats-row" id="tr-stats"></div>
+            <div style="background:var(--alt);border:1px solid var(--line);border-radius:10px;padding:10px">
+              <svg id="profile-svg" viewBox="0 0 560 280" style="width:100%;height:auto;display:block"></svg>
+            </div>
+            <div class="callout" id="tr-note"></div>
+            <div class="callout warn" style="margin-top:8px">
+              <strong>Physics benchmark:</strong> Coastal Seawater Reverse Osmosis (SWRO) uses ~<strong>2.8&ndash;3.5 kWh/m&#179;</strong>.
+              Lifting low-elevation water 600 m up the Western Ghats escarpment already burns <strong>~2.1&ndash;2.5 kWh/m&#179;</strong>
+              in pure gravitational potential energy alone (at 78% pump efficiency), before tunnel/pipe capex or friction.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tab-reverse-river" class="panel">
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <h2>1. Desalination Thermodynamics, Energy &amp; Breakthrough Waterfall</h2>
+            <p class="lead">
+              Gulf of Kutch seawater (39 g/L, 28&deg;C) sets a strict thermodynamic floor of <strong id="rr-thermo-min">1.194 kWh/m&#179;</strong>.
+              Select a scenario to inspect how energy, CAPEX, water-buffer flexibility &amp; ZLD brine mining drive ~84% total cost reduction.
+            </p>
+          </div>
+          <a class="pill active" href="reverse-river/" style="text-decoration:none">Open Full Standalone Simulator &rarr;</a>
+        </div>
+        <div class="pill-bar" id="rr-scen-pills"></div>
+        <div class="stats-row" id="rr-scen-stats"></div>
+        <div class="grid-2">
+          <div class="chart-box">
+            <div class="chart-title">Coastal LCOW Waterfall Across Scenarios (INR/m&#179;)</div>
+            <svg id="rr-lcow-svg" viewBox="0 0 560 260" style="width:100%;height:auto;display:block"></svg>
+          </div>
+          <div style="overflow-x:auto">
+            <table id="rr-breakthrough-table">
+              <thead>
+                <tr><th>Engineering Breakthrough</th><th>TRL &amp; Ceiling</th><th>Cost Lever</th></tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <h2>2. Kutch&ndash;Rajasthan 4-Branch Copernicus GLO-90 &amp; RoW Corridor Explorer</h2>
+            <p class="lead">
+              Valley/RoW-routed spines sampled on 90 m Copernicus GLO-90 + <code class="mono">osm_spine</code> rail/NH/substation corridors + 1996&ndash;2025 IMD PET deficit.
+            </p>
+          </div>
+        </div>
+        <div class="pill-bar" id="rr-corr-pills"></div>
+        <div class="stats-row" id="rr-corr-stats"></div>
+        <div class="grid-2">
+          <div class="chart-box">
+            <div class="chart-title">Elevation Profile (m ASL) &amp; Corridor Milestones</div>
+            <svg id="rr-elev-svg" viewBox="0 0 560 250" style="width:100%;height:auto;display:block"></svg>
+          </div>
+          <div class="chart-box">
+            <div class="chart-title">Delivered Cost vs. Distance (INR/m&#179;) &amp; Pipe Diameter Sensitivity</div>
+            <svg id="rr-dist-svg" viewBox="0 0 560 250" style="width:100%;height:auto;display:block"></svg>
+          </div>
+        </div>
+        <div class="callout" id="rr-corr-callout"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <h2>3. Industry Affordability &amp; Value-Density Matrix</h2>
+            <p class="lead">
+              Water cost as % of product value at each delivery node under the active desalination scenario. Highlights why industry &amp; CEA thrive while open-field staples fail direct desal physics.
+            </p>
+          </div>
+        </div>
+        <div class="pill-bar" id="rr-node-pills"></div>
+        <div style="overflow-x:auto">
+          <table id="rr-industry-table">
+            <thead>
+              <tr><th>Industry / Use Case</th><th>Net Makeup</th><th>Value Density</th><th>Delivered Share (%)</th><th>Max Viable (2%)</th><th>Target Nodes &amp; Synergy</th></tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <h2>4. Greenfield Cities, Quasi-Urban Hubs &amp; 2045 Regional Buildout</h2>
+            <p class="lead">
+              Closed-loop reuse (55&ndash;72%) slashes net freshwater makeup to 38&ndash;63 LPCD, leaves gravity return flows for peri-urban farming, and powers 20M residents + 1,600 MLD industry on a small fraction of Khavda Solar Park.
+            </p>
+          </div>
+        </div>
+        <div class="stats-row" id="rr-agg-stats"></div>
+        <div class="proj-grid" id="rr-urban-cards"></div>
+      </div>
+    </section>
+
+    <section id="tab-layers" class="panel">
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <h2>Shared Base Layers (Zero-Duplication Symlinks)</h2>
+            <p class="lead">Bulk open datasets live under <code class="mono">~/hydrodata/</code> (excluded from Drive backup) and are symlinked into <code class="mono">IndiaGeoHarness/main/base/</code>.</p>
+          </div>
+        </div>
+        <div style="overflow-x:auto">
+          <table id="layers-table">
+            <thead>
+              <tr><th>Layer</th><th>Resolution</th><th>Coverage &amp; Counts</th><th>Local Path &amp; Symlink</th><th>Size (MB)</th><th>Status</th></tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <h2>OSM India Built-Environment Spine &amp; Python CLI</h2>
+            <p class="lead">Single-pass extraction from <code class="mono">india-261115.osm.pbf</code> into clean Parquet tables for RoW routing, basalt ERW quarries, substations, and hydro DEM burning.</p>
+          </div>
+        </div>
+        <div class="stats-row" id="osm-stats"></div>
+        <pre class="code"># Sample local 30m GLO-30 (Western Ghats/Mumbai) or 90m GLO-90 anywhere in India:
+~/projects/IndiaGeoHarness/main/.venv/bin/python -m geoharness sample 19.15 72.88
+~/projects/IndiaGeoHarness/main/.venv/bin/python -m geoharness transect 18.92 73.32 18.88 73.56
+# Fetch additional 30m Copernicus GLO-30 tiles on demand (e.g. Narmada / Himalaya):
+~/projects/IndiaGeoHarness/main/.venv/bin/python -m geoharness fetch-dem 21.5 73.0 22.5 74.0</pre>
+      </div>
+    </section>
+
+    <section id="tab-architecture" class="panel">
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <h2>India Digital Twin Layer Stack (Non-Destructive Directory)</h2>
+            <p class="lead">Every existing published Worker, GitHub Pages site, and scheduled repository remains in place; IndiaGeoHarness connects them across a common physical &amp; vector spine.</p>
+          </div>
+        </div>
+        <div id="arch-container"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    IndiaGeoHarness · Copernicus DEM GLO-90/GLO-30 (ESA) · OpenStreetMap India Extract · IMD Gridded Climate · DataMeet India Maps
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

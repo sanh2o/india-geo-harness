@@ -1,0 +1,4729 @@
+{
+  "title": "Kutch-Rajasthan Reverse River & Desalination Physics Study",
+  "desalination": {
+    "fx_inr_per_usd": 85.0,
+    "thermodynamics": {
+      "salinity_g_l": 39.0,
+      "recovery": 0.5,
+      "temp_c": 28.0,
+      "osmotic_pressure_mpa": 3.1,
+      "thermo_min_kwh_m3": 1.194,
+      "practical_engineered_floor_kwh_m3": 1.647,
+      "open_ocean_ref_35gl_kwh_m3": 1.061,
+      "kutch_salinity_penalty_pct": 12.5
+    },
+    "scenarios": {
+      "baseline_2026": {
+        "id": "baseline_2026",
+        "label": "2026 Baseline (Grid SWRO)",
+        "year": 2026,
+        "sec_kwh_m3": 3.1,
+        "energy_tariff_inr_kwh": 5.5,
+        "capacity_factor": 0.9,
+        "capex_usd_per_m3d": 1150.0,
+        "wacc": 0.09,
+        "life_yr": 25,
+        "om_chem_usd_m3": 0.18,
+        "brine_net_inr_m3": 1.5,
+        "water_storage_hours": 4,
+        "notes": "Conventional coastal SWRO on commercial grid tariff, 90% baseload, ocean brine outfall.",
+        "capex_inr_m3": 30.29,
+        "energy_inr_m3": 17.05,
+        "om_chem_inr_m3": 15.3,
+        "gross_coastal_inr_m3": 62.64,
+        "total_coastal_inr_m3": 64.14,
+        "total_coastal_usd_m3": 0.755,
+        "pct_reduction_vs_baseline": 0.0,
+        "ratio_to_thermo_floor": 2.6
+      },
+      "solar_flex_2032": {
+        "id": "solar_flex_2032",
+        "label": "2032 Solar-Flex Hybrid",
+        "year": 2032,
+        "sec_kwh_m3": 2.45,
+        "energy_tariff_inr_kwh": 2.4,
+        "capacity_factor": 0.72,
+        "capex_usd_per_m3d": 780.0,
+        "wacc": 0.075,
+        "life_yr": 25,
+        "om_chem_usd_m3": 0.11,
+        "brine_net_inr_m3": -2.5,
+        "water_storage_hours": 18,
+        "notes": "Kutch captive solar+wind flex power + CCRO membranes + saltworks/Br2 brine credit.",
+        "capex_inr_m3": 22.63,
+        "energy_inr_m3": 5.88,
+        "om_chem_inr_m3": 9.35,
+        "gross_coastal_inr_m3": 37.86,
+        "total_coastal_inr_m3": 35.36,
+        "total_coastal_usd_m3": 0.416,
+        "pct_reduction_vs_baseline": 44.9,
+        "ratio_to_thermo_floor": 2.05
+      },
+      "breakthrough_2040": {
+        "id": "breakthrough_2040",
+        "label": "2040 Modular CCRO + ZLD Brine",
+        "year": 2040,
+        "sec_kwh_m3": 1.85,
+        "energy_tariff_inr_kwh": 1.5,
+        "capacity_factor": 0.62,
+        "capex_usd_per_m3d": 450.0,
+        "wacc": 0.065,
+        "life_yr": 28,
+        "om_chem_usd_m3": 0.06,
+        "brine_net_inr_m3": -4.5,
+        "water_storage_hours": 36,
+        "notes": "High-permeability batch/CCRO + factory-modular skids + chlor-alkali/Mg(OH)2 brine valorization.",
+        "capex_inr_m3": 13.26,
+        "energy_inr_m3": 2.78,
+        "om_chem_inr_m3": 5.1,
+        "gross_coastal_inr_m3": 21.14,
+        "total_coastal_inr_m3": 16.64,
+        "total_coastal_usd_m3": 0.196,
+        "pct_reduction_vs_baseline": 74.1,
+        "ratio_to_thermo_floor": 1.55
+      },
+      "limit_80pct_2045": {
+        "id": "limit_80pct_2045",
+        "label": "2045 Ultra-Low (~84% Reduction)",
+        "year": 2045,
+        "sec_kwh_m3": 1.65,
+        "energy_tariff_inr_kwh": 1.15,
+        "capacity_factor": 0.58,
+        "capex_usd_per_m3d": 340.0,
+        "wacc": 0.06,
+        "life_yr": 30,
+        "om_chem_usd_m3": 0.045,
+        "brine_net_inr_m3": -5.5,
+        "water_storage_hours": 48,
+        "notes": "Near-practical thermodynamic floor + curtailed DC solar + full Kutch mineral brine mining.",
+        "capex_inr_m3": 9.92,
+        "energy_inr_m3": 1.9,
+        "om_chem_inr_m3": 3.82,
+        "gross_coastal_inr_m3": 15.64,
+        "total_coastal_inr_m3": 10.14,
+        "total_coastal_usd_m3": 0.119,
+        "pct_reduction_vs_baseline": 84.2,
+        "ratio_to_thermo_floor": 1.38
+      }
+    },
+    "breakthrough_roadmap": [
+      {
+        "id": "batch_ccro_membranes",
+        "title": "Batch / Closed-Circuit RO + Antifouling Membranes",
+        "trl": "TRL 7-8 (scaling)",
+        "bottleneck": "Kutch high turbidity/salinity (39 g/L) causes fouling & concentration polarization.",
+        "physics_ceiling": "1.65-1.85 kWh/m^3 practical (vs 1.19 kWh/m^3 thermo min at 39 g/L)",
+        "cost_lever_inr_m3": "-8 to -12 INR/m^3 (energy + chem/replacement)"
+      },
+      {
+        "id": "solar_water_buffer",
+        "title": "Direct-DC Daytime Solar + Water-as-Battery Buffering",
+        "trl": "TRL 8-9 (deployment)",
+        "bottleneck": "24x7 grid tariffs (5.5 INR/kWh) or 8-hr BESS add huge cost; variable RO hurts membranes.",
+        "physics_ceiling": "1.15-1.50 INR/kWh captive Kutch PV; 24-48 hr terminal reservoirs replace BESS.",
+        "cost_lever_inr_m3": "-12 to -15 INR/m^3 (tariff cut despite 58-72% CF)"
+      },
+      {
+        "id": "modular_gigascale",
+        "title": "Factory-Built Modular Desal Skids & Low-WACC Infra",
+        "trl": "TRL 6-7 (industrialization)",
+        "bottleneck": "Bespoke concrete civil plants take 4-5 yrs and $1,150/(m^3/d) CAPEX.",
+        "physics_ceiling": "Standardized containerized 50-100 MLD trains cut CAPEX toward $340-450/(m^3/d).",
+        "cost_lever_inr_m3": "-15 to -20 INR/m^3 (annualized CAPEX)"
+      },
+      {
+        "id": "brine_valorization",
+        "title": "Gulf of Kutch ZLD Brine Mining (Salt, Mg, Br2, Chlor-Alkali)",
+        "trl": "TRL 6-8 (regional cluster)",
+        "bottleneck": "Shallow Gulf of Kutch has limited tidal flushing for gigascale brine outfall.",
+        "physics_ceiling": "Gujarat already supplies >80% of India salt; solar ponds + Mg(OH)2/NaOH/Cl2 turn waste to revenue.",
+        "cost_lever_inr_m3": "-4 to -7 INR/m^3 net credit"
+      },
+      {
+        "id": "row_large_bore_conveyance",
+        "title": "Large-Bore (4-5 m) Buried Conduits in NH/Rail RoW",
+        "trl": "TRL 9 (civil execution)",
+        "bottleneck": "Open canals lose ~27,000 m^3/km/yr to 1.8 m/yr Thar PET; small pipes suffer 1/D^5 friction.",
+        "physics_ceiling": "Pressurized 5 m trunk at 1.3 m/s loses <23 m head / 100 km (0.08 kWh/m^3/100 km).",
+        "cost_lever_inr_m3": "Enables 200-400 km transport for +6 to +11 INR/m^3 all-in"
+      },
+      {
+        "id": "closed_loop_reuse",
+        "title": "75-85% Urban & Industrial Closed-Loop Recycling",
+        "trl": "TRL 8-9 (NEWater/ZLD)",
+        "bottleneck": "Single-pass water use requires 3x more coastal desal CAPEX and inland pumping.",
+        "physics_ceiling": "Cuts net fresh coastal makeup to 35-45 LPCD domestic + 15-20% industrial makeup.",
+        "cost_lever_inr_m3": "Divides effective system CAPEX per m^3 of economic output by 3x-4x"
+      }
+    ]
+  },
+  "corridors": {
+    "kutch_khavda_anchor": {
+      "id": "kutch_khavda_anchor",
+      "name": "Mundra -> Kandla -> Bhachau -> Khavda RE Park",
+      "subtitle": "Coastal GW-scale Solar + Green Hydrogen Anchor (Gujarat)",
+      "role": "Immediate first-wave industrial & Green H2 anchor beside 30 GW Khavda RE park + saltworks brine sink.",
+      "total_km": 175.6,
+      "sources": [
+        "Copernicus_GLO90"
+      ],
+      "start_elev_m": 8.8,
+      "end_elev_m": 17.2,
+      "max_elev_m": 50.5,
+      "static_lift_m": 41.7,
+      "design_diam_m": 4.0,
+      "design_flow_m3_s": 16.0,
+      "design_flow_mld": 1382.4,
+      "tunnel_share": 0.05,
+      "milestones": [
+        {
+          "name": "Mundra Desal",
+          "dist_km": 0.0,
+          "elev_m": 8.8
+        },
+        {
+          "name": "Kandla Port",
+          "dist_km": 55.8,
+          "elev_m": 6.3
+        },
+        {
+          "name": "Bhachau Hub",
+          "dist_km": 87.6,
+          "elev_m": 41.4
+        },
+        {
+          "name": "Khavda 30 GW RE",
+          "dist_km": 175.6,
+          "elev_m": 17.2
+        }
+      ],
+      "diameter_sweep": [
+        {
+          "pipe_diam_m": 2.0,
+          "flow_m3_s": 5.0,
+          "flow_mld": 432.0,
+          "velocity_m_s": 1.59,
+          "friction_head_m": 158.7,
+          "static_lift_m": 41.7,
+          "pump_kwh_m3": 0.666,
+          "pump_opex_inr_m3": 1.0,
+          "pipe_capex_om_inr_m3": 15.75,
+          "total_conveyance_inr_m3": 16.75,
+          "capex_cr_inr": 2569.0
+        },
+        {
+          "pipe_diam_m": 3.0,
+          "flow_m3_s": 10.0,
+          "flow_mld": 864.0,
+          "velocity_m_s": 1.41,
+          "friction_head_m": 83.6,
+          "static_lift_m": 41.7,
+          "pump_kwh_m3": 0.416,
+          "pump_opex_inr_m3": 0.62,
+          "pipe_capex_om_inr_m3": 13.61,
+          "total_conveyance_inr_m3": 14.24,
+          "capex_cr_inr": 4440.0
+        },
+        {
+          "pipe_diam_m": 4.0,
+          "flow_m3_s": 16.0,
+          "flow_mld": 1382.4,
+          "velocity_m_s": 1.27,
+          "friction_head_m": 50.8,
+          "static_lift_m": 41.7,
+          "pump_kwh_m3": 0.307,
+          "pump_opex_inr_m3": 0.46,
+          "pipe_capex_om_inr_m3": 12.55,
+          "total_conveyance_inr_m3": 13.01,
+          "capex_cr_inr": 6548.0
+        },
+        {
+          "pipe_diam_m": 5.0,
+          "flow_m3_s": 25.0,
+          "flow_mld": 2160.0,
+          "velocity_m_s": 1.27,
+          "friction_head_m": 40.6,
+          "static_lift_m": 41.7,
+          "pump_kwh_m3": 0.274,
+          "pump_opex_inr_m3": 0.41,
+          "pipe_capex_om_inr_m3": 10.85,
+          "total_conveyance_inr_m3": 11.26,
+          "capex_cr_inr": 8849.0
+        }
+      ],
+      "delivered_by_scenario": {
+        "baseline_2026": {
+          "coastal_desal_inr_m3": 64.14,
+          "pipe_capex_om_inr_m3": 12.55,
+          "pump_opex_inr_m3": 1.69,
+          "pump_kwh_m3": 0.307,
+          "total_system_kwh_m3": 3.41,
+          "delivered_inr_m3": 78.38,
+          "delivered_usd_m3": 0.922
+        },
+        "solar_flex_2032": {
+          "coastal_desal_inr_m3": 35.36,
+          "pipe_capex_om_inr_m3": 12.55,
+          "pump_opex_inr_m3": 0.74,
+          "pump_kwh_m3": 0.307,
+          "total_system_kwh_m3": 2.76,
+          "delivered_inr_m3": 48.64,
+          "delivered_usd_m3": 0.572
+        },
+        "breakthrough_2040": {
+          "coastal_desal_inr_m3": 16.64,
+          "pipe_capex_om_inr_m3": 12.55,
+          "pump_opex_inr_m3": 0.46,
+          "pump_kwh_m3": 0.307,
+          "total_system_kwh_m3": 2.16,
+          "delivered_inr_m3": 29.65,
+          "delivered_usd_m3": 0.349
+        },
+        "limit_80pct_2045": {
+          "coastal_desal_inr_m3": 10.14,
+          "pipe_capex_om_inr_m3": 12.55,
+          "pump_opex_inr_m3": 0.35,
+          "pump_kwh_m3": 0.307,
+          "total_system_kwh_m3": 1.96,
+          "delivered_inr_m3": 23.04,
+          "delivered_usd_m3": 0.271
+        }
+      },
+      "distance_checkpoints": [
+        {
+          "dist_km": 50,
+          "max_elev_m": 14.4,
+          "baseline_2026": 68.08,
+          "solar_flex_2032": 39.09,
+          "breakthrough_2040": 20.31,
+          "limit_80pct_2045": 13.79
+        },
+        {
+          "dist_km": 100,
+          "max_elev_m": 50.5,
+          "baseline_2026": 72.58,
+          "solar_flex_2032": 43.07,
+          "breakthrough_2040": 24.14,
+          "limit_80pct_2045": 17.55
+        },
+        {
+          "dist_km": 150,
+          "max_elev_m": 50.5,
+          "baseline_2026": 76.41,
+          "solar_flex_2032": 46.76,
+          "breakthrough_2040": 27.78,
+          "limit_80pct_2045": 21.18
+        },
+        {
+          "dist_km": 175.6,
+          "max_elev_m": 50.5,
+          "baseline_2026": 78.38,
+          "solar_flex_2032": 48.64,
+          "breakthrough_2040": 29.65,
+          "limit_80pct_2045": 23.04
+        }
+      ],
+      "osm_proximity_15km": {
+        "rail_corridors": 554,
+        "nh_trunk_corridors": 337,
+        "power_substations": 80,
+        "waterways_major": 72,
+        "quarries": 13,
+        "protected_forests": 1
+      },
+      "open_canal_evap_mcm_yr": 4.74,
+      "open_canal_evap_pct_of_flow": 1.04,
+      "points": [
+        {
+          "dist_km": 0.0,
+          "lat": 22.83,
+          "lon": 69.72,
+          "elev_m": 8.8
+        },
+        {
+          "dist_km": 1.6,
+          "lat": 22.8357,
+          "lon": 69.7343,
+          "elev_m": 9.4
+        },
+        {
+          "dist_km": 3.19,
+          "lat": 22.8414,
+          "lon": 69.7486,
+          "elev_m": 11.8
+        },
+        {
+          "dist_km": 4.79,
+          "lat": 22.8471,
+          "lon": 69.7629,
+          "elev_m": 10.4
+        },
+        {
+          "dist_km": 6.38,
+          "lat": 22.8529,
+          "lon": 69.7771,
+          "elev_m": 8.2
+        },
+        {
+          "dist_km": 7.98,
+          "lat": 22.8586,
+          "lon": 69.7914,
+          "elev_m": 7.2
+        },
+        {
+          "dist_km": 9.57,
+          "lat": 22.8643,
+          "lon": 69.8057,
+          "elev_m": 7.8
+        },
+        {
+          "dist_km": 11.17,
+          "lat": 22.87,
+          "lon": 69.82,
+          "elev_m": 9.0
+        },
+        {
+          "dist_km": 12.76,
+          "lat": 22.8757,
+          "lon": 69.8343,
+          "elev_m": 9.0
+        },
+        {
+          "dist_km": 14.36,
+          "lat": 22.8814,
+          "lon": 69.8486,
+          "elev_m": 11.4
+        },
+        {
+          "dist_km": 15.95,
+          "lat": 22.8871,
+          "lon": 69.8629,
+          "elev_m": 8.5
+        },
+        {
+          "dist_km": 17.55,
+          "lat": 22.8929,
+          "lon": 69.8771,
+          "elev_m": 8.8
+        },
+        {
+          "dist_km": 19.14,
+          "lat": 22.8986,
+          "lon": 69.8914,
+          "elev_m": 5.2
+        },
+        {
+          "dist_km": 20.74,
+          "lat": 22.9043,
+          "lon": 69.9057,
+          "elev_m": 8.8
+        },
+        {
+          "dist_km": 22.33,
+          "lat": 22.91,
+          "lon": 69.92,
+          "elev_m": 9.9
+        },
+        {
+          "dist_km": 23.93,
+          "lat": 22.9157,
+          "lon": 69.9343,
+          "elev_m": 10.1
+        },
+        {
+          "dist_km": 25.52,
+          "lat": 22.9214,
+          "lon": 69.9486,
+          "elev_m": 10.7
+        },
+        {
+          "dist_km": 27.12,
+          "lat": 22.9271,
+          "lon": 69.9629,
+          "elev_m": 13.1
+        },
+        {
+          "dist_km": 28.71,
+          "lat": 22.9329,
+          "lon": 69.9771,
+          "elev_m": 12.9
+        },
+        {
+          "dist_km": 30.31,
+          "lat": 22.9386,
+          "lon": 69.9914,
+          "elev_m": 14.4
+        },
+        {
+          "dist_km": 31.9,
+          "lat": 22.9443,
+          "lon": 70.0057,
+          "elev_m": 13.6
+        },
+        {
+          "dist_km": 33.5,
+          "lat": 22.95,
+          "lon": 70.02,
+          "elev_m": 13.4
+        },
+        {
+          "dist_km": 35.09,
+          "lat": 22.9557,
+          "lon": 70.0343,
+          "elev_m": 12.1
+        },
+        {
+          "dist_km": 36.69,
+          "lat": 22.9614,
+          "lon": 70.0486,
+          "elev_m": 11.9
+        },
+        {
+          "dist_km": 38.28,
+          "lat": 22.9671,
+          "lon": 70.0629,
+          "elev_m": 5.2
+        },
+        {
+          "dist_km": 39.88,
+          "lat": 22.9729,
+          "lon": 70.0771,
+          "elev_m": 9.6
+        },
+        {
+          "dist_km": 41.47,
+          "lat": 22.9786,
+          "lon": 70.0914,
+          "elev_m": 5.8
+        },
+        {
+          "dist_km": 43.07,
+          "lat": 22.9843,
+          "lon": 70.1057,
+          "elev_m": 5.7
+        },
+        {
+          "dist_km": 44.66,
+          "lat": 22.99,
+          "lon": 70.12,
+          "elev_m": 3.0
+        },
+        {
+          "dist_km": 46.26,
+          "lat": 22.9957,
+          "lon": 70.1343,
+          "elev_m": 3.8
+        },
+        {
+          "dist_km": 47.85,
+          "lat": 23.0014,
+          "lon": 70.1486,
+          "elev_m": 3.5
+        },
+        {
+          "dist_km": 49.45,
+          "lat": 23.0071,
+          "lon": 70.1629,
+          "elev_m": 3.0
+        },
+        {
+          "dist_km": 51.04,
+          "lat": 23.0129,
+          "lon": 70.1771,
+          "elev_m": 3.9
+        },
+        {
+          "dist_km": 52.64,
+          "lat": 23.0186,
+          "lon": 70.1914,
+          "elev_m": 2.9
+        },
+        {
+          "dist_km": 54.23,
+          "lat": 23.0243,
+          "lon": 70.2057,
+          "elev_m": 3.3
+        },
+        {
+          "dist_km": 55.83,
+          "lat": 23.03,
+          "lon": 70.22,
+          "elev_m": 6.3
+        },
+        {
+          "dist_km": 56.73,
+          "lat": 23.0374,
+          "lon": 70.2237,
+          "elev_m": 0.0
+        },
+        {
+          "dist_km": 57.64,
+          "lat": 23.0449,
+          "lon": 70.2274,
+          "elev_m": 2.4
+        },
+        {
+          "dist_km": 58.55,
+          "lat": 23.0523,
+          "lon": 70.2311,
+          "elev_m": 2.6
+        },
+        {
+          "dist_km": 59.46,
+          "lat": 23.0597,
+          "lon": 70.2349,
+          "elev_m": 3.0
+        },
+        {
+          "dist_km": 60.37,
+          "lat": 23.0671,
+          "lon": 70.2386,
+          "elev_m": 2.9
+        },
+        {
+          "dist_km": 61.28,
+          "lat": 23.0746,
+          "lon": 70.2423,
+          "elev_m": 3.1
+        },
+        {
+          "dist_km": 62.19,
+          "lat": 23.082,
+          "lon": 70.246,
+          "elev_m": 3.1
+        },
+        {
+          "dist_km": 63.1,
+          "lat": 23.0894,
+          "lon": 70.2497,
+          "elev_m": 0.0
+        },
+        {
+          "dist_km": 64.01,
+          "lat": 23.0969,
+          "lon": 70.2534,
+          "elev_m": 3.1
+        },
+        {
+          "dist_km": 64.92,
+          "lat": 23.1043,
+          "lon": 70.2571,
+          "elev_m": 0.0
+        },
+        {
+          "dist_km": 65.83,
+          "lat": 23.1117,
+          "lon": 70.2609,
+          "elev_m": 3.0
+        },
+        {
+          "dist_km": 66.73,
+          "lat": 23.1191,
+          "lon": 70.2646,
+          "elev_m": 3.0
+        },
+        {
+          "dist_km": 67.64,
+          "lat": 23.1266,
+          "lon": 70.2683,
+          "elev_m": 2.8
+        },
+        {
+          "dist_km": 68.55,
+          "lat": 23.134,
+          "lon": 70.272,
+          "elev_m": 3.0
+        },
+        {
+          "dist_km": 69.46,
+          "lat": 23.1414,
+          "lon": 70.2757,
+          "elev_m": 2.8
+        },
+        {
+          "dist_km": 70.37,
+          "lat": 23.1489,
+          "lon": 70.2794,
+          "elev_m": 3.0
+        },
+        {
+          "dist_km": 71.28,
+          "lat": 23.1563,
+          "lon": 70.2831,
+          "elev_m": 3.0
+        },
+        {
+          "dist_km": 72.19,
+          "lat": 23.1637,
+          "lon": 70.2869,
+          "elev_m": 2.7
+        },
+        {
+          "dist_km": 73.1,
+          "lat": 23.1711,
+          "lon": 70.2906,
+          "elev_m": 2.9
+        },
+        {
+          "dist_km": 74.01,
+          "lat": 23.1786,
+          "lon": 70.2943,
+          "elev_m": 2.7
+        },
+        {
+          "dist_km": 74.92,
+          "lat": 23.186,
+          "lon": 70.298,
+          "elev_m": 2.5
+        },
+        {
+          "dist_km": 75.83,
+          "lat": 23.1934,
+          "lon": 70.3017,
+          "elev_m": 2.7
+        },
+        {
+          "dist_km": 76.73,
+          "lat": 23.2009,
+          "lon": 70.3054,
+          "elev_m": 3.2
+        },
+        {
+          "dist_km": 77.64,
+          "lat": 23.2083,
+          "lon": 70.3091,
+          "elev_m": 2.0
+        },
+        {
+          "dist_km": 78.55,
+          "lat": 23.2157,
+          "lon": 70.3129,
+          "elev_m": 2.8
+        },
+        {
+          "dist_km": 79.46,
+          "lat": 23.2231,
+          "lon": 70.3166,
+          "elev_m": 5.0
+        },
+        {
+          "dist_km": 80.37,
+          "lat": 23.2306,
+          "lon": 70.3203,
+          "elev_m": 5.3
+        },
+        {
+          "dist_km": 81.28,
+          "lat": 23.238,
+          "lon": 70.324,
+          "elev_m": 9.5
+        },
+        {
+          "dist_km": 82.19,
+          "lat": 23.2454,
+          "lon": 70.3277,
+          "elev_m": 10.5
+        },
+        {
+          "dist_km": 83.1,
+          "lat": 23.2529,
+          "lon": 70.3314,
+          "elev_m": 15.8
+        },
+        {
+          "dist_km": 84.01,
+          "lat": 23.2603,
+          "lon": 70.3351,
+          "elev_m": 17.7
+        },
+        {
+          "dist_km": 84.92,
+          "lat": 23.2677,
+          "lon": 70.3389,
+          "elev_m": 20.3
+        },
+        {
+          "dist_km": 85.83,
+          "lat": 23.2751,
+          "lon": 70.3426,
+          "elev_m": 25.7
+        },
+        {
+          "dist_km": 86.74,
+          "lat": 23.2826,
+          "lon": 70.3463,
+          "elev_m": 32.5
+        },
+        {
+          "dist_km": 87.64,
+          "lat": 23.29,
+          "lon": 70.35,
+          "elev_m": 41.4
+        },
+        {
+          "dist_km": 90.16,
+          "lat": 23.3057,
+          "lon": 70.3323,
+          "elev_m": 42.9
+        },
+        {
+          "dist_km": 92.67,
+          "lat": 23.3214,
+          "lon": 70.3146,
+          "elev_m": 50.5
+        },
+        {
+          "dist_km": 95.18,
+          "lat": 23.3371,
+          "lon": 70.2969,
+          "elev_m": 42.5
+        },
+        {
+          "dist_km": 97.69,
+          "lat": 23.3529,
+          "lon": 70.2791,
+          "elev_m": 30.6
+        },
+        {
+          "dist_km": 100.21,
+          "lat": 23.3686,
+          "lon": 70.2614,
+          "elev_m": 20.1
+        },
+        {
+          "dist_km": 102.72,
+          "lat": 23.3843,
+          "lon": 70.2437,
+          "elev_m": 13.1
+        },
+        {
+          "dist_km": 105.23,
+          "lat": 23.4,
+          "lon": 70.226,
+          "elev_m": 5.2
+        },
+        {
+          "dist_km": 107.74,
+          "lat": 23.4157,
+          "lon": 70.2083,
+          "elev_m": 4.2
+        },
+        {
+          "dist_km": 110.26,
+          "lat": 23.4314,
+          "lon": 70.1906,
+          "elev_m": 4.6
+        },
+        {
+          "dist_km": 112.77,
+          "lat": 23.4471,
+          "lon": 70.1729,
+          "elev_m": 9.0
+        },
+        {
+          "dist_km": 115.28,
+          "lat": 23.4629,
+          "lon": 70.1551,
+          "elev_m": 9.1
+        },
+        {
+          "dist_km": 117.79,
+          "lat": 23.4786,
+          "lon": 70.1374,
+          "elev_m": 7.4
+        },
+        {
+          "dist_km": 120.31,
+          "lat": 23.4943,
+          "lon": 70.1197,
+          "elev_m": 3.6
+        },
+        {
+          "dist_km": 122.82,
+          "lat": 23.51,
+          "lon": 70.102,
+          "elev_m": 1.5
+        },
+        {
+          "dist_km": 125.33,
+          "lat": 23.5257,
+          "lon": 70.0843,
+          "elev_m": 1.5
+        },
+        {
+          "dist_km": 127.85,
+          "lat": 23.5414,
+          "lon": 70.0666,
+          "elev_m": 3.8
+        },
+        {
+          "dist_km": 130.36,
+          "lat": 23.5571,
+          "lon": 70.0489,
+          "elev_m": 1.5
+        },
+        {
+          "dist_km": 132.87,
+          "lat": 23.5729,
+          "lon": 70.0311,
+          "elev_m": 1.5
+        },
+        {
+          "dist_km": 135.38,
+          "lat": 23.5886,
+          "lon": 70.0134,
+          "elev_m": 4.1
+        },
+        {
+          "dist_km": 137.9,
+          "lat": 23.6043,
+          "lon": 69.9957,
+          "elev_m": 1.5
+        },
+        {
+          "dist_km": 140.41,
+          "lat": 23.62,
+          "lon": 69.978,
+          "elev_m": 1.5
+        },
+        {
+          "dist_km": 142.92,
+          "lat": 23.6357,
+          "lon": 69.9603,
+          "elev_m": 1.5
+        },
+        {
+          "dist_km": 145.43,
+          "lat": 23.6514,
+          "lon": 69.9426,
+          "elev_m": 1.5
+        },
+        {
+          "dist_km": 147.95,
+          "lat": 23.6671,
+          "lon": 69.9249,
+          "elev_m": 1.5
+        },
+        {
+          "dist_km": 150.46,
+          "lat": 23.6829,
+          "lon": 69.9071,
+          "elev_m": 4.0
+        },
+        {
+          "dist_km": 152.97,
+          "lat": 23.6986,
+          "lon": 69.8894,
+          "elev_m": 3.7
+        },
+        {
+          "dist_km": 155.48,
+          "lat": 23.7143,
+          "lon": 69.8717,
+          "elev_m": 4.7
+        },
+        {
+          "dist_km": 158.0,
+          "lat": 23.73,
+          "lon": 69.854,
+          "elev_m": 5.8
+        },
+        {
+          "dist_km": 160.51,
+          "lat": 23.7457,
+          "lon": 69.8363,
+          "elev_m": 5.6
+        },
+        {
+          "dist_km": 163.02,
+          "lat": 23.7614,
+          "lon": 69.8186,
+          "elev_m": 7.4
+        },
+        {
+          "dist_km": 165.53,
+          "lat": 23.7771,
+          "lon": 69.8009,
+          "elev_m": 16.9
+        },
+        {
+          "dist_km": 168.05,
+          "lat": 23.7929,
+          "lon": 69.7831,
+          "elev_m": 29.1
+        },
+        {
+          "dist_km": 170.56,
+          "lat": 23.8086,
+          "lon": 69.7654,
+          "elev_m": 35.4
+        },
+        {
+          "dist_km": 173.07,
+          "lat": 23.8243,
+          "lon": 69.7477,
+          "elev_m": 25.1
+        },
+        {
+          "dist_km": 175.58,
+          "lat": 23.84,
+          "lon": 69.73,
+          "elev_m": 17.2
+        }
+      ]
+    },
+    "kutch_barmer_spine": {
+      "id": "kutch_barmer_spine",
+      "name": "Kandla -> Little Rann -> Sanchore -> Barmer -> Pachpadra",
+      "subtitle": "Monotonic Low-Head Thar Industrial & Refinery Spine (GJ -> RJ)",
+      "role": "Primary Gujarat-Rajasthan Reverse River: zero mountain crests, meets Narmada tail at Sanchore, frees canal water for farming.",
+      "total_km": 463.5,
+      "sources": [
+        "Copernicus_GLO90"
+      ],
+      "start_elev_m": 6.3,
+      "end_elev_m": 109.2,
+      "max_elev_m": 207.2,
+      "static_lift_m": 200.9,
+      "design_diam_m": 5.0,
+      "design_flow_m3_s": 25.0,
+      "design_flow_mld": 2160.0,
+      "tunnel_share": 0.08,
+      "milestones": [
+        {
+          "name": "Kandla Intake",
+          "dist_km": 0.0,
+          "elev_m": 6.3
+        },
+        {
+          "name": "Little Rann Edge",
+          "dist_km": 118.5,
+          "elev_m": 1.5
+        },
+        {
+          "name": "Sanchore (Narmada Tail)",
+          "dist_km": 258.8,
+          "elev_m": 63.0
+        },
+        {
+          "name": "Barmer Hub",
+          "dist_km": 376.4,
+          "elev_m": 207.2
+        },
+        {
+          "name": "Pachpadra Refinery",
+          "dist_km": 463.5,
+          "elev_m": 109.2
+        }
+      ],
+      "diameter_sweep": [
+        {
+          "pipe_diam_m": 2.0,
+          "flow_m3_s": 5.0,
+          "flow_mld": 432.0,
+          "velocity_m_s": 1.59,
+          "friction_head_m": 418.9,
+          "static_lift_m": 200.9,
+          "pump_kwh_m3": 2.06,
+          "pump_opex_inr_m3": 3.09,
+          "pipe_capex_om_inr_m3": 45.73,
+          "total_conveyance_inr_m3": 48.82,
+          "capex_cr_inr": 7459.0
+        },
+        {
+          "pipe_diam_m": 3.0,
+          "flow_m3_s": 10.0,
+          "flow_mld": 864.0,
+          "velocity_m_s": 1.41,
+          "friction_head_m": 220.7,
+          "static_lift_m": 200.9,
+          "pump_kwh_m3": 1.401,
+          "pump_opex_inr_m3": 2.1,
+          "pipe_capex_om_inr_m3": 39.53,
+          "total_conveyance_inr_m3": 41.63,
+          "capex_cr_inr": 12894.0
+        },
+        {
+          "pipe_diam_m": 4.0,
+          "flow_m3_s": 16.0,
+          "flow_mld": 1382.4,
+          "velocity_m_s": 1.27,
+          "friction_head_m": 134.0,
+          "static_lift_m": 200.9,
+          "pump_kwh_m3": 1.113,
+          "pump_opex_inr_m3": 1.67,
+          "pipe_capex_om_inr_m3": 36.43,
+          "total_conveyance_inr_m3": 38.1,
+          "capex_cr_inr": 19013.0
+        },
+        {
+          "pipe_diam_m": 5.0,
+          "flow_m3_s": 25.0,
+          "flow_mld": 2160.0,
+          "velocity_m_s": 1.27,
+          "friction_head_m": 107.2,
+          "static_lift_m": 200.9,
+          "pump_kwh_m3": 1.024,
+          "pump_opex_inr_m3": 1.54,
+          "pipe_capex_om_inr_m3": 31.51,
+          "total_conveyance_inr_m3": 33.05,
+          "capex_cr_inr": 25697.0
+        }
+      ],
+      "delivered_by_scenario": {
+        "baseline_2026": {
+          "coastal_desal_inr_m3": 64.14,
+          "pipe_capex_om_inr_m3": 31.51,
+          "pump_opex_inr_m3": 5.63,
+          "pump_kwh_m3": 1.024,
+          "total_system_kwh_m3": 4.12,
+          "delivered_inr_m3": 101.28,
+          "delivered_usd_m3": 1.192
+        },
+        "solar_flex_2032": {
+          "coastal_desal_inr_m3": 35.36,
+          "pipe_capex_om_inr_m3": 31.51,
+          "pump_opex_inr_m3": 2.46,
+          "pump_kwh_m3": 1.024,
+          "total_system_kwh_m3": 3.47,
+          "delivered_inr_m3": 69.33,
+          "delivered_usd_m3": 0.816
+        },
+        "breakthrough_2040": {
+          "coastal_desal_inr_m3": 16.64,
+          "pipe_capex_om_inr_m3": 31.51,
+          "pump_opex_inr_m3": 1.54,
+          "pump_kwh_m3": 1.024,
+          "total_system_kwh_m3": 2.87,
+          "delivered_inr_m3": 49.69,
+          "delivered_usd_m3": 0.585
+        },
+        "limit_80pct_2045": {
+          "coastal_desal_inr_m3": 10.14,
+          "pipe_capex_om_inr_m3": 31.51,
+          "pump_opex_inr_m3": 1.18,
+          "pump_kwh_m3": 1.024,
+          "total_system_kwh_m3": 2.67,
+          "delivered_inr_m3": 42.83,
+          "delivered_usd_m3": 0.504
+        }
+      },
+      "distance_checkpoints": [
+        {
+          "dist_km": 50,
+          "max_elev_m": 28.7,
+          "baseline_2026": 68.16,
+          "solar_flex_2032": 39.03,
+          "breakthrough_2040": 20.21,
+          "limit_80pct_2045": 13.67
+        },
+        {
+          "dist_km": 100,
+          "max_elev_m": 47.5,
+          "baseline_2026": 72.11,
+          "solar_flex_2032": 42.67,
+          "breakthrough_2040": 23.76,
+          "limit_80pct_2045": 17.18
+        },
+        {
+          "dist_km": 150,
+          "max_elev_m": 47.5,
+          "baseline_2026": 75.72,
+          "solar_flex_2032": 46.16,
+          "breakthrough_2040": 27.22,
+          "limit_80pct_2045": 20.63
+        },
+        {
+          "dist_km": 200,
+          "max_elev_m": 47.5,
+          "baseline_2026": 79.34,
+          "solar_flex_2032": 49.65,
+          "breakthrough_2040": 30.67,
+          "limit_80pct_2045": 24.07
+        },
+        {
+          "dist_km": 300,
+          "max_elev_m": 63.0,
+          "baseline_2026": 86.84,
+          "solar_flex_2032": 56.76,
+          "breakthrough_2040": 37.66,
+          "limit_80pct_2045": 31.02
+        },
+        {
+          "dist_km": 400,
+          "max_elev_m": 207.2,
+          "baseline_2026": 96.7,
+          "solar_flex_2032": 64.89,
+          "breakthrough_2040": 45.3,
+          "limit_80pct_2045": 38.45
+        },
+        {
+          "dist_km": 463.5,
+          "max_elev_m": 207.2,
+          "baseline_2026": 101.28,
+          "solar_flex_2032": 69.33,
+          "breakthrough_2040": 49.69,
+          "limit_80pct_2045": 42.83
+        }
+      ],
+      "osm_proximity_15km": {
+        "rail_corridors": 398,
+        "nh_trunk_corridors": 577,
+        "power_substations": 92,
+        "waterways_major": 106,
+        "quarries": 4,
+        "protected_forests": 1
+      },
+      "open_canal_evap_mcm_yr": 12.51,
+      "open_canal_evap_pct_of_flow": 1.76,
+      "points": [
+        {
+          "dist_km": 0.0,
+          "lat": 23.03,
+          "lon": 70.22,
+          "elev_m": 6.3
+        },
+        {
+          "dist_km": 3.38,
+          "lat": 23.0463,
+          "lon": 70.248,
+          "elev_m": 3.0
+        },
+        {
+          "dist_km": 6.77,
+          "lat": 23.0626,
+          "lon": 70.276,
+          "elev_m": 3.0
+        },
+        {
+          "dist_km": 10.15,
+          "lat": 23.0789,
+          "lon": 70.304,
+          "elev_m": 2.8
+        },
+        {
+          "dist_km": 13.54,
+          "lat": 23.0951,
+          "lon": 70.332,
+          "elev_m": 1.8
+        },
+        {
+          "dist_km": 16.92,
+          "lat": 23.1114,
+          "lon": 70.36,
+          "elev_m": 2.0
+        },
+        {
+          "dist_km": 20.31,
+          "lat": 23.1277,
+          "lon": 70.388,
+          "elev_m": 3.0
+        },
+        {
+          "dist_km": 23.69,
+          "lat": 23.144,
+          "lon": 70.416,
+          "elev_m": 2.9
+        },
+        {
+          "dist_km": 27.08,
+          "lat": 23.1603,
+          "lon": 70.444,
+          "elev_m": 3.1
+        },
+        {
+          "dist_km": 30.46,
+          "lat": 23.1766,
+          "lon": 70.472,
+          "elev_m": 2.0
+        },
+        {
+          "dist_km": 33.84,
+          "lat": 23.1929,
+          "lon": 70.5,
+          "elev_m": 4.6
+        },
+        {
+          "dist_km": 37.23,
+          "lat": 23.2091,
+          "lon": 70.528,
+          "elev_m": 15.2
+        },
+        {
+          "dist_km": 40.61,
+          "lat": 23.2254,
+          "lon": 70.556,
+          "elev_m": 21.1
+        },
+        {
+          "dist_km": 44.0,
+          "lat": 23.2417,
+          "lon": 70.584,
+          "elev_m": 24.0
+        },
+        {
+          "dist_km": 47.38,
+          "lat": 23.258,
+          "lon": 70.612,
+          "elev_m": 28.7
+        },
+        {
+          "dist_km": 50.77,
+          "lat": 23.2743,
+          "lon": 70.64,
+          "elev_m": 27.0
+        },
+        {
+          "dist_km": 54.15,
+          "lat": 23.2906,
+          "lon": 70.668,
+          "elev_m": 25.2
+        },
+        {
+          "dist_km": 57.54,
+          "lat": 23.3069,
+          "lon": 70.696,
+          "elev_m": 26.7
+        },
+        {
+          "dist_km": 60.92,
+          "lat": 23.3231,
+          "lon": 70.724,
+          "elev_m": 22.4
+        },
+        {
+          "dist_km": 64.3,
+          "lat": 23.3394,
+          "lon": 70.752,
+          "elev_m": 26.3
+        },
+        {
+          "dist_km": 67.69,
+          "lat": 23.3557,
+          "lon": 70.78,
+          "elev_m": 28.8
+        },
+        {
+          "dist_km": 71.07,
+          "lat": 23.372,
+          "lon": 70.808,
+          "elev_m": 26.2
+        },
+        {
+          "dist_km": 74.46,
+          "lat": 23.3883,
+          "lon": 70.836,
+          "elev_m": 29.1
+        },
+        {
+          "dist_km": 77.84,
+          "lat": 23.4046,
+          "lon": 70.864,
+          "elev_m": 47.5
+        },
+        {
+          "dist_km": 81.23,
+          "lat": 23.4209,
+          "lon": 70.892,
+          "elev_m": 9.9
+        },
+        {
+          "dist_km": 84.61,
+          "lat": 23.4371,
+          "lon": 70.92,
+          "elev_m": 10.4
+        },
+        {
+          "dist_km": 88.0,
+          "lat": 23.4534,
+          "lon": 70.948,
+          "elev_m": 18.9
+        },
+        {
+          "dist_km": 91.38,
+          "lat": 23.4697,
+          "lon": 70.976,
+          "elev_m": 18.9
+        },
+        {
+          "dist_km": 94.76,
+          "lat": 23.486,
+          "lon": 71.004,
+          "elev_m": 15.0
+        },
+        {
+          "dist_km": 98.15,
+          "lat": 23.5023,
+          "lon": 71.032,
+          "elev_m": 25.1
+        },
+        {
+          "dist_km": 101.53,
+          "lat": 23.5186,
+          "lon": 71.06,
+          "elev_m": 8.4
+        },
+        {
+          "dist_km": 104.92,
+          "lat": 23.5349,
+          "lon": 71.088,
+          "elev_m": 1.5
+        },
+        {
+          "dist_km": 108.3,
+          "lat": 23.5511,
+          "lon": 71.116,
+          "elev_m": 12.9
+        },
+        {
+          "dist_km": 111.69,
+          "lat": 23.5674,
+          "lon": 71.144,
+          "elev_m": 1.5
+        },
+        {
+          "dist_km": 115.07,
+          "lat": 23.5837,
+          "lon": 71.172,
+          "elev_m": 1.5
+        },
+        {
+          "dist_km": 118.45,
+          "lat": 23.6,
+          "lon": 71.2,
+          "elev_m": 1.5
+        },
+        {
+          "dist_km": 122.46,
+          "lat": 23.6329,
+          "lon": 71.2163,
+          "elev_m": 1.5
+        },
+        {
+          "dist_km": 126.47,
+          "lat": 23.6657,
+          "lon": 71.2326,
+          "elev_m": 1.5
+        },
+        {
+          "dist_km": 130.48,
+          "lat": 23.6986,
+          "lon": 71.2489,
+          "elev_m": 6.7
+        },
+        {
+          "dist_km": 134.49,
+          "lat": 23.7314,
+          "lon": 71.2651,
+          "elev_m": 6.8
+        },
+        {
+          "dist_km": 138.5,
+          "lat": 23.7643,
+          "lon": 71.2814,
+          "elev_m": 15.6
+        },
+        {
+          "dist_km": 142.51,
+          "lat": 23.7971,
+          "lon": 71.2977,
+          "elev_m": 13.0
+        },
+        {
+          "dist_km": 146.52,
+          "lat": 23.83,
+          "lon": 71.314,
+          "elev_m": 25.3
+        },
+        {
+          "dist_km": 150.53,
+          "lat": 23.8629,
+          "lon": 71.3303,
+          "elev_m": 24.6
+        },
+        {
+          "dist_km": 154.54,
+          "lat": 23.8957,
+          "lon": 71.3466,
+          "elev_m": 21.3
+        },
+        {
+          "dist_km": 158.55,
+          "lat": 23.9286,
+          "lon": 71.3629,
+          "elev_m": 17.9
+        },
+        {
+          "dist_km": 162.56,
+          "lat": 23.9614,
+          "lon": 71.3791,
+          "elev_m": 28.2
+        },
+        {
+          "dist_km": 166.57,
+          "lat": 23.9943,
+          "lon": 71.3954,
+          "elev_m": 14.4
+        },
+        {
+          "dist_km": 170.58,
+          "lat": 24.0271,
+          "lon": 71.4117,
+          "elev_m": 14.2
+        },
+        {
+          "dist_km": 174.59,
+          "lat": 24.06,
+          "lon": 71.428,
+          "elev_m": 24.4
+        },
+        {
+          "dist_km": 178.6,
+          "lat": 24.0929,
+          "lon": 71.4443,
+          "elev_m": 19.5
+        },
+        {
+          "dist_km": 182.61,
+          "lat": 24.1257,
+          "lon": 71.4606,
+          "elev_m": 23.9
+        },
+        {
+          "dist_km": 186.62,
+          "lat": 24.1586,
+          "lon": 71.4769,
+          "elev_m": 23.7
+        },
+        {
+          "dist_km": 190.63,
+          "lat": 24.1914,
+          "lon": 71.4931,
+          "elev_m": 27.6
+        },
+        {
+          "dist_km": 194.64,
+          "lat": 24.2243,
+          "lon": 71.5094,
+          "elev_m": 30.2
+        },
+        {
+          "dist_km": 198.65,
+          "lat": 24.2571,
+          "lon": 71.5257,
+          "elev_m": 36.3
+        },
+        {
+          "dist_km": 202.66,
+          "lat": 24.29,
+          "lon": 71.542,
+          "elev_m": 39.9
+        },
+        {
+          "dist_km": 206.67,
+          "lat": 24.3229,
+          "lon": 71.5583,
+          "elev_m": 36.9
+        },
+        {
+          "dist_km": 210.68,
+          "lat": 24.3557,
+          "lon": 71.5746,
+          "elev_m": 40.2
+        },
+        {
+          "dist_km": 214.69,
+          "lat": 24.3886,
+          "lon": 71.5909,
+          "elev_m": 42.3
+        },
+        {
+          "dist_km": 218.7,
+          "lat": 24.4214,
+          "lon": 71.6071,
+          "elev_m": 45.3
+        },
+        {
+          "dist_km": 222.71,
+          "lat": 24.4543,
+          "lon": 71.6234,
+          "elev_m": 45.9
+        },
+        {
+          "dist_km": 226.72,
+          "lat": 24.4871,
+          "lon": 71.6397,
+          "elev_m": 46.8
+        },
+        {
+          "dist_km": 230.73,
+          "lat": 24.52,
+          "lon": 71.656,
+          "elev_m": 50.1
+        },
+        {
+          "dist_km": 234.74,
+          "lat": 24.5529,
+          "lon": 71.6723,
+          "elev_m": 57.9
+        },
+        {
+          "dist_km": 238.75,
+          "lat": 24.5857,
+          "lon": 71.6886,
+          "elev_m": 57.5
+        },
+        {
+          "dist_km": 242.76,
+          "lat": 24.6186,
+          "lon": 71.7049,
+          "elev_m": 58.8
+        },
+        {
+          "dist_km": 246.76,
+          "lat": 24.6514,
+          "lon": 71.7211,
+          "elev_m": 52.6
+        },
+        {
+          "dist_km": 250.77,
+          "lat": 24.6843,
+          "lon": 71.7374,
+          "elev_m": 52.8
+        },
+        {
+          "dist_km": 254.78,
+          "lat": 24.7171,
+          "lon": 71.7537,
+          "elev_m": 54.8
+        },
+        {
+          "dist_km": 258.79,
+          "lat": 24.75,
+          "lon": 71.77,
+          "elev_m": 63.0
+        },
+        {
+          "dist_km": 262.15,
+          "lat": 24.7786,
+          "lon": 71.7591,
+          "elev_m": 53.7
+        },
+        {
+          "dist_km": 265.51,
+          "lat": 24.8071,
+          "lon": 71.7483,
+          "elev_m": 45.7
+        },
+        {
+          "dist_km": 268.87,
+          "lat": 24.8357,
+          "lon": 71.7374,
+          "elev_m": 43.0
+        },
+        {
+          "dist_km": 272.23,
+          "lat": 24.8643,
+          "lon": 71.7266,
+          "elev_m": 39.9
+        },
+        {
+          "dist_km": 275.59,
+          "lat": 24.8929,
+          "lon": 71.7157,
+          "elev_m": 37.0
+        },
+        {
+          "dist_km": 278.95,
+          "lat": 24.9214,
+          "lon": 71.7049,
+          "elev_m": 38.5
+        },
+        {
+          "dist_km": 282.31,
+          "lat": 24.95,
+          "lon": 71.694,
+          "elev_m": 34.7
+        },
+        {
+          "dist_km": 285.67,
+          "lat": 24.9786,
+          "lon": 71.6831,
+          "elev_m": 37.0
+        },
+        {
+          "dist_km": 289.03,
+          "lat": 25.0071,
+          "lon": 71.6723,
+          "elev_m": 37.8
+        },
+        {
+          "dist_km": 292.39,
+          "lat": 25.0357,
+          "lon": 71.6614,
+          "elev_m": 37.1
+        },
+        {
+          "dist_km": 295.75,
+          "lat": 25.0643,
+          "lon": 71.6506,
+          "elev_m": 56.2
+        },
+        {
+          "dist_km": 299.11,
+          "lat": 25.0929,
+          "lon": 71.6397,
+          "elev_m": 43.3
+        },
+        {
+          "dist_km": 302.47,
+          "lat": 25.1214,
+          "lon": 71.6289,
+          "elev_m": 64.0
+        },
+        {
+          "dist_km": 305.83,
+          "lat": 25.15,
+          "lon": 71.618,
+          "elev_m": 82.1
+        },
+        {
+          "dist_km": 309.18,
+          "lat": 25.1786,
+          "lon": 71.6071,
+          "elev_m": 65.8
+        },
+        {
+          "dist_km": 312.54,
+          "lat": 25.2071,
+          "lon": 71.5963,
+          "elev_m": 72.9
+        },
+        {
+          "dist_km": 315.9,
+          "lat": 25.2357,
+          "lon": 71.5854,
+          "elev_m": 73.0
+        },
+        {
+          "dist_km": 319.26,
+          "lat": 25.2643,
+          "lon": 71.5746,
+          "elev_m": 57.8
+        },
+        {
+          "dist_km": 322.62,
+          "lat": 25.2929,
+          "lon": 71.5637,
+          "elev_m": 83.0
+        },
+        {
+          "dist_km": 325.98,
+          "lat": 25.3214,
+          "lon": 71.5529,
+          "elev_m": 106.7
+        },
+        {
+          "dist_km": 329.34,
+          "lat": 25.35,
+          "lon": 71.542,
+          "elev_m": 110.5
+        },
+        {
+          "dist_km": 332.7,
+          "lat": 25.3786,
+          "lon": 71.5311,
+          "elev_m": 87.6
+        },
+        {
+          "dist_km": 336.06,
+          "lat": 25.4071,
+          "lon": 71.5203,
+          "elev_m": 96.0
+        },
+        {
+          "dist_km": 339.42,
+          "lat": 25.4357,
+          "lon": 71.5094,
+          "elev_m": 112.9
+        },
+        {
+          "dist_km": 342.78,
+          "lat": 25.4643,
+          "lon": 71.4986,
+          "elev_m": 100.9
+        },
+        {
+          "dist_km": 346.14,
+          "lat": 25.4929,
+          "lon": 71.4877,
+          "elev_m": 105.1
+        },
+        {
+          "dist_km": 349.5,
+          "lat": 25.5214,
+          "lon": 71.4769,
+          "elev_m": 116.3
+        },
+        {
+          "dist_km": 352.86,
+          "lat": 25.55,
+          "lon": 71.466,
+          "elev_m": 157.0
+        },
+        {
+          "dist_km": 356.22,
+          "lat": 25.5786,
+          "lon": 71.4551,
+          "elev_m": 151.0
+        },
+        {
+          "dist_km": 359.58,
+          "lat": 25.6071,
+          "lon": 71.4443,
+          "elev_m": 142.4
+        },
+        {
+          "dist_km": 362.94,
+          "lat": 25.6357,
+          "lon": 71.4334,
+          "elev_m": 152.3
+        },
+        {
+          "dist_km": 366.29,
+          "lat": 25.6643,
+          "lon": 71.4226,
+          "elev_m": 152.3
+        },
+        {
+          "dist_km": 369.65,
+          "lat": 25.6929,
+          "lon": 71.4117,
+          "elev_m": 186.6
+        },
+        {
+          "dist_km": 373.01,
+          "lat": 25.7214,
+          "lon": 71.4009,
+          "elev_m": 188.2
+        },
+        {
+          "dist_km": 376.37,
+          "lat": 25.75,
+          "lon": 71.39,
+          "elev_m": 207.2
+        },
+        {
+          "dist_km": 378.86,
+          "lat": 25.7549,
+          "lon": 71.4143,
+          "elev_m": 181.0
+        },
+        {
+          "dist_km": 381.35,
+          "lat": 25.7597,
+          "lon": 71.4386,
+          "elev_m": 167.8
+        },
+        {
+          "dist_km": 383.84,
+          "lat": 25.7646,
+          "lon": 71.4629,
+          "elev_m": 156.8
+        },
+        {
+          "dist_km": 386.33,
+          "lat": 25.7694,
+          "lon": 71.4871,
+          "elev_m": 159.2
+        },
+        {
+          "dist_km": 388.82,
+          "lat": 25.7743,
+          "lon": 71.5114,
+          "elev_m": 179.4
+        },
+        {
+          "dist_km": 391.31,
+          "lat": 25.7791,
+          "lon": 71.5357,
+          "elev_m": 166.8
+        },
+        {
+          "dist_km": 393.8,
+          "lat": 25.784,
+          "lon": 71.56,
+          "elev_m": 171.0
+        },
+        {
+          "dist_km": 396.29,
+          "lat": 25.7889,
+          "lon": 71.5843,
+          "elev_m": 157.6
+        },
+        {
+          "dist_km": 398.78,
+          "lat": 25.7937,
+          "lon": 71.6086,
+          "elev_m": 154.3
+        },
+        {
+          "dist_km": 401.27,
+          "lat": 25.7986,
+          "lon": 71.6329,
+          "elev_m": 148.3
+        },
+        {
+          "dist_km": 403.76,
+          "lat": 25.8034,
+          "lon": 71.6571,
+          "elev_m": 181.9
+        },
+        {
+          "dist_km": 406.25,
+          "lat": 25.8083,
+          "lon": 71.6814,
+          "elev_m": 162.6
+        },
+        {
+          "dist_km": 408.74,
+          "lat": 25.8131,
+          "lon": 71.7057,
+          "elev_m": 146.7
+        },
+        {
+          "dist_km": 411.23,
+          "lat": 25.818,
+          "lon": 71.73,
+          "elev_m": 175.1
+        },
+        {
+          "dist_km": 413.72,
+          "lat": 25.8229,
+          "lon": 71.7543,
+          "elev_m": 146.6
+        },
+        {
+          "dist_km": 416.21,
+          "lat": 25.8277,
+          "lon": 71.7786,
+          "elev_m": 161.5
+        },
+        {
+          "dist_km": 418.7,
+          "lat": 25.8326,
+          "lon": 71.8029,
+          "elev_m": 141.3
+        },
+        {
+          "dist_km": 421.19,
+          "lat": 25.8374,
+          "lon": 71.8271,
+          "elev_m": 140.7
+        },
+        {
+          "dist_km": 423.68,
+          "lat": 25.8423,
+          "lon": 71.8514,
+          "elev_m": 138.0
+        },
+        {
+          "dist_km": 426.17,
+          "lat": 25.8471,
+          "lon": 71.8757,
+          "elev_m": 145.8
+        },
+        {
+          "dist_km": 428.66,
+          "lat": 25.852,
+          "lon": 71.9,
+          "elev_m": 143.9
+        },
+        {
+          "dist_km": 431.15,
+          "lat": 25.8569,
+          "lon": 71.9243,
+          "elev_m": 125.2
+        },
+        {
+          "dist_km": 433.64,
+          "lat": 25.8617,
+          "lon": 71.9486,
+          "elev_m": 110.1
+        },
+        {
+          "dist_km": 436.13,
+          "lat": 25.8666,
+          "lon": 71.9729,
+          "elev_m": 109.4
+        },
+        {
+          "dist_km": 438.62,
+          "lat": 25.8714,
+          "lon": 71.9971,
+          "elev_m": 108.0
+        },
+        {
+          "dist_km": 441.11,
+          "lat": 25.8763,
+          "lon": 72.0214,
+          "elev_m": 121.8
+        },
+        {
+          "dist_km": 443.6,
+          "lat": 25.8811,
+          "lon": 72.0457,
+          "elev_m": 109.7
+        },
+        {
+          "dist_km": 446.09,
+          "lat": 25.886,
+          "lon": 72.07,
+          "elev_m": 102.3
+        },
+        {
+          "dist_km": 448.58,
+          "lat": 25.8909,
+          "lon": 72.0943,
+          "elev_m": 102.1
+        },
+        {
+          "dist_km": 451.07,
+          "lat": 25.8957,
+          "lon": 72.1186,
+          "elev_m": 104.0
+        },
+        {
+          "dist_km": 453.56,
+          "lat": 25.9006,
+          "lon": 72.1429,
+          "elev_m": 128.2
+        },
+        {
+          "dist_km": 456.05,
+          "lat": 25.9054,
+          "lon": 72.1671,
+          "elev_m": 110.9
+        },
+        {
+          "dist_km": 458.54,
+          "lat": 25.9103,
+          "lon": 72.1914,
+          "elev_m": 114.1
+        },
+        {
+          "dist_km": 461.03,
+          "lat": 25.9151,
+          "lon": 72.2157,
+          "elev_m": 108.8
+        },
+        {
+          "dist_km": 463.52,
+          "lat": 25.92,
+          "lon": 72.24,
+          "elev_m": 109.2
+        }
+      ]
+    },
+    "sanchore_jodhpur_extension": {
+      "id": "sanchore_jodhpur_extension",
+      "name": "Kandla -> Sanchore -> Jalore -> Pali -> Jodhpur",
+      "subtitle": "Outer 500 km Thar Urban & ZLD Textile Belt Extension (GJ -> RJ)",
+      "role": "Tests outer ~500 km economic limit serving Pali/Jodhpur/Balotra industrial clusters & metro buffer.",
+      "total_km": 511.9,
+      "sources": [
+        "Copernicus_GLO90"
+      ],
+      "start_elev_m": 6.3,
+      "end_elev_m": 221.6,
+      "max_elev_m": 325.6,
+      "static_lift_m": 319.3,
+      "design_diam_m": 5.0,
+      "design_flow_m3_s": 25.0,
+      "design_flow_mld": 2160.0,
+      "tunnel_share": 0.1,
+      "milestones": [
+        {
+          "name": "Kandla",
+          "dist_km": 0.0,
+          "elev_m": 6.3
+        },
+        {
+          "name": "Little Rann",
+          "dist_km": 118.5,
+          "elev_m": 1.5
+        },
+        {
+          "name": "Sanchore",
+          "dist_km": 258.8,
+          "elev_m": 63.0
+        },
+        {
+          "name": "Jalore",
+          "dist_km": 367.3,
+          "elev_m": 165.0
+        },
+        {
+          "name": "Pali Textiles",
+          "dist_km": 451.7,
+          "elev_m": 217.2
+        },
+        {
+          "name": "Jodhpur Metro",
+          "dist_km": 511.9,
+          "elev_m": 221.6
+        }
+      ],
+      "diameter_sweep": [
+        {
+          "pipe_diam_m": 2.0,
+          "flow_m3_s": 5.0,
+          "flow_mld": 432.0,
+          "velocity_m_s": 1.59,
+          "friction_head_m": 462.6,
+          "static_lift_m": 319.3,
+          "pump_kwh_m3": 2.599,
+          "pump_opex_inr_m3": 3.9,
+          "pipe_capex_om_inr_m3": 53.57,
+          "total_conveyance_inr_m3": 57.47,
+          "capex_cr_inr": 8737.0
+        },
+        {
+          "pipe_diam_m": 3.0,
+          "flow_m3_s": 10.0,
+          "flow_mld": 864.0,
+          "velocity_m_s": 1.41,
+          "friction_head_m": 243.7,
+          "static_lift_m": 319.3,
+          "pump_kwh_m3": 1.871,
+          "pump_opex_inr_m3": 2.81,
+          "pipe_capex_om_inr_m3": 46.3,
+          "total_conveyance_inr_m3": 49.11,
+          "capex_cr_inr": 15104.0
+        },
+        {
+          "pipe_diam_m": 4.0,
+          "flow_m3_s": 16.0,
+          "flow_mld": 1382.4,
+          "velocity_m_s": 1.27,
+          "friction_head_m": 148.0,
+          "static_lift_m": 319.3,
+          "pump_kwh_m3": 1.553,
+          "pump_opex_inr_m3": 2.33,
+          "pipe_capex_om_inr_m3": 42.67,
+          "total_conveyance_inr_m3": 45.0,
+          "capex_cr_inr": 22272.0
+        },
+        {
+          "pipe_diam_m": 5.0,
+          "flow_m3_s": 25.0,
+          "flow_mld": 2160.0,
+          "velocity_m_s": 1.27,
+          "friction_head_m": 118.4,
+          "static_lift_m": 319.3,
+          "pump_kwh_m3": 1.455,
+          "pump_opex_inr_m3": 2.18,
+          "pipe_capex_om_inr_m3": 36.91,
+          "total_conveyance_inr_m3": 39.09,
+          "capex_cr_inr": 30101.0
+        }
+      ],
+      "delivered_by_scenario": {
+        "baseline_2026": {
+          "coastal_desal_inr_m3": 64.14,
+          "pipe_capex_om_inr_m3": 36.91,
+          "pump_opex_inr_m3": 8.0,
+          "pump_kwh_m3": 1.455,
+          "total_system_kwh_m3": 4.55,
+          "delivered_inr_m3": 109.05,
+          "delivered_usd_m3": 1.283
+        },
+        "solar_flex_2032": {
+          "coastal_desal_inr_m3": 35.36,
+          "pipe_capex_om_inr_m3": 36.91,
+          "pump_opex_inr_m3": 3.49,
+          "pump_kwh_m3": 1.455,
+          "total_system_kwh_m3": 3.91,
+          "delivered_inr_m3": 75.76,
+          "delivered_usd_m3": 0.891
+        },
+        "breakthrough_2040": {
+          "coastal_desal_inr_m3": 16.64,
+          "pipe_capex_om_inr_m3": 36.91,
+          "pump_opex_inr_m3": 2.18,
+          "pump_kwh_m3": 1.455,
+          "total_system_kwh_m3": 3.31,
+          "delivered_inr_m3": 55.73,
+          "delivered_usd_m3": 0.656
+        },
+        "limit_80pct_2045": {
+          "coastal_desal_inr_m3": 10.14,
+          "pipe_capex_om_inr_m3": 36.91,
+          "pump_opex_inr_m3": 1.67,
+          "pump_kwh_m3": 1.455,
+          "total_system_kwh_m3": 3.1,
+          "delivered_inr_m3": 48.72,
+          "delivered_usd_m3": 0.573
+        }
+      },
+      "distance_checkpoints": [
+        {
+          "dist_km": 50,
+          "max_elev_m": 28.7,
+          "baseline_2026": 68.37,
+          "solar_flex_2032": 39.24,
+          "breakthrough_2040": 20.41,
+          "limit_80pct_2045": 13.87
+        },
+        {
+          "dist_km": 100,
+          "max_elev_m": 47.5,
+          "baseline_2026": 72.53,
+          "solar_flex_2032": 43.08,
+          "breakthrough_2040": 24.17,
+          "limit_80pct_2045": 17.6
+        },
+        {
+          "dist_km": 150,
+          "max_elev_m": 47.5,
+          "baseline_2026": 76.34,
+          "solar_flex_2032": 46.78,
+          "breakthrough_2040": 27.83,
+          "limit_80pct_2045": 21.25
+        },
+        {
+          "dist_km": 200,
+          "max_elev_m": 47.5,
+          "baseline_2026": 80.16,
+          "solar_flex_2032": 50.48,
+          "breakthrough_2040": 31.5,
+          "limit_80pct_2045": 24.89
+        },
+        {
+          "dist_km": 300,
+          "max_elev_m": 113.6,
+          "baseline_2026": 89.0,
+          "solar_flex_2032": 58.4,
+          "breakthrough_2040": 39.15,
+          "limit_80pct_2045": 32.45
+        },
+        {
+          "dist_km": 400,
+          "max_elev_m": 313.9,
+          "baseline_2026": 100.29,
+          "solar_flex_2032": 67.39,
+          "breakthrough_2040": 47.48,
+          "limit_80pct_2045": 40.51
+        },
+        {
+          "dist_km": 511.9,
+          "max_elev_m": 325.6,
+          "baseline_2026": 109.05,
+          "solar_flex_2032": 75.76,
+          "breakthrough_2040": 55.73,
+          "limit_80pct_2045": 48.72
+        }
+      ],
+      "osm_proximity_15km": {
+        "rail_corridors": 466,
+        "nh_trunk_corridors": 838,
+        "power_substations": 130,
+        "waterways_major": 115,
+        "quarries": 15,
+        "protected_forests": 2
+      },
+      "open_canal_evap_mcm_yr": 13.82,
+      "open_canal_evap_pct_of_flow": 1.95,
+      "points": [
+        {
+          "dist_km": 0.0,
+          "lat": 23.03,
+          "lon": 70.22,
+          "elev_m": 6.3
+        },
+        {
+          "dist_km": 3.38,
+          "lat": 23.0463,
+          "lon": 70.248,
+          "elev_m": 3.0
+        },
+        {
+          "dist_km": 6.77,
+          "lat": 23.0626,
+          "lon": 70.276,
+          "elev_m": 3.0
+        },
+        {
+          "dist_km": 10.15,
+          "lat": 23.0789,
+          "lon": 70.304,
+          "elev_m": 2.8
+        },
+        {
+          "dist_km": 13.54,
+          "lat": 23.0951,
+          "lon": 70.332,
+          "elev_m": 1.8
+        },
+        {
+          "dist_km": 16.92,
+          "lat": 23.1114,
+          "lon": 70.36,
+          "elev_m": 2.0
+        },
+        {
+          "dist_km": 20.31,
+          "lat": 23.1277,
+          "lon": 70.388,
+          "elev_m": 3.0
+        },
+        {
+          "dist_km": 23.69,
+          "lat": 23.144,
+          "lon": 70.416,
+          "elev_m": 2.9
+        },
+        {
+          "dist_km": 27.08,
+          "lat": 23.1603,
+          "lon": 70.444,
+          "elev_m": 3.1
+        },
+        {
+          "dist_km": 30.46,
+          "lat": 23.1766,
+          "lon": 70.472,
+          "elev_m": 2.0
+        },
+        {
+          "dist_km": 33.84,
+          "lat": 23.1929,
+          "lon": 70.5,
+          "elev_m": 4.6
+        },
+        {
+          "dist_km": 37.23,
+          "lat": 23.2091,
+          "lon": 70.528,
+          "elev_m": 15.2
+        },
+        {
+          "dist_km": 40.61,
+          "lat": 23.2254,
+          "lon": 70.556,
+          "elev_m": 21.1
+        },
+        {
+          "dist_km": 44.0,
+          "lat": 23.2417,
+          "lon": 70.584,
+          "elev_m": 24.0
+        },
+        {
+          "dist_km": 47.38,
+          "lat": 23.258,
+          "lon": 70.612,
+          "elev_m": 28.7
+        },
+        {
+          "dist_km": 50.77,
+          "lat": 23.2743,
+          "lon": 70.64,
+          "elev_m": 27.0
+        },
+        {
+          "dist_km": 54.15,
+          "lat": 23.2906,
+          "lon": 70.668,
+          "elev_m": 25.2
+        },
+        {
+          "dist_km": 57.54,
+          "lat": 23.3069,
+          "lon": 70.696,
+          "elev_m": 26.7
+        },
+        {
+          "dist_km": 60.92,
+          "lat": 23.3231,
+          "lon": 70.724,
+          "elev_m": 22.4
+        },
+        {
+          "dist_km": 64.3,
+          "lat": 23.3394,
+          "lon": 70.752,
+          "elev_m": 26.3
+        },
+        {
+          "dist_km": 67.69,
+          "lat": 23.3557,
+          "lon": 70.78,
+          "elev_m": 28.8
+        },
+        {
+          "dist_km": 71.07,
+          "lat": 23.372,
+          "lon": 70.808,
+          "elev_m": 26.2
+        },
+        {
+          "dist_km": 74.46,
+          "lat": 23.3883,
+          "lon": 70.836,
+          "elev_m": 29.1
+        },
+        {
+          "dist_km": 77.84,
+          "lat": 23.4046,
+          "lon": 70.864,
+          "elev_m": 47.5
+        },
+        {
+          "dist_km": 81.23,
+          "lat": 23.4209,
+          "lon": 70.892,
+          "elev_m": 9.9
+        },
+        {
+          "dist_km": 84.61,
+          "lat": 23.4371,
+          "lon": 70.92,
+          "elev_m": 10.4
+        },
+        {
+          "dist_km": 88.0,
+          "lat": 23.4534,
+          "lon": 70.948,
+          "elev_m": 18.9
+        },
+        {
+          "dist_km": 91.38,
+          "lat": 23.4697,
+          "lon": 70.976,
+          "elev_m": 18.9
+        },
+        {
+          "dist_km": 94.76,
+          "lat": 23.486,
+          "lon": 71.004,
+          "elev_m": 15.0
+        },
+        {
+          "dist_km": 98.15,
+          "lat": 23.5023,
+          "lon": 71.032,
+          "elev_m": 25.1
+        },
+        {
+          "dist_km": 101.53,
+          "lat": 23.5186,
+          "lon": 71.06,
+          "elev_m": 8.4
+        },
+        {
+          "dist_km": 104.92,
+          "lat": 23.5349,
+          "lon": 71.088,
+          "elev_m": 1.5
+        },
+        {
+          "dist_km": 108.3,
+          "lat": 23.5511,
+          "lon": 71.116,
+          "elev_m": 12.9
+        },
+        {
+          "dist_km": 111.69,
+          "lat": 23.5674,
+          "lon": 71.144,
+          "elev_m": 1.5
+        },
+        {
+          "dist_km": 115.07,
+          "lat": 23.5837,
+          "lon": 71.172,
+          "elev_m": 1.5
+        },
+        {
+          "dist_km": 118.45,
+          "lat": 23.6,
+          "lon": 71.2,
+          "elev_m": 1.5
+        },
+        {
+          "dist_km": 122.46,
+          "lat": 23.6329,
+          "lon": 71.2163,
+          "elev_m": 1.5
+        },
+        {
+          "dist_km": 126.47,
+          "lat": 23.6657,
+          "lon": 71.2326,
+          "elev_m": 1.5
+        },
+        {
+          "dist_km": 130.48,
+          "lat": 23.6986,
+          "lon": 71.2489,
+          "elev_m": 6.7
+        },
+        {
+          "dist_km": 134.49,
+          "lat": 23.7314,
+          "lon": 71.2651,
+          "elev_m": 6.8
+        },
+        {
+          "dist_km": 138.5,
+          "lat": 23.7643,
+          "lon": 71.2814,
+          "elev_m": 15.6
+        },
+        {
+          "dist_km": 142.51,
+          "lat": 23.7971,
+          "lon": 71.2977,
+          "elev_m": 13.0
+        },
+        {
+          "dist_km": 146.52,
+          "lat": 23.83,
+          "lon": 71.314,
+          "elev_m": 25.3
+        },
+        {
+          "dist_km": 150.53,
+          "lat": 23.8629,
+          "lon": 71.3303,
+          "elev_m": 24.6
+        },
+        {
+          "dist_km": 154.54,
+          "lat": 23.8957,
+          "lon": 71.3466,
+          "elev_m": 21.3
+        },
+        {
+          "dist_km": 158.55,
+          "lat": 23.9286,
+          "lon": 71.3629,
+          "elev_m": 17.9
+        },
+        {
+          "dist_km": 162.56,
+          "lat": 23.9614,
+          "lon": 71.3791,
+          "elev_m": 28.2
+        },
+        {
+          "dist_km": 166.57,
+          "lat": 23.9943,
+          "lon": 71.3954,
+          "elev_m": 14.4
+        },
+        {
+          "dist_km": 170.58,
+          "lat": 24.0271,
+          "lon": 71.4117,
+          "elev_m": 14.2
+        },
+        {
+          "dist_km": 174.59,
+          "lat": 24.06,
+          "lon": 71.428,
+          "elev_m": 24.4
+        },
+        {
+          "dist_km": 178.6,
+          "lat": 24.0929,
+          "lon": 71.4443,
+          "elev_m": 19.5
+        },
+        {
+          "dist_km": 182.61,
+          "lat": 24.1257,
+          "lon": 71.4606,
+          "elev_m": 23.9
+        },
+        {
+          "dist_km": 186.62,
+          "lat": 24.1586,
+          "lon": 71.4769,
+          "elev_m": 23.7
+        },
+        {
+          "dist_km": 190.63,
+          "lat": 24.1914,
+          "lon": 71.4931,
+          "elev_m": 27.6
+        },
+        {
+          "dist_km": 194.64,
+          "lat": 24.2243,
+          "lon": 71.5094,
+          "elev_m": 30.2
+        },
+        {
+          "dist_km": 198.65,
+          "lat": 24.2571,
+          "lon": 71.5257,
+          "elev_m": 36.3
+        },
+        {
+          "dist_km": 202.66,
+          "lat": 24.29,
+          "lon": 71.542,
+          "elev_m": 39.9
+        },
+        {
+          "dist_km": 206.67,
+          "lat": 24.3229,
+          "lon": 71.5583,
+          "elev_m": 36.9
+        },
+        {
+          "dist_km": 210.68,
+          "lat": 24.3557,
+          "lon": 71.5746,
+          "elev_m": 40.2
+        },
+        {
+          "dist_km": 214.69,
+          "lat": 24.3886,
+          "lon": 71.5909,
+          "elev_m": 42.3
+        },
+        {
+          "dist_km": 218.7,
+          "lat": 24.4214,
+          "lon": 71.6071,
+          "elev_m": 45.3
+        },
+        {
+          "dist_km": 222.71,
+          "lat": 24.4543,
+          "lon": 71.6234,
+          "elev_m": 45.9
+        },
+        {
+          "dist_km": 226.72,
+          "lat": 24.4871,
+          "lon": 71.6397,
+          "elev_m": 46.8
+        },
+        {
+          "dist_km": 230.73,
+          "lat": 24.52,
+          "lon": 71.656,
+          "elev_m": 50.1
+        },
+        {
+          "dist_km": 234.74,
+          "lat": 24.5529,
+          "lon": 71.6723,
+          "elev_m": 57.9
+        },
+        {
+          "dist_km": 238.75,
+          "lat": 24.5857,
+          "lon": 71.6886,
+          "elev_m": 57.5
+        },
+        {
+          "dist_km": 242.76,
+          "lat": 24.6186,
+          "lon": 71.7049,
+          "elev_m": 58.8
+        },
+        {
+          "dist_km": 246.76,
+          "lat": 24.6514,
+          "lon": 71.7211,
+          "elev_m": 52.6
+        },
+        {
+          "dist_km": 250.77,
+          "lat": 24.6843,
+          "lon": 71.7374,
+          "elev_m": 52.8
+        },
+        {
+          "dist_km": 254.78,
+          "lat": 24.7171,
+          "lon": 71.7537,
+          "elev_m": 54.8
+        },
+        {
+          "dist_km": 258.79,
+          "lat": 24.75,
+          "lon": 71.77,
+          "elev_m": 63.0
+        },
+        {
+          "dist_km": 261.9,
+          "lat": 24.7671,
+          "lon": 71.7943,
+          "elev_m": 59.4
+        },
+        {
+          "dist_km": 265.0,
+          "lat": 24.7843,
+          "lon": 71.8186,
+          "elev_m": 60.6
+        },
+        {
+          "dist_km": 268.1,
+          "lat": 24.8014,
+          "lon": 71.8429,
+          "elev_m": 62.2
+        },
+        {
+          "dist_km": 271.2,
+          "lat": 24.8186,
+          "lon": 71.8671,
+          "elev_m": 72.7
+        },
+        {
+          "dist_km": 274.3,
+          "lat": 24.8357,
+          "lon": 71.8914,
+          "elev_m": 76.1
+        },
+        {
+          "dist_km": 277.4,
+          "lat": 24.8529,
+          "lon": 71.9157,
+          "elev_m": 79.0
+        },
+        {
+          "dist_km": 280.5,
+          "lat": 24.87,
+          "lon": 71.94,
+          "elev_m": 88.7
+        },
+        {
+          "dist_km": 283.6,
+          "lat": 24.8871,
+          "lon": 71.9643,
+          "elev_m": 93.5
+        },
+        {
+          "dist_km": 286.71,
+          "lat": 24.9043,
+          "lon": 71.9886,
+          "elev_m": 96.0
+        },
+        {
+          "dist_km": 289.81,
+          "lat": 24.9214,
+          "lon": 72.0129,
+          "elev_m": 98.1
+        },
+        {
+          "dist_km": 292.91,
+          "lat": 24.9386,
+          "lon": 72.0371,
+          "elev_m": 100.0
+        },
+        {
+          "dist_km": 296.01,
+          "lat": 24.9557,
+          "lon": 72.0614,
+          "elev_m": 106.1
+        },
+        {
+          "dist_km": 299.11,
+          "lat": 24.9729,
+          "lon": 72.0857,
+          "elev_m": 113.6
+        },
+        {
+          "dist_km": 302.21,
+          "lat": 24.99,
+          "lon": 72.11,
+          "elev_m": 119.0
+        },
+        {
+          "dist_km": 305.31,
+          "lat": 25.0071,
+          "lon": 72.1343,
+          "elev_m": 122.0
+        },
+        {
+          "dist_km": 308.42,
+          "lat": 25.0243,
+          "lon": 72.1586,
+          "elev_m": 118.6
+        },
+        {
+          "dist_km": 311.52,
+          "lat": 25.0414,
+          "lon": 72.1829,
+          "elev_m": 121.4
+        },
+        {
+          "dist_km": 314.62,
+          "lat": 25.0586,
+          "lon": 72.2071,
+          "elev_m": 123.9
+        },
+        {
+          "dist_km": 317.72,
+          "lat": 25.0757,
+          "lon": 72.2314,
+          "elev_m": 124.9
+        },
+        {
+          "dist_km": 320.82,
+          "lat": 25.0929,
+          "lon": 72.2557,
+          "elev_m": 131.4
+        },
+        {
+          "dist_km": 323.92,
+          "lat": 25.11,
+          "lon": 72.28,
+          "elev_m": 133.7
+        },
+        {
+          "dist_km": 327.02,
+          "lat": 25.1271,
+          "lon": 72.3043,
+          "elev_m": 133.0
+        },
+        {
+          "dist_km": 330.13,
+          "lat": 25.1443,
+          "lon": 72.3286,
+          "elev_m": 135.1
+        },
+        {
+          "dist_km": 333.23,
+          "lat": 25.1614,
+          "lon": 72.3529,
+          "elev_m": 133.6
+        },
+        {
+          "dist_km": 336.33,
+          "lat": 25.1786,
+          "lon": 72.3771,
+          "elev_m": 134.2
+        },
+        {
+          "dist_km": 339.43,
+          "lat": 25.1957,
+          "lon": 72.4014,
+          "elev_m": 133.2
+        },
+        {
+          "dist_km": 342.53,
+          "lat": 25.2129,
+          "lon": 72.4257,
+          "elev_m": 130.7
+        },
+        {
+          "dist_km": 345.63,
+          "lat": 25.23,
+          "lon": 72.45,
+          "elev_m": 134.5
+        },
+        {
+          "dist_km": 348.73,
+          "lat": 25.2471,
+          "lon": 72.4743,
+          "elev_m": 136.8
+        },
+        {
+          "dist_km": 351.84,
+          "lat": 25.2643,
+          "lon": 72.4986,
+          "elev_m": 152.5
+        },
+        {
+          "dist_km": 354.94,
+          "lat": 25.2814,
+          "lon": 72.5229,
+          "elev_m": 192.3
+        },
+        {
+          "dist_km": 358.04,
+          "lat": 25.2986,
+          "lon": 72.5471,
+          "elev_m": 216.3
+        },
+        {
+          "dist_km": 361.14,
+          "lat": 25.3157,
+          "lon": 72.5714,
+          "elev_m": 313.9
+        },
+        {
+          "dist_km": 364.24,
+          "lat": 25.3329,
+          "lon": 72.5957,
+          "elev_m": 271.3
+        },
+        {
+          "dist_km": 367.34,
+          "lat": 25.35,
+          "lon": 72.62,
+          "elev_m": 165.0
+        },
+        {
+          "dist_km": 369.75,
+          "lat": 25.362,
+          "lon": 72.64,
+          "elev_m": 162.2
+        },
+        {
+          "dist_km": 372.16,
+          "lat": 25.374,
+          "lon": 72.66,
+          "elev_m": 163.0
+        },
+        {
+          "dist_km": 374.57,
+          "lat": 25.386,
+          "lon": 72.68,
+          "elev_m": 166.9
+        },
+        {
+          "dist_km": 376.98,
+          "lat": 25.398,
+          "lon": 72.7,
+          "elev_m": 172.0
+        },
+        {
+          "dist_km": 379.39,
+          "lat": 25.41,
+          "lon": 72.72,
+          "elev_m": 175.1
+        },
+        {
+          "dist_km": 381.8,
+          "lat": 25.422,
+          "lon": 72.74,
+          "elev_m": 171.5
+        },
+        {
+          "dist_km": 384.21,
+          "lat": 25.434,
+          "lon": 72.76,
+          "elev_m": 183.2
+        },
+        {
+          "dist_km": 386.62,
+          "lat": 25.446,
+          "lon": 72.78,
+          "elev_m": 178.2
+        },
+        {
+          "dist_km": 389.03,
+          "lat": 25.458,
+          "lon": 72.8,
+          "elev_m": 177.4
+        },
+        {
+          "dist_km": 391.44,
+          "lat": 25.47,
+          "lon": 72.82,
+          "elev_m": 180.3
+        },
+        {
+          "dist_km": 393.85,
+          "lat": 25.482,
+          "lon": 72.84,
+          "elev_m": 179.8
+        },
+        {
+          "dist_km": 396.26,
+          "lat": 25.494,
+          "lon": 72.86,
+          "elev_m": 181.9
+        },
+        {
+          "dist_km": 398.67,
+          "lat": 25.506,
+          "lon": 72.88,
+          "elev_m": 182.9
+        },
+        {
+          "dist_km": 401.07,
+          "lat": 25.518,
+          "lon": 72.9,
+          "elev_m": 182.9
+        },
+        {
+          "dist_km": 403.48,
+          "lat": 25.53,
+          "lon": 72.92,
+          "elev_m": 189.6
+        },
+        {
+          "dist_km": 405.89,
+          "lat": 25.542,
+          "lon": 72.94,
+          "elev_m": 212.8
+        },
+        {
+          "dist_km": 408.3,
+          "lat": 25.554,
+          "lon": 72.96,
+          "elev_m": 244.8
+        },
+        {
+          "dist_km": 410.71,
+          "lat": 25.566,
+          "lon": 72.98,
+          "elev_m": 221.8
+        },
+        {
+          "dist_km": 413.12,
+          "lat": 25.578,
+          "lon": 73.0,
+          "elev_m": 253.4
+        },
+        {
+          "dist_km": 415.53,
+          "lat": 25.59,
+          "lon": 73.02,
+          "elev_m": 325.6
+        },
+        {
+          "dist_km": 417.94,
+          "lat": 25.602,
+          "lon": 73.04,
+          "elev_m": 191.9
+        },
+        {
+          "dist_km": 420.35,
+          "lat": 25.614,
+          "lon": 73.06,
+          "elev_m": 205.8
+        },
+        {
+          "dist_km": 422.76,
+          "lat": 25.626,
+          "lon": 73.08,
+          "elev_m": 201.8
+        },
+        {
+          "dist_km": 425.17,
+          "lat": 25.638,
+          "lon": 73.1,
+          "elev_m": 206.4
+        },
+        {
+          "dist_km": 427.58,
+          "lat": 25.65,
+          "lon": 73.12,
+          "elev_m": 211.1
+        },
+        {
+          "dist_km": 429.99,
+          "lat": 25.662,
+          "lon": 73.14,
+          "elev_m": 213.0
+        },
+        {
+          "dist_km": 432.4,
+          "lat": 25.674,
+          "lon": 73.16,
+          "elev_m": 217.2
+        },
+        {
+          "dist_km": 434.81,
+          "lat": 25.686,
+          "lon": 73.18,
+          "elev_m": 216.3
+        },
+        {
+          "dist_km": 437.22,
+          "lat": 25.698,
+          "lon": 73.2,
+          "elev_m": 204.7
+        },
+        {
+          "dist_km": 439.63,
+          "lat": 25.71,
+          "lon": 73.22,
+          "elev_m": 204.5
+        },
+        {
+          "dist_km": 442.04,
+          "lat": 25.722,
+          "lon": 73.24,
+          "elev_m": 209.9
+        },
+        {
+          "dist_km": 444.44,
+          "lat": 25.734,
+          "lon": 73.26,
+          "elev_m": 211.4
+        },
+        {
+          "dist_km": 446.85,
+          "lat": 25.746,
+          "lon": 73.28,
+          "elev_m": 213.4
+        },
+        {
+          "dist_km": 449.26,
+          "lat": 25.758,
+          "lon": 73.3,
+          "elev_m": 212.8
+        },
+        {
+          "dist_km": 451.67,
+          "lat": 25.77,
+          "lon": 73.32,
+          "elev_m": 217.2
+        },
+        {
+          "dist_km": 453.39,
+          "lat": 25.7834,
+          "lon": 73.3114,
+          "elev_m": 215.1
+        },
+        {
+          "dist_km": 455.12,
+          "lat": 25.7969,
+          "lon": 73.3029,
+          "elev_m": 219.2
+        },
+        {
+          "dist_km": 456.84,
+          "lat": 25.8103,
+          "lon": 73.2943,
+          "elev_m": 219.8
+        },
+        {
+          "dist_km": 458.56,
+          "lat": 25.8237,
+          "lon": 73.2857,
+          "elev_m": 213.8
+        },
+        {
+          "dist_km": 460.28,
+          "lat": 25.8371,
+          "lon": 73.2771,
+          "elev_m": 206.2
+        },
+        {
+          "dist_km": 462.0,
+          "lat": 25.8506,
+          "lon": 73.2686,
+          "elev_m": 203.1
+        },
+        {
+          "dist_km": 463.72,
+          "lat": 25.864,
+          "lon": 73.26,
+          "elev_m": 201.3
+        },
+        {
+          "dist_km": 465.44,
+          "lat": 25.8774,
+          "lon": 73.2514,
+          "elev_m": 200.0
+        },
+        {
+          "dist_km": 467.17,
+          "lat": 25.8909,
+          "lon": 73.2429,
+          "elev_m": 198.0
+        },
+        {
+          "dist_km": 468.89,
+          "lat": 25.9043,
+          "lon": 73.2343,
+          "elev_m": 197.4
+        },
+        {
+          "dist_km": 470.61,
+          "lat": 25.9177,
+          "lon": 73.2257,
+          "elev_m": 196.7
+        },
+        {
+          "dist_km": 472.33,
+          "lat": 25.9311,
+          "lon": 73.2171,
+          "elev_m": 196.6
+        },
+        {
+          "dist_km": 474.05,
+          "lat": 25.9446,
+          "lon": 73.2086,
+          "elev_m": 197.2
+        },
+        {
+          "dist_km": 475.77,
+          "lat": 25.958,
+          "lon": 73.2,
+          "elev_m": 197.3
+        },
+        {
+          "dist_km": 477.49,
+          "lat": 25.9714,
+          "lon": 73.1914,
+          "elev_m": 197.4
+        },
+        {
+          "dist_km": 479.22,
+          "lat": 25.9849,
+          "lon": 73.1829,
+          "elev_m": 200.0
+        },
+        {
+          "dist_km": 480.94,
+          "lat": 25.9983,
+          "lon": 73.1743,
+          "elev_m": 198.9
+        },
+        {
+          "dist_km": 482.66,
+          "lat": 26.0117,
+          "lon": 73.1657,
+          "elev_m": 200.0
+        },
+        {
+          "dist_km": 484.38,
+          "lat": 26.0251,
+          "lon": 73.1571,
+          "elev_m": 195.3
+        },
+        {
+          "dist_km": 486.1,
+          "lat": 26.0386,
+          "lon": 73.1486,
+          "elev_m": 197.0
+        },
+        {
+          "dist_km": 487.82,
+          "lat": 26.052,
+          "lon": 73.14,
+          "elev_m": 196.3
+        },
+        {
+          "dist_km": 489.55,
+          "lat": 26.0654,
+          "lon": 73.1314,
+          "elev_m": 194.6
+        },
+        {
+          "dist_km": 491.27,
+          "lat": 26.0789,
+          "lon": 73.1229,
+          "elev_m": 196.8
+        },
+        {
+          "dist_km": 492.99,
+          "lat": 26.0923,
+          "lon": 73.1143,
+          "elev_m": 195.1
+        },
+        {
+          "dist_km": 494.71,
+          "lat": 26.1057,
+          "lon": 73.1057,
+          "elev_m": 195.3
+        },
+        {
+          "dist_km": 496.43,
+          "lat": 26.1191,
+          "lon": 73.0971,
+          "elev_m": 195.5
+        },
+        {
+          "dist_km": 498.15,
+          "lat": 26.1326,
+          "lon": 73.0886,
+          "elev_m": 198.7
+        },
+        {
+          "dist_km": 499.87,
+          "lat": 26.146,
+          "lon": 73.08,
+          "elev_m": 198.9
+        },
+        {
+          "dist_km": 501.6,
+          "lat": 26.1594,
+          "lon": 73.0714,
+          "elev_m": 200.9
+        },
+        {
+          "dist_km": 503.32,
+          "lat": 26.1729,
+          "lon": 73.0629,
+          "elev_m": 199.9
+        },
+        {
+          "dist_km": 505.04,
+          "lat": 26.1863,
+          "lon": 73.0543,
+          "elev_m": 199.2
+        },
+        {
+          "dist_km": 506.76,
+          "lat": 26.1997,
+          "lon": 73.0457,
+          "elev_m": 200.5
+        },
+        {
+          "dist_km": 508.48,
+          "lat": 26.2131,
+          "lon": 73.0371,
+          "elev_m": 206.6
+        },
+        {
+          "dist_km": 510.2,
+          "lat": 26.2266,
+          "lon": 73.0286,
+          "elev_m": 216.3
+        },
+        {
+          "dist_km": 511.92,
+          "lat": 26.24,
+          "lon": 73.02,
+          "elev_m": 221.6
+        }
+      ]
+    },
+    "saurashtra_dholera_intertie": {
+      "id": "saurashtra_dholera_intertie",
+      "name": "Jamnagar -> Morbi -> Surendranagar -> Dholera SIR",
+      "subtitle": "Saurashtra Ceramics to Semiconductor/EV Greenfield Mesh (GJ)",
+      "role": "Connects existing Jamnagar desal base to Morbi gas/ceramic cluster and Dholera semiconductor/EV city.",
+      "total_km": 250.4,
+      "sources": [
+        "Copernicus_GLO90"
+      ],
+      "start_elev_m": 20.8,
+      "end_elev_m": 7.5,
+      "max_elev_m": 121.1,
+      "static_lift_m": 100.3,
+      "design_diam_m": 4.0,
+      "design_flow_m3_s": 16.0,
+      "design_flow_mld": 1382.4,
+      "tunnel_share": 0.08,
+      "milestones": [
+        {
+          "name": "Jamnagar Desal",
+          "dist_km": 0.0,
+          "elev_m": 20.8
+        },
+        {
+          "name": "Morbi Ceramics",
+          "dist_km": 89.0,
+          "elev_m": 44.9
+        },
+        {
+          "name": "Surendranagar",
+          "dist_km": 172.7,
+          "elev_m": 73.4
+        },
+        {
+          "name": "Dholera SIR",
+          "dist_km": 250.4,
+          "elev_m": 7.5
+        }
+      ],
+      "diameter_sweep": [
+        {
+          "pipe_diam_m": 2.0,
+          "flow_m3_s": 5.0,
+          "flow_mld": 432.0,
+          "velocity_m_s": 1.59,
+          "friction_head_m": 226.3,
+          "static_lift_m": 100.3,
+          "pump_kwh_m3": 1.085,
+          "pump_opex_inr_m3": 1.63,
+          "pipe_capex_om_inr_m3": 24.7,
+          "total_conveyance_inr_m3": 26.33,
+          "capex_cr_inr": 4029.0
+        },
+        {
+          "pipe_diam_m": 3.0,
+          "flow_m3_s": 10.0,
+          "flow_mld": 864.0,
+          "velocity_m_s": 1.41,
+          "friction_head_m": 119.2,
+          "static_lift_m": 100.3,
+          "pump_kwh_m3": 0.729,
+          "pump_opex_inr_m3": 1.09,
+          "pipe_capex_om_inr_m3": 21.35,
+          "total_conveyance_inr_m3": 22.45,
+          "capex_cr_inr": 6965.0
+        },
+        {
+          "pipe_diam_m": 4.0,
+          "flow_m3_s": 16.0,
+          "flow_mld": 1382.4,
+          "velocity_m_s": 1.27,
+          "friction_head_m": 72.4,
+          "static_lift_m": 100.3,
+          "pump_kwh_m3": 0.574,
+          "pump_opex_inr_m3": 0.86,
+          "pipe_capex_om_inr_m3": 19.68,
+          "total_conveyance_inr_m3": 20.54,
+          "capex_cr_inr": 10271.0
+        },
+        {
+          "pipe_diam_m": 5.0,
+          "flow_m3_s": 25.0,
+          "flow_mld": 2160.0,
+          "velocity_m_s": 1.27,
+          "friction_head_m": 57.9,
+          "static_lift_m": 100.3,
+          "pump_kwh_m3": 0.526,
+          "pump_opex_inr_m3": 0.79,
+          "pipe_capex_om_inr_m3": 17.02,
+          "total_conveyance_inr_m3": 17.81,
+          "capex_cr_inr": 13881.0
+        }
+      ],
+      "delivered_by_scenario": {
+        "baseline_2026": {
+          "coastal_desal_inr_m3": 64.14,
+          "pipe_capex_om_inr_m3": 19.68,
+          "pump_opex_inr_m3": 3.16,
+          "pump_kwh_m3": 0.574,
+          "total_system_kwh_m3": 3.67,
+          "delivered_inr_m3": 86.98,
+          "delivered_usd_m3": 1.023
+        },
+        "solar_flex_2032": {
+          "coastal_desal_inr_m3": 35.36,
+          "pipe_capex_om_inr_m3": 19.68,
+          "pump_opex_inr_m3": 1.38,
+          "pump_kwh_m3": 0.574,
+          "total_system_kwh_m3": 3.02,
+          "delivered_inr_m3": 56.42,
+          "delivered_usd_m3": 0.664
+        },
+        "breakthrough_2040": {
+          "coastal_desal_inr_m3": 16.64,
+          "pipe_capex_om_inr_m3": 19.68,
+          "pump_opex_inr_m3": 0.86,
+          "pump_kwh_m3": 0.574,
+          "total_system_kwh_m3": 2.42,
+          "delivered_inr_m3": 37.18,
+          "delivered_usd_m3": 0.437
+        },
+        "limit_80pct_2045": {
+          "coastal_desal_inr_m3": 10.14,
+          "pipe_capex_om_inr_m3": 19.68,
+          "pump_opex_inr_m3": 0.66,
+          "pump_kwh_m3": 0.574,
+          "total_system_kwh_m3": 2.22,
+          "delivered_inr_m3": 30.48,
+          "delivered_usd_m3": 0.359
+        }
+      },
+      "distance_checkpoints": [
+        {
+          "dist_km": 50,
+          "max_elev_m": 36.0,
+          "baseline_2026": 68.61,
+          "solar_flex_2032": 39.53,
+          "breakthrough_2040": 20.72,
+          "limit_80pct_2045": 14.18
+        },
+        {
+          "dist_km": 100,
+          "max_elev_m": 74.8,
+          "baseline_2026": 73.51,
+          "solar_flex_2032": 43.88,
+          "breakthrough_2040": 24.91,
+          "limit_80pct_2045": 18.32
+        },
+        {
+          "dist_km": 150,
+          "max_elev_m": 121.1,
+          "baseline_2026": 78.56,
+          "solar_flex_2032": 48.3,
+          "breakthrough_2040": 29.15,
+          "limit_80pct_2045": 22.48
+        },
+        {
+          "dist_km": 200,
+          "max_elev_m": 121.1,
+          "baseline_2026": 82.75,
+          "solar_flex_2032": 52.34,
+          "breakthrough_2040": 33.15,
+          "limit_80pct_2045": 26.46
+        },
+        {
+          "dist_km": 250.4,
+          "max_elev_m": 121.1,
+          "baseline_2026": 86.98,
+          "solar_flex_2032": 56.42,
+          "breakthrough_2040": 37.18,
+          "limit_80pct_2045": 30.48
+        }
+      ],
+      "osm_proximity_15km": {
+        "rail_corridors": 242,
+        "nh_trunk_corridors": 498,
+        "power_substations": 178,
+        "waterways_major": 380,
+        "quarries": 9,
+        "protected_forests": 1
+      },
+      "open_canal_evap_mcm_yr": 6.76,
+      "open_canal_evap_pct_of_flow": 1.49,
+      "points": [
+        {
+          "dist_km": 0.0,
+          "lat": 22.47,
+          "lon": 70.05,
+          "elev_m": 20.8
+        },
+        {
+          "dist_km": 2.54,
+          "lat": 22.48,
+          "lon": 70.0723,
+          "elev_m": 13.9
+        },
+        {
+          "dist_km": 5.09,
+          "lat": 22.49,
+          "lon": 70.0946,
+          "elev_m": 8.4
+        },
+        {
+          "dist_km": 7.63,
+          "lat": 22.5,
+          "lon": 70.1169,
+          "elev_m": 5.1
+        },
+        {
+          "dist_km": 10.17,
+          "lat": 22.51,
+          "lon": 70.1391,
+          "elev_m": 5.7
+        },
+        {
+          "dist_km": 12.72,
+          "lat": 22.52,
+          "lon": 70.1614,
+          "elev_m": 6.2
+        },
+        {
+          "dist_km": 15.26,
+          "lat": 22.53,
+          "lon": 70.1837,
+          "elev_m": 4.0
+        },
+        {
+          "dist_km": 17.8,
+          "lat": 22.54,
+          "lon": 70.206,
+          "elev_m": 12.2
+        },
+        {
+          "dist_km": 20.34,
+          "lat": 22.55,
+          "lon": 70.2283,
+          "elev_m": 18.0
+        },
+        {
+          "dist_km": 22.89,
+          "lat": 22.56,
+          "lon": 70.2506,
+          "elev_m": 21.1
+        },
+        {
+          "dist_km": 25.43,
+          "lat": 22.57,
+          "lon": 70.2729,
+          "elev_m": 18.0
+        },
+        {
+          "dist_km": 27.97,
+          "lat": 22.58,
+          "lon": 70.2951,
+          "elev_m": 22.1
+        },
+        {
+          "dist_km": 30.52,
+          "lat": 22.59,
+          "lon": 70.3174,
+          "elev_m": 26.1
+        },
+        {
+          "dist_km": 33.06,
+          "lat": 22.6,
+          "lon": 70.3397,
+          "elev_m": 26.0
+        },
+        {
+          "dist_km": 35.6,
+          "lat": 22.61,
+          "lon": 70.362,
+          "elev_m": 22.2
+        },
+        {
+          "dist_km": 38.15,
+          "lat": 22.62,
+          "lon": 70.3843,
+          "elev_m": 13.5
+        },
+        {
+          "dist_km": 40.69,
+          "lat": 22.63,
+          "lon": 70.4066,
+          "elev_m": 30.0
+        },
+        {
+          "dist_km": 43.23,
+          "lat": 22.64,
+          "lon": 70.4289,
+          "elev_m": 36.0
+        },
+        {
+          "dist_km": 45.77,
+          "lat": 22.65,
+          "lon": 70.4511,
+          "elev_m": 27.2
+        },
+        {
+          "dist_km": 48.32,
+          "lat": 22.66,
+          "lon": 70.4734,
+          "elev_m": 33.0
+        },
+        {
+          "dist_km": 50.86,
+          "lat": 22.67,
+          "lon": 70.4957,
+          "elev_m": 22.6
+        },
+        {
+          "dist_km": 53.4,
+          "lat": 22.68,
+          "lon": 70.518,
+          "elev_m": 27.4
+        },
+        {
+          "dist_km": 55.95,
+          "lat": 22.69,
+          "lon": 70.5403,
+          "elev_m": 20.1
+        },
+        {
+          "dist_km": 58.49,
+          "lat": 22.7,
+          "lon": 70.5626,
+          "elev_m": 25.9
+        },
+        {
+          "dist_km": 61.03,
+          "lat": 22.71,
+          "lon": 70.5849,
+          "elev_m": 27.0
+        },
+        {
+          "dist_km": 63.58,
+          "lat": 22.72,
+          "lon": 70.6071,
+          "elev_m": 28.2
+        },
+        {
+          "dist_km": 66.12,
+          "lat": 22.73,
+          "lon": 70.6294,
+          "elev_m": 28.7
+        },
+        {
+          "dist_km": 68.66,
+          "lat": 22.74,
+          "lon": 70.6517,
+          "elev_m": 31.9
+        },
+        {
+          "dist_km": 71.2,
+          "lat": 22.75,
+          "lon": 70.674,
+          "elev_m": 39.4
+        },
+        {
+          "dist_km": 73.75,
+          "lat": 22.76,
+          "lon": 70.6963,
+          "elev_m": 37.7
+        },
+        {
+          "dist_km": 76.29,
+          "lat": 22.77,
+          "lon": 70.7186,
+          "elev_m": 41.1
+        },
+        {
+          "dist_km": 78.83,
+          "lat": 22.78,
+          "lon": 70.7409,
+          "elev_m": 48.9
+        },
+        {
+          "dist_km": 81.38,
+          "lat": 22.79,
+          "lon": 70.7631,
+          "elev_m": 48.3
+        },
+        {
+          "dist_km": 83.92,
+          "lat": 22.8,
+          "lon": 70.7854,
+          "elev_m": 50.3
+        },
+        {
+          "dist_km": 86.46,
+          "lat": 22.81,
+          "lon": 70.8077,
+          "elev_m": 44.2
+        },
+        {
+          "dist_km": 89.01,
+          "lat": 22.82,
+          "lon": 70.83,
+          "elev_m": 44.9
+        },
+        {
+          "dist_km": 91.39,
+          "lat": 22.8174,
+          "lon": 70.8531,
+          "elev_m": 52.0
+        },
+        {
+          "dist_km": 93.78,
+          "lat": 22.8149,
+          "lon": 70.8763,
+          "elev_m": 58.5
+        },
+        {
+          "dist_km": 96.17,
+          "lat": 22.8123,
+          "lon": 70.8994,
+          "elev_m": 74.8
+        },
+        {
+          "dist_km": 98.56,
+          "lat": 22.8097,
+          "lon": 70.9226,
+          "elev_m": 71.6
+        },
+        {
+          "dist_km": 100.95,
+          "lat": 22.8071,
+          "lon": 70.9457,
+          "elev_m": 82.0
+        },
+        {
+          "dist_km": 103.34,
+          "lat": 22.8046,
+          "lon": 70.9689,
+          "elev_m": 94.5
+        },
+        {
+          "dist_km": 105.73,
+          "lat": 22.802,
+          "lon": 70.992,
+          "elev_m": 107.9
+        },
+        {
+          "dist_km": 108.12,
+          "lat": 22.7994,
+          "lon": 71.0151,
+          "elev_m": 94.0
+        },
+        {
+          "dist_km": 110.51,
+          "lat": 22.7969,
+          "lon": 71.0383,
+          "elev_m": 96.7
+        },
+        {
+          "dist_km": 112.9,
+          "lat": 22.7943,
+          "lon": 71.0614,
+          "elev_m": 98.5
+        },
+        {
+          "dist_km": 115.29,
+          "lat": 22.7917,
+          "lon": 71.0846,
+          "elev_m": 98.3
+        },
+        {
+          "dist_km": 117.68,
+          "lat": 22.7891,
+          "lon": 71.1077,
+          "elev_m": 93.3
+        },
+        {
+          "dist_km": 120.07,
+          "lat": 22.7866,
+          "lon": 71.1309,
+          "elev_m": 89.3
+        },
+        {
+          "dist_km": 122.46,
+          "lat": 22.784,
+          "lon": 71.154,
+          "elev_m": 79.3
+        },
+        {
+          "dist_km": 124.85,
+          "lat": 22.7814,
+          "lon": 71.1771,
+          "elev_m": 87.7
+        },
+        {
+          "dist_km": 127.24,
+          "lat": 22.7789,
+          "lon": 71.2003,
+          "elev_m": 94.9
+        },
+        {
+          "dist_km": 129.63,
+          "lat": 22.7763,
+          "lon": 71.2234,
+          "elev_m": 86.6
+        },
+        {
+          "dist_km": 132.02,
+          "lat": 22.7737,
+          "lon": 71.2466,
+          "elev_m": 90.4
+        },
+        {
+          "dist_km": 134.41,
+          "lat": 22.7711,
+          "lon": 71.2697,
+          "elev_m": 93.0
+        },
+        {
+          "dist_km": 136.8,
+          "lat": 22.7686,
+          "lon": 71.2929,
+          "elev_m": 96.5
+        },
+        {
+          "dist_km": 139.19,
+          "lat": 22.766,
+          "lon": 71.316,
+          "elev_m": 103.8
+        },
+        {
+          "dist_km": 141.58,
+          "lat": 22.7634,
+          "lon": 71.3391,
+          "elev_m": 117.8
+        },
+        {
+          "dist_km": 143.97,
+          "lat": 22.7609,
+          "lon": 71.3623,
+          "elev_m": 121.1
+        },
+        {
+          "dist_km": 146.36,
+          "lat": 22.7583,
+          "lon": 71.3854,
+          "elev_m": 120.8
+        },
+        {
+          "dist_km": 148.75,
+          "lat": 22.7557,
+          "lon": 71.4086,
+          "elev_m": 113.5
+        },
+        {
+          "dist_km": 151.14,
+          "lat": 22.7531,
+          "lon": 71.4317,
+          "elev_m": 109.8
+        },
+        {
+          "dist_km": 153.53,
+          "lat": 22.7506,
+          "lon": 71.4549,
+          "elev_m": 105.0
+        },
+        {
+          "dist_km": 155.92,
+          "lat": 22.748,
+          "lon": 71.478,
+          "elev_m": 102.5
+        },
+        {
+          "dist_km": 158.31,
+          "lat": 22.7454,
+          "lon": 71.5011,
+          "elev_m": 97.6
+        },
+        {
+          "dist_km": 160.7,
+          "lat": 22.7429,
+          "lon": 71.5243,
+          "elev_m": 99.0
+        },
+        {
+          "dist_km": 163.09,
+          "lat": 22.7403,
+          "lon": 71.5474,
+          "elev_m": 90.8
+        },
+        {
+          "dist_km": 165.48,
+          "lat": 22.7377,
+          "lon": 71.5706,
+          "elev_m": 81.9
+        },
+        {
+          "dist_km": 167.87,
+          "lat": 22.7351,
+          "lon": 71.5937,
+          "elev_m": 85.3
+        },
+        {
+          "dist_km": 170.26,
+          "lat": 22.7326,
+          "lon": 71.6169,
+          "elev_m": 77.4
+        },
+        {
+          "dist_km": 172.65,
+          "lat": 22.73,
+          "lon": 71.64,
+          "elev_m": 73.4
+        },
+        {
+          "dist_km": 174.87,
+          "lat": 22.7163,
+          "lon": 71.6557,
+          "elev_m": 67.3
+        },
+        {
+          "dist_km": 177.09,
+          "lat": 22.7026,
+          "lon": 71.6714,
+          "elev_m": 71.6
+        },
+        {
+          "dist_km": 179.31,
+          "lat": 22.6889,
+          "lon": 71.6871,
+          "elev_m": 62.5
+        },
+        {
+          "dist_km": 181.53,
+          "lat": 22.6751,
+          "lon": 71.7029,
+          "elev_m": 57.5
+        },
+        {
+          "dist_km": 183.76,
+          "lat": 22.6614,
+          "lon": 71.7186,
+          "elev_m": 56.1
+        },
+        {
+          "dist_km": 185.98,
+          "lat": 22.6477,
+          "lon": 71.7343,
+          "elev_m": 54.4
+        },
+        {
+          "dist_km": 188.2,
+          "lat": 22.634,
+          "lon": 71.75,
+          "elev_m": 52.7
+        },
+        {
+          "dist_km": 190.42,
+          "lat": 22.6203,
+          "lon": 71.7657,
+          "elev_m": 51.2
+        },
+        {
+          "dist_km": 192.64,
+          "lat": 22.6066,
+          "lon": 71.7814,
+          "elev_m": 49.5
+        },
+        {
+          "dist_km": 194.86,
+          "lat": 22.5929,
+          "lon": 71.7971,
+          "elev_m": 47.0
+        },
+        {
+          "dist_km": 197.08,
+          "lat": 22.5791,
+          "lon": 71.8129,
+          "elev_m": 43.9
+        },
+        {
+          "dist_km": 199.3,
+          "lat": 22.5654,
+          "lon": 71.8286,
+          "elev_m": 43.3
+        },
+        {
+          "dist_km": 201.52,
+          "lat": 22.5517,
+          "lon": 71.8443,
+          "elev_m": 39.0
+        },
+        {
+          "dist_km": 203.74,
+          "lat": 22.538,
+          "lon": 71.86,
+          "elev_m": 34.3
+        },
+        {
+          "dist_km": 205.96,
+          "lat": 22.5243,
+          "lon": 71.8757,
+          "elev_m": 31.4
+        },
+        {
+          "dist_km": 208.18,
+          "lat": 22.5106,
+          "lon": 71.8914,
+          "elev_m": 28.3
+        },
+        {
+          "dist_km": 210.4,
+          "lat": 22.4969,
+          "lon": 71.9071,
+          "elev_m": 25.3
+        },
+        {
+          "dist_km": 212.63,
+          "lat": 22.4831,
+          "lon": 71.9229,
+          "elev_m": 22.6
+        },
+        {
+          "dist_km": 214.85,
+          "lat": 22.4694,
+          "lon": 71.9386,
+          "elev_m": 20.5
+        },
+        {
+          "dist_km": 217.07,
+          "lat": 22.4557,
+          "lon": 71.9543,
+          "elev_m": 19.3
+        },
+        {
+          "dist_km": 219.29,
+          "lat": 22.442,
+          "lon": 71.97,
+          "elev_m": 18.8
+        },
+        {
+          "dist_km": 221.51,
+          "lat": 22.4283,
+          "lon": 71.9857,
+          "elev_m": 17.6
+        },
+        {
+          "dist_km": 223.73,
+          "lat": 22.4146,
+          "lon": 72.0014,
+          "elev_m": 16.8
+        },
+        {
+          "dist_km": 225.95,
+          "lat": 22.4009,
+          "lon": 72.0171,
+          "elev_m": 15.8
+        },
+        {
+          "dist_km": 228.17,
+          "lat": 22.3871,
+          "lon": 72.0329,
+          "elev_m": 14.3
+        },
+        {
+          "dist_km": 230.39,
+          "lat": 22.3734,
+          "lon": 72.0486,
+          "elev_m": 12.2
+        },
+        {
+          "dist_km": 232.61,
+          "lat": 22.3597,
+          "lon": 72.0643,
+          "elev_m": 11.2
+        },
+        {
+          "dist_km": 234.83,
+          "lat": 22.346,
+          "lon": 72.08,
+          "elev_m": 10.6
+        },
+        {
+          "dist_km": 237.05,
+          "lat": 22.3323,
+          "lon": 72.0957,
+          "elev_m": 9.7
+        },
+        {
+          "dist_km": 239.28,
+          "lat": 22.3186,
+          "lon": 72.1114,
+          "elev_m": 9.7
+        },
+        {
+          "dist_km": 241.5,
+          "lat": 22.3049,
+          "lon": 72.1271,
+          "elev_m": 9.4
+        },
+        {
+          "dist_km": 243.72,
+          "lat": 22.2911,
+          "lon": 72.1429,
+          "elev_m": 9.3
+        },
+        {
+          "dist_km": 245.94,
+          "lat": 22.2774,
+          "lon": 72.1586,
+          "elev_m": 8.9
+        },
+        {
+          "dist_km": 248.16,
+          "lat": 22.2637,
+          "lon": 72.1743,
+          "elev_m": 8.6
+        },
+        {
+          "dist_km": 250.38,
+          "lat": 22.25,
+          "lon": 72.19,
+          "elev_m": 7.5
+        }
+      ]
+    }
+  },
+  "district_climate": [
+    {
+      "censuscode": 468,
+      "district": "Kachchh",
+      "state": "Gujarat",
+      "pop_2011_m": 2.09,
+      "pop_2026_est_m": 2.51,
+      "elev_mean_m": 26.4,
+      "annual_rain_mm": 511.9,
+      "jjas_rain_mm": 475.8,
+      "wet_days": 30.9,
+      "pet_mm": 1665.3,
+      "p_minus_pet_mm": -1153.5,
+      "rx1day_mm": 84.2,
+      "whiplash_index": 0.563,
+      "dual_significant_whiplash": true
+    },
+    {
+      "censuscode": 469,
+      "district": "Banas Kantha",
+      "state": "Gujarat",
+      "pop_2011_m": 3.12,
+      "pop_2026_est_m": 3.74,
+      "elev_mean_m": 135.2,
+      "annual_rain_mm": 649.8,
+      "jjas_rain_mm": 612.8,
+      "wet_days": 36.8,
+      "pet_mm": 1789.2,
+      "p_minus_pet_mm": -1139.3,
+      "rx1day_mm": 90.5,
+      "whiplash_index": 0.642,
+      "dual_significant_whiplash": true
+    },
+    {
+      "censuscode": 470,
+      "district": "Patan",
+      "state": "Gujarat",
+      "pop_2011_m": 1.34,
+      "pop_2026_est_m": 1.61,
+      "elev_mean_m": 48.5,
+      "annual_rain_mm": 634.2,
+      "jjas_rain_mm": 600.3,
+      "wet_days": 35.1,
+      "pet_mm": 1762.6,
+      "p_minus_pet_mm": -1128.4,
+      "rx1day_mm": 86.3,
+      "whiplash_index": 0.599,
+      "dual_significant_whiplash": false
+    },
+    {
+      "censuscode": 475,
+      "district": "Surendranagar",
+      "state": "Gujarat",
+      "pop_2011_m": 1.76,
+      "pop_2026_est_m": 2.11,
+      "elev_mean_m": 72.7,
+      "annual_rain_mm": 672.6,
+      "jjas_rain_mm": 638.7,
+      "wet_days": 41.3,
+      "pet_mm": 1779.5,
+      "p_minus_pet_mm": -1106.9,
+      "rx1day_mm": 86.1,
+      "whiplash_index": 0.562,
+      "dual_significant_whiplash": false
+    },
+    {
+      "censuscode": 474,
+      "district": "Ahmadabad",
+      "state": "Gujarat",
+      "pop_2011_m": 7.21,
+      "pop_2026_est_m": 8.66,
+      "elev_mean_m": 22.8,
+      "annual_rain_mm": 759.3,
+      "jjas_rain_mm": 726.4,
+      "wet_days": 47.1,
+      "pet_mm": 1815.2,
+      "p_minus_pet_mm": -1055.9,
+      "rx1day_mm": 84.6,
+      "whiplash_index": 0.219,
+      "dual_significant_whiplash": false
+    },
+    {
+      "censuscode": 471,
+      "district": "Mahesana",
+      "state": "Gujarat",
+      "pop_2011_m": 2.04,
+      "pop_2026_est_m": 2.44,
+      "elev_mean_m": 106.9,
+      "annual_rain_mm": 773.1,
+      "jjas_rain_mm": 738.1,
+      "wet_days": 42.7,
+      "pet_mm": 1801.8,
+      "p_minus_pet_mm": -1028.7,
+      "rx1day_mm": 98.6,
+      "whiplash_index": 0.533,
+      "dual_significant_whiplash": false
+    },
+    {
+      "censuscode": 473,
+      "district": "Gandhinagar",
+      "state": "Gujarat",
+      "pop_2011_m": 1.39,
+      "pop_2026_est_m": 1.67,
+      "elev_mean_m": 80.5,
+      "annual_rain_mm": 839.3,
+      "jjas_rain_mm": 803.8,
+      "wet_days": 43.6,
+      "pet_mm": 1806.3,
+      "p_minus_pet_mm": -967.0,
+      "rx1day_mm": 102.8,
+      "whiplash_index": 0.509,
+      "dual_significant_whiplash": false
+    },
+    {
+      "censuscode": 477,
+      "district": "Jamnagar",
+      "state": "Gujarat",
+      "pop_2011_m": 2.16,
+      "pop_2026_est_m": 2.59,
+      "elev_mean_m": 52.7,
+      "annual_rain_mm": 772.5,
+      "jjas_rain_mm": 734.0,
+      "wet_days": 37.5,
+      "pet_mm": 1635.7,
+      "p_minus_pet_mm": -863.1,
+      "rx1day_mm": 106.8,
+      "whiplash_index": 1.361,
+      "dual_significant_whiplash": true
+    },
+    {
+      "censuscode": 114,
+      "district": "Jaisalmer",
+      "state": "Rajasthan",
+      "pop_2011_m": 0.67,
+      "pop_2026_est_m": 0.8,
+      "elev_mean_m": 167.8,
+      "annual_rain_mm": 240.7,
+      "jjas_rain_mm": 202.2,
+      "wet_days": 21.0,
+      "pet_mm": 1819.3,
+      "p_minus_pet_mm": -1578.6,
+      "rx1day_mm": 40.3,
+      "whiplash_index": 0.415,
+      "dual_significant_whiplash": false
+    },
+    {
+      "censuscode": 113,
+      "district": "Jodhpur",
+      "state": "Rajasthan",
+      "pop_2011_m": 3.69,
+      "pop_2026_est_m": 4.42,
+      "elev_mean_m": 258.2,
+      "annual_rain_mm": 345.9,
+      "jjas_rain_mm": 304.1,
+      "wet_days": 30.9,
+      "pet_mm": 1830.2,
+      "p_minus_pet_mm": -1484.3,
+      "rx1day_mm": 39.8,
+      "whiplash_index": -0.247,
+      "dual_significant_whiplash": false
+    },
+    {
+      "censuscode": 115,
+      "district": "Barmer",
+      "state": "Rajasthan",
+      "pop_2011_m": 2.6,
+      "pop_2026_est_m": 3.12,
+      "elev_mean_m": 164.8,
+      "annual_rain_mm": 346.4,
+      "jjas_rain_mm": 310.0,
+      "wet_days": 26.8,
+      "pet_mm": 1814.2,
+      "p_minus_pet_mm": -1467.8,
+      "rx1day_mm": 49.1,
+      "whiplash_index": 0.634,
+      "dual_significant_whiplash": true
+    },
+    {
+      "censuscode": 116,
+      "district": "Jalor",
+      "state": "Rajasthan",
+      "pop_2011_m": 1.83,
+      "pop_2026_est_m": 2.19,
+      "elev_mean_m": 134.7,
+      "annual_rain_mm": 489.3,
+      "jjas_rain_mm": 452.0,
+      "wet_days": 32.0,
+      "pet_mm": 1811.8,
+      "p_minus_pet_mm": -1322.6,
+      "rx1day_mm": 73.2,
+      "whiplash_index": 0.005,
+      "dual_significant_whiplash": false
+    },
+    {
+      "censuscode": 118,
+      "district": "Pali",
+      "state": "Rajasthan",
+      "pop_2011_m": 2.04,
+      "pop_2026_est_m": 2.45,
+      "elev_mean_m": 293.9,
+      "annual_rain_mm": 557.6,
+      "jjas_rain_mm": 512.2,
+      "wet_days": 40.3,
+      "pet_mm": 1760.9,
+      "p_minus_pet_mm": -1203.2,
+      "rx1day_mm": 66.5,
+      "whiplash_index": 0.05,
+      "dual_significant_whiplash": false
+    },
+    {
+      "censuscode": 117,
+      "district": "Sirohi",
+      "state": "Rajasthan",
+      "pop_2011_m": 1.04,
+      "pop_2026_est_m": 1.24,
+      "elev_mean_m": 322.0,
+      "annual_rain_mm": 764.0,
+      "jjas_rain_mm": 716.1,
+      "wet_days": 43.7,
+      "pet_mm": 1803.3,
+      "p_minus_pet_mm": -1039.4,
+      "rx1day_mm": 94.5,
+      "whiplash_index": 0.42,
+      "dual_significant_whiplash": false
+    }
+  ],
+  "demand": {
+    "delivery_price_nodes": {
+      "kutch_100km": {
+        "label": "Kutch / Khavda Hub (~100 km)",
+        "rates": {
+          "baseline_2026": 72.58,
+          "solar_flex_2032": 43.07,
+          "breakthrough_2040": 24.14,
+          "limit_80pct_2045": 17.55
+        }
+      },
+      "barmer_460km": {
+        "label": "Sanchore -> Barmer / Pachpadra (~460 km)",
+        "rates": {
+          "baseline_2026": 101.28,
+          "solar_flex_2032": 69.33,
+          "breakthrough_2040": 49.69,
+          "limit_80pct_2045": 42.83
+        }
+      },
+      "jodhpur_495km": {
+        "label": "Pali -> Jodhpur Belt (~495 km)",
+        "rates": {
+          "baseline_2026": 109.05,
+          "solar_flex_2032": 75.76,
+          "breakthrough_2040": 55.73,
+          "limit_80pct_2045": 48.72
+        }
+      }
+    },
+    "industries": [
+      {
+        "id": "semiconductor_battery",
+        "name": "Semiconductor Fabs, Solar Wafers & Battery Gigafactories",
+        "unit": "per 1 wafer / equiv. $1,000 output",
+        "gross_m3_per_unit": 10.0,
+        "recycle_rate": 0.78,
+        "product_value_inr_per_unit": 85000.0,
+        "typical_plant_net_mld": 25.0,
+        "target_nodes": "Dholera SIR, Sanand, Mundra/Khavda",
+        "synergy": "High-purity RO permeate is already ultrapure-grade feed; lowest UPW polishing cost.",
+        "net_m3_per_unit": 2.2,
+        "value_density_inr_per_net_m3": 38636.0,
+        "max_affordable_inr_m3_at_2pct": 772.7,
+        "water_cost_pct_of_value": {
+          "kutch_100km": {
+            "baseline_2026": 0.188,
+            "solar_flex_2032": 0.111,
+            "breakthrough_2040": 0.062,
+            "limit_80pct_2045": 0.045
+          },
+          "barmer_460km": {
+            "baseline_2026": 0.262,
+            "solar_flex_2032": 0.179,
+            "breakthrough_2040": 0.129,
+            "limit_80pct_2045": 0.111
+          },
+          "jodhpur_495km": {
+            "baseline_2026": 0.282,
+            "solar_flex_2032": 0.196,
+            "breakthrough_2040": 0.144,
+            "limit_80pct_2045": 0.126
+          }
+        },
+        "viable_barmer_2040": true
+      },
+      {
+        "id": "ai_datacenter",
+        "name": "Hyperscale AI / Compute Data Centers (Closed-Loop Liquid)",
+        "unit": "per MWh compute load",
+        "gross_m3_per_unit": 1.2,
+        "recycle_rate": 0.75,
+        "product_value_inr_per_unit": 18000.0,
+        "typical_plant_net_mld": 8.0,
+        "target_nodes": "Khavda RE Zone, Barmer, Jodhpur",
+        "synergy": "Co-located with GW-scale Kutch/Thar solar + closed-loop adiabatic chillers.",
+        "net_m3_per_unit": 0.3,
+        "value_density_inr_per_net_m3": 60000.0,
+        "max_affordable_inr_m3_at_2pct": 1200.0,
+        "water_cost_pct_of_value": {
+          "kutch_100km": {
+            "baseline_2026": 0.121,
+            "solar_flex_2032": 0.072,
+            "breakthrough_2040": 0.04,
+            "limit_80pct_2045": 0.029
+          },
+          "barmer_460km": {
+            "baseline_2026": 0.169,
+            "solar_flex_2032": 0.116,
+            "breakthrough_2040": 0.083,
+            "limit_80pct_2045": 0.071
+          },
+          "jodhpur_495km": {
+            "baseline_2026": 0.182,
+            "solar_flex_2032": 0.126,
+            "breakthrough_2040": 0.093,
+            "limit_80pct_2045": 0.081
+          }
+        },
+        "viable_barmer_2040": true
+      },
+      {
+        "id": "green_hydrogen",
+        "name": "Green Hydrogen & Green Ammonia (Electrolysis + Cooling)",
+        "unit": "per tonne H2",
+        "gross_m3_per_unit": 22.0,
+        "recycle_rate": 0.35,
+        "product_value_inr_per_unit": 220000.0,
+        "typical_plant_net_mld": 35.0,
+        "target_nodes": "Kandla, Mundra, Khavda, Barmer",
+        "synergy": "Stoichiometric feed is 9 t water/t H2; even at Rs 80/m^3 water is <0.6% of H2 cost.",
+        "net_m3_per_unit": 14.3,
+        "value_density_inr_per_net_m3": 15385.0,
+        "max_affordable_inr_m3_at_2pct": 307.7,
+        "water_cost_pct_of_value": {
+          "kutch_100km": {
+            "baseline_2026": 0.472,
+            "solar_flex_2032": 0.28,
+            "breakthrough_2040": 0.157,
+            "limit_80pct_2045": 0.114
+          },
+          "barmer_460km": {
+            "baseline_2026": 0.658,
+            "solar_flex_2032": 0.451,
+            "breakthrough_2040": 0.323,
+            "limit_80pct_2045": 0.278
+          },
+          "jodhpur_495km": {
+            "baseline_2026": 0.709,
+            "solar_flex_2032": 0.492,
+            "breakthrough_2040": 0.362,
+            "limit_80pct_2045": 0.317
+          }
+        },
+        "viable_barmer_2040": true
+      },
+      {
+        "id": "refining_brine_chem",
+        "name": "Refining, Petrochemicals & Brine Chlor-Alkali / Mg(OH)2",
+        "unit": "per tonne refined/chem output",
+        "gross_m3_per_unit": 2.8,
+        "recycle_rate": 0.7,
+        "product_value_inr_per_unit": 62000.0,
+        "typical_plant_net_mld": 90.0,
+        "target_nodes": "Pachpadra (Barmer), Jamnagar, Kandla/Mundra",
+        "synergy": "Consumes desalinated freshwater inland AND turns coastal reject brine into NaOH/Cl2/Mg.",
+        "net_m3_per_unit": 0.84,
+        "value_density_inr_per_net_m3": 73810.0,
+        "max_affordable_inr_m3_at_2pct": 1476.2,
+        "water_cost_pct_of_value": {
+          "kutch_100km": {
+            "baseline_2026": 0.098,
+            "solar_flex_2032": 0.058,
+            "breakthrough_2040": 0.033,
+            "limit_80pct_2045": 0.024
+          },
+          "barmer_460km": {
+            "baseline_2026": 0.137,
+            "solar_flex_2032": 0.094,
+            "breakthrough_2040": 0.067,
+            "limit_80pct_2045": 0.058
+          },
+          "jodhpur_495km": {
+            "baseline_2026": 0.148,
+            "solar_flex_2032": 0.103,
+            "breakthrough_2040": 0.076,
+            "limit_80pct_2045": 0.066
+          }
+        },
+        "viable_barmer_2040": true
+      },
+      {
+        "id": "ceramics_green_steel",
+        "name": "Ceramics, Float Glass & H2-DRI Green Steel",
+        "unit": "per tonne product",
+        "gross_m3_per_unit": 3.2,
+        "recycle_rate": 0.75,
+        "product_value_inr_per_unit": 45000.0,
+        "typical_plant_net_mld": 18.0,
+        "target_nodes": "Morbi, Kutch, Barmer",
+        "synergy": "Replaces depleted Saurashtra/Thar groundwater in Morbi & green-iron clusters.",
+        "net_m3_per_unit": 0.8,
+        "value_density_inr_per_net_m3": 56250.0,
+        "max_affordable_inr_m3_at_2pct": 1125.0,
+        "water_cost_pct_of_value": {
+          "kutch_100km": {
+            "baseline_2026": 0.129,
+            "solar_flex_2032": 0.077,
+            "breakthrough_2040": 0.043,
+            "limit_80pct_2045": 0.031
+          },
+          "barmer_460km": {
+            "baseline_2026": 0.18,
+            "solar_flex_2032": 0.123,
+            "breakthrough_2040": 0.088,
+            "limit_80pct_2045": 0.076
+          },
+          "jodhpur_495km": {
+            "baseline_2026": 0.194,
+            "solar_flex_2032": 0.135,
+            "breakthrough_2040": 0.099,
+            "limit_80pct_2045": 0.087
+          }
+        },
+        "viable_barmer_2040": true
+      },
+      {
+        "id": "zld_textiles",
+        "name": "ZLD Textile & Dyeing Parks (Balotra / Pali / Jodhpur)",
+        "unit": "per tonne finished fabric",
+        "gross_m3_per_unit": 65.0,
+        "recycle_rate": 0.85,
+        "product_value_inr_per_unit": 280000.0,
+        "typical_plant_net_mld": 30.0,
+        "target_nodes": "Balotra (Barmer), Pali, Jodhpur",
+        "synergy": "Eliminates Luni basin industrial effluent conflict via 85% ZLD closed-loop + reliable makeup.",
+        "net_m3_per_unit": 9.75,
+        "value_density_inr_per_net_m3": 28718.0,
+        "max_affordable_inr_m3_at_2pct": 574.4,
+        "water_cost_pct_of_value": {
+          "kutch_100km": {
+            "baseline_2026": 0.253,
+            "solar_flex_2032": 0.15,
+            "breakthrough_2040": 0.084,
+            "limit_80pct_2045": 0.061
+          },
+          "barmer_460km": {
+            "baseline_2026": 0.353,
+            "solar_flex_2032": 0.241,
+            "breakthrough_2040": 0.173,
+            "limit_80pct_2045": 0.149
+          },
+          "jodhpur_495km": {
+            "baseline_2026": 0.38,
+            "solar_flex_2032": 0.264,
+            "breakthrough_2040": 0.194,
+            "limit_80pct_2045": 0.17
+          }
+        },
+        "viable_barmer_2040": true
+      },
+      {
+        "id": "cea_hydroponics",
+        "name": "Controlled-Environment Hydroponic / Shade-Net Horticulture",
+        "unit": "per tonne high-value produce",
+        "gross_m3_per_unit": 28.0,
+        "recycle_rate": 0.55,
+        "product_value_inr_per_unit": 75000.0,
+        "typical_plant_net_mld": 12.0,
+        "target_nodes": "Sanchore, Barmer, Kutch Agro-Parks",
+        "synergy": "90% lower evapotranspiration than open-field Thar farming; works under 2040-2045 delivered rates.",
+        "net_m3_per_unit": 12.6,
+        "value_density_inr_per_net_m3": 5952.0,
+        "max_affordable_inr_m3_at_2pct": 119.0,
+        "water_cost_pct_of_value": {
+          "kutch_100km": {
+            "baseline_2026": 1.219,
+            "solar_flex_2032": 0.724,
+            "breakthrough_2040": 0.406,
+            "limit_80pct_2045": 0.295
+          },
+          "barmer_460km": {
+            "baseline_2026": 1.702,
+            "solar_flex_2032": 1.165,
+            "breakthrough_2040": 0.835,
+            "limit_80pct_2045": 0.72
+          },
+          "jodhpur_495km": {
+            "baseline_2026": 1.832,
+            "solar_flex_2032": 1.273,
+            "breakthrough_2040": 0.936,
+            "limit_80pct_2045": 0.818
+          }
+        },
+        "viable_barmer_2040": true
+      },
+      {
+        "id": "open_field_staples",
+        "name": "Open-Field Staple Crops (Wheat / Cotton / Sugarcane) [Control]",
+        "unit": "per tonne grain/crop",
+        "gross_m3_per_unit": 1400.0,
+        "recycle_rate": 0.0,
+        "product_value_inr_per_unit": 24000.0,
+        "typical_plant_net_mld": 200.0,
+        "target_nodes": "Negative control (must use monsoon/Narmada/treated return flows)",
+        "synergy": "Direct desal fails physics; instead, shifting cities/industry onto desal frees Narmada & urban reuse water for farms.",
+        "net_m3_per_unit": 1400.0,
+        "value_density_inr_per_net_m3": 17.0,
+        "max_affordable_inr_m3_at_2pct": 0.3,
+        "water_cost_pct_of_value": {
+          "kutch_100km": {
+            "baseline_2026": 423.383,
+            "solar_flex_2032": 251.242,
+            "breakthrough_2040": 140.817,
+            "limit_80pct_2045": 102.375
+          },
+          "barmer_460km": {
+            "baseline_2026": 590.8,
+            "solar_flex_2032": 404.425,
+            "breakthrough_2040": 289.858,
+            "limit_80pct_2045": 249.842
+          },
+          "jodhpur_495km": {
+            "baseline_2026": 636.125,
+            "solar_flex_2032": 441.933,
+            "breakthrough_2040": 325.092,
+            "limit_80pct_2045": 284.2
+          }
+        },
+        "viable_barmer_2040": false
+      }
+    ],
+    "urban_archetypes": [
+      {
+        "id": "greenfield_industrial_city",
+        "name": "Greenfield Solar-Industrial City (Khavda / Dholera / Pachpadra)",
+        "pop_target_m": 1.5,
+        "gross_lpcd": 135.0,
+        "reuse_pct": 72.0,
+        "net_desal_makeup_lpcd": 37.8,
+        "net_mld_per_1m_pop": 37.8,
+        "peri_urban_agri_return_mld_per_1m": 17.6,
+        "hh_gross_m3_month": 18.2,
+        "hh_net_makeup_m3_month": 5.1,
+        "hh_monthly_makeup_bill_inr": {
+          "baseline_2026": 370.0,
+          "solar_flex_2032": 220.0,
+          "breakthrough_2040": 123.0,
+          "limit_80pct_2045": 90.0
+        },
+        "location_note": "Dual potable/recycled piping built from Day 1; ~100 km from coast."
+      },
+      {
+        "id": "spine_quasi_urban_hub",
+        "name": "Spine Quasi-Urban Logistics & Agro-Tech Hub (Sanchore / Barmer)",
+        "pop_target_m": 1.0,
+        "gross_lpcd": 125.0,
+        "reuse_pct": 65.0,
+        "net_desal_makeup_lpcd": 43.8,
+        "net_mld_per_1m_pop": 43.8,
+        "peri_urban_agri_return_mld_per_1m": 25.0,
+        "hh_gross_m3_month": 16.9,
+        "hh_net_makeup_m3_month": 5.9,
+        "hh_monthly_makeup_bill_inr": {
+          "baseline_2026": 598.0,
+          "solar_flex_2032": 409.0,
+          "breakthrough_2040": 293.0,
+          "limit_80pct_2045": 253.0
+        },
+        "location_note": "New town anchored at Sanchore Narmada intertie & Barmer refinery/MAR storage."
+      },
+      {
+        "id": "desert_metro_retrofit",
+        "name": "Existing Arid Metro Buffer (Jodhpur / Pali / Bhuj-Gandhidham)",
+        "pop_target_m": 3.0,
+        "gross_lpcd": 140.0,
+        "reuse_pct": 55.0,
+        "net_desal_makeup_lpcd": 63.0,
+        "net_mld_per_1m_pop": 63.0,
+        "peri_urban_agri_return_mld_per_1m": 42.0,
+        "hh_gross_m3_month": 18.9,
+        "hh_net_makeup_m3_month": 8.5,
+        "hh_monthly_makeup_bill_inr": {
+          "baseline_2026": 927.0,
+          "solar_flex_2032": 644.0,
+          "breakthrough_2040": 474.0,
+          "limit_80pct_2045": 414.0
+        },
+        "location_note": "Decouples metro peaks from depleted groundwater & erratic monsoon reservoirs."
+      }
+    ],
+    "aggregate_2045_kutch_rajasthan": {
+      "urban_pop_supported_m": 20.0,
+      "urban_net_makeup_mld": 900.0,
+      "industrial_net_makeup_mld": 1600.0,
+      "total_net_mld": 2500.0,
+      "total_flow_m3_s": 28.9,
+      "total_bcm_yr": 0.91,
+      "equivalent_5m_trunks_at_25m3s": 1.16,
+      "annual_energy_twh": 2.42,
+      "dedicated_solar_gw_needed": 1.24,
+      "share_of_khavda_30gw_park_pct": 4.1
+    }
+  }
+}

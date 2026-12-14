@@ -1,0 +1,5747 @@
+{
+  "western-ghats-tunnel": {
+    "id": "western-ghats-tunnel",
+    "name": "Western Ghats Tunnel (Konkan -> Bhima)",
+    "subtitle": "Karjat/Ulhas Foot (65m) across Sahyadri Crest to Bhima Basin",
+    "lat1": 18.92,
+    "lon1": 73.32,
+    "lat2": 18.88,
+    "lon2": 73.56,
+    "note": "Tests why pure gravity requires >600 m high-altitude intakes where catchment is small, while low-elevation Konkan runoff pays ~2.3 kWh/m^3 lift over the escarpment.",
+    "total_km": 25.64,
+    "n_pts": 140,
+    "sources": [
+      "Copernicus_GLO30"
+    ],
+    "start_elev_m": 51.0,
+    "end_elev_m": 662.0,
+    "min_elev_m": 47.0,
+    "max_elev_m": 920.7,
+    "total_climb_m": 1864.0,
+    "total_descent_m": 1252.9,
+    "max_overburden_m": 509.3,
+    "surface_static_lift_m": 869.8,
+    "friction_head_m": 24.8,
+    "kwh_per_m3_surface_pipe": 3.125,
+    "kwh_per_m3_tunnel": 2.221,
+    "gravity_feasible_tunnel": false,
+    "points": [
+      {
+        "dist_km": 0.0,
+        "lat": 18.92,
+        "lon": 73.32,
+        "elev_m": 50.96,
+        "bore_m": 50.96,
+        "overburden_m": 0.0
+      },
+      {
+        "dist_km": 0.184,
+        "lat": 18.91971,
+        "lon": 73.32173,
+        "elev_m": 47.74,
+        "bore_m": 55.36,
+        "overburden_m": -7.62
+      },
+      {
+        "dist_km": 0.369,
+        "lat": 18.91942,
+        "lon": 73.32345,
+        "elev_m": 48.08,
+        "bore_m": 59.75,
+        "overburden_m": -11.67
+      },
+      {
+        "dist_km": 0.553,
+        "lat": 18.91914,
+        "lon": 73.32518,
+        "elev_m": 47.02,
+        "bore_m": 64.15,
+        "overburden_m": -17.13
+      },
+      {
+        "dist_km": 0.738,
+        "lat": 18.91885,
+        "lon": 73.32691,
+        "elev_m": 49.79,
+        "bore_m": 68.54,
+        "overburden_m": -18.75
+      },
+      {
+        "dist_km": 0.922,
+        "lat": 18.91856,
+        "lon": 73.32863,
+        "elev_m": 51.74,
+        "bore_m": 72.94,
+        "overburden_m": -21.2
+      },
+      {
+        "dist_km": 1.107,
+        "lat": 18.91827,
+        "lon": 73.33036,
+        "elev_m": 47.77,
+        "bore_m": 77.34,
+        "overburden_m": -29.57
+      },
+      {
+        "dist_km": 1.291,
+        "lat": 18.91799,
+        "lon": 73.33209,
+        "elev_m": 50.13,
+        "bore_m": 81.73,
+        "overburden_m": -31.6
+      },
+      {
+        "dist_km": 1.475,
+        "lat": 18.9177,
+        "lon": 73.33381,
+        "elev_m": 55.74,
+        "bore_m": 86.13,
+        "overburden_m": -30.39
+      },
+      {
+        "dist_km": 1.66,
+        "lat": 18.91741,
+        "lon": 73.33554,
+        "elev_m": 52.3,
+        "bore_m": 90.52,
+        "overburden_m": -38.22
+      },
+      {
+        "dist_km": 1.844,
+        "lat": 18.91712,
+        "lon": 73.33727,
+        "elev_m": 57.29,
+        "bore_m": 94.92,
+        "overburden_m": -37.63
+      },
+      {
+        "dist_km": 2.029,
+        "lat": 18.91683,
+        "lon": 73.33899,
+        "elev_m": 55.67,
+        "bore_m": 99.32,
+        "overburden_m": -43.65
+      },
+      {
+        "dist_km": 2.213,
+        "lat": 18.91655,
+        "lon": 73.34072,
+        "elev_m": 61.55,
+        "bore_m": 103.71,
+        "overburden_m": -42.16
+      },
+      {
+        "dist_km": 2.398,
+        "lat": 18.91626,
+        "lon": 73.34245,
+        "elev_m": 61.72,
+        "bore_m": 108.11,
+        "overburden_m": -46.39
+      },
+      {
+        "dist_km": 2.582,
+        "lat": 18.91597,
+        "lon": 73.34417,
+        "elev_m": 74.24,
+        "bore_m": 112.5,
+        "overburden_m": -38.26
+      },
+      {
+        "dist_km": 2.767,
+        "lat": 18.91568,
+        "lon": 73.3459,
+        "elev_m": 72.79,
+        "bore_m": 116.9,
+        "overburden_m": -44.11
+      },
+      {
+        "dist_km": 2.951,
+        "lat": 18.9154,
+        "lon": 73.34763,
+        "elev_m": 59.88,
+        "bore_m": 121.3,
+        "overburden_m": -61.42
+      },
+      {
+        "dist_km": 3.135,
+        "lat": 18.91511,
+        "lon": 73.34935,
+        "elev_m": 60.28,
+        "bore_m": 125.69,
+        "overburden_m": -65.41
+      },
+      {
+        "dist_km": 3.32,
+        "lat": 18.91482,
+        "lon": 73.35108,
+        "elev_m": 57.93,
+        "bore_m": 130.09,
+        "overburden_m": -72.16
+      },
+      {
+        "dist_km": 3.504,
+        "lat": 18.91453,
+        "lon": 73.35281,
+        "elev_m": 58.3,
+        "bore_m": 134.48,
+        "overburden_m": -76.18
+      },
+      {
+        "dist_km": 3.689,
+        "lat": 18.91424,
+        "lon": 73.35453,
+        "elev_m": 64.53,
+        "bore_m": 138.88,
+        "overburden_m": -74.35
+      },
+      {
+        "dist_km": 3.873,
+        "lat": 18.91396,
+        "lon": 73.35626,
+        "elev_m": 72.24,
+        "bore_m": 143.28,
+        "overburden_m": -71.04
+      },
+      {
+        "dist_km": 4.058,
+        "lat": 18.91367,
+        "lon": 73.35799,
+        "elev_m": 116.92,
+        "bore_m": 147.67,
+        "overburden_m": -30.75
+      },
+      {
+        "dist_km": 4.242,
+        "lat": 18.91338,
+        "lon": 73.35971,
+        "elev_m": 132.78,
+        "bore_m": 152.07,
+        "overburden_m": -19.29
+      },
+      {
+        "dist_km": 4.426,
+        "lat": 18.91309,
+        "lon": 73.36144,
+        "elev_m": 78.0,
+        "bore_m": 156.46,
+        "overburden_m": -78.46
+      },
+      {
+        "dist_km": 4.611,
+        "lat": 18.91281,
+        "lon": 73.36317,
+        "elev_m": 67.8,
+        "bore_m": 160.86,
+        "overburden_m": -93.06
+      },
+      {
+        "dist_km": 4.795,
+        "lat": 18.91252,
+        "lon": 73.36489,
+        "elev_m": 57.96,
+        "bore_m": 165.26,
+        "overburden_m": -107.3
+      },
+      {
+        "dist_km": 4.98,
+        "lat": 18.91223,
+        "lon": 73.36662,
+        "elev_m": 58.78,
+        "bore_m": 169.65,
+        "overburden_m": -110.87
+      },
+      {
+        "dist_km": 5.164,
+        "lat": 18.91194,
+        "lon": 73.36835,
+        "elev_m": 57.95,
+        "bore_m": 174.05,
+        "overburden_m": -116.1
+      },
+      {
+        "dist_km": 5.349,
+        "lat": 18.91165,
+        "lon": 73.37007,
+        "elev_m": 57.93,
+        "bore_m": 178.44,
+        "overburden_m": -120.51
+      },
+      {
+        "dist_km": 5.533,
+        "lat": 18.91137,
+        "lon": 73.3718,
+        "elev_m": 59.25,
+        "bore_m": 182.84,
+        "overburden_m": -123.59
+      },
+      {
+        "dist_km": 5.718,
+        "lat": 18.91108,
+        "lon": 73.37353,
+        "elev_m": 62.0,
+        "bore_m": 187.24,
+        "overburden_m": -125.24
+      },
+      {
+        "dist_km": 5.902,
+        "lat": 18.91079,
+        "lon": 73.37525,
+        "elev_m": 63.39,
+        "bore_m": 191.63,
+        "overburden_m": -128.24
+      },
+      {
+        "dist_km": 6.086,
+        "lat": 18.9105,
+        "lon": 73.37698,
+        "elev_m": 66.66,
+        "bore_m": 196.03,
+        "overburden_m": -129.37
+      },
+      {
+        "dist_km": 6.271,
+        "lat": 18.91022,
+        "lon": 73.37871,
+        "elev_m": 71.9,
+        "bore_m": 200.42,
+        "overburden_m": -128.52
+      },
+      {
+        "dist_km": 6.455,
+        "lat": 18.90993,
+        "lon": 73.38043,
+        "elev_m": 84.68,
+        "bore_m": 204.82,
+        "overburden_m": -120.14
+      },
+      {
+        "dist_km": 6.64,
+        "lat": 18.90964,
+        "lon": 73.38216,
+        "elev_m": 126.53,
+        "bore_m": 209.21,
+        "overburden_m": -82.68
+      },
+      {
+        "dist_km": 6.824,
+        "lat": 18.90935,
+        "lon": 73.38388,
+        "elev_m": 252.83,
+        "bore_m": 213.61,
+        "overburden_m": 39.22
+      },
+      {
+        "dist_km": 7.009,
+        "lat": 18.90906,
+        "lon": 73.38561,
+        "elev_m": 314.5,
+        "bore_m": 218.01,
+        "overburden_m": 96.49
+      },
+      {
+        "dist_km": 7.193,
+        "lat": 18.90878,
+        "lon": 73.38734,
+        "elev_m": 360.04,
+        "bore_m": 222.4,
+        "overburden_m": 137.64
+      },
+      {
+        "dist_km": 7.377,
+        "lat": 18.90849,
+        "lon": 73.38906,
+        "elev_m": 360.41,
+        "bore_m": 226.8,
+        "overburden_m": 133.61
+      },
+      {
+        "dist_km": 7.562,
+        "lat": 18.9082,
+        "lon": 73.39079,
+        "elev_m": 441.52,
+        "bore_m": 231.19,
+        "overburden_m": 210.33
+      },
+      {
+        "dist_km": 7.746,
+        "lat": 18.90791,
+        "lon": 73.39252,
+        "elev_m": 466.06,
+        "bore_m": 235.59,
+        "overburden_m": 230.47
+      },
+      {
+        "dist_km": 7.931,
+        "lat": 18.90763,
+        "lon": 73.39424,
+        "elev_m": 455.78,
+        "bore_m": 239.99,
+        "overburden_m": 215.79
+      },
+      {
+        "dist_km": 8.115,
+        "lat": 18.90734,
+        "lon": 73.39597,
+        "elev_m": 589.73,
+        "bore_m": 244.38,
+        "overburden_m": 345.35
+      },
+      {
+        "dist_km": 8.3,
+        "lat": 18.90705,
+        "lon": 73.3977,
+        "elev_m": 688.03,
+        "bore_m": 248.78,
+        "overburden_m": 439.25
+      },
+      {
+        "dist_km": 8.484,
+        "lat": 18.90676,
+        "lon": 73.39942,
+        "elev_m": 684.51,
+        "bore_m": 253.17,
+        "overburden_m": 431.34
+      },
+      {
+        "dist_km": 8.669,
+        "lat": 18.90647,
+        "lon": 73.40115,
+        "elev_m": 682.08,
+        "bore_m": 257.57,
+        "overburden_m": 424.51
+      },
+      {
+        "dist_km": 8.853,
+        "lat": 18.90619,
+        "lon": 73.40288,
+        "elev_m": 667.04,
+        "bore_m": 261.97,
+        "overburden_m": 405.07
+      },
+      {
+        "dist_km": 9.037,
+        "lat": 18.9059,
+        "lon": 73.4046,
+        "elev_m": 661.5,
+        "bore_m": 266.36,
+        "overburden_m": 395.14
+      },
+      {
+        "dist_km": 9.222,
+        "lat": 18.90561,
+        "lon": 73.40633,
+        "elev_m": 664.57,
+        "bore_m": 270.76,
+        "overburden_m": 393.81
+      },
+      {
+        "dist_km": 9.406,
+        "lat": 18.90532,
+        "lon": 73.40806,
+        "elev_m": 661.26,
+        "bore_m": 275.15,
+        "overburden_m": 386.11
+      },
+      {
+        "dist_km": 9.591,
+        "lat": 18.90504,
+        "lon": 73.40978,
+        "elev_m": 666.93,
+        "bore_m": 279.55,
+        "overburden_m": 387.38
+      },
+      {
+        "dist_km": 9.775,
+        "lat": 18.90475,
+        "lon": 73.41151,
+        "elev_m": 667.79,
+        "bore_m": 283.95,
+        "overburden_m": 383.84
+      },
+      {
+        "dist_km": 9.96,
+        "lat": 18.90446,
+        "lon": 73.41324,
+        "elev_m": 668.66,
+        "bore_m": 288.34,
+        "overburden_m": 380.32
+      },
+      {
+        "dist_km": 10.144,
+        "lat": 18.90417,
+        "lon": 73.41496,
+        "elev_m": 568.93,
+        "bore_m": 292.74,
+        "overburden_m": 276.19
+      },
+      {
+        "dist_km": 10.328,
+        "lat": 18.90388,
+        "lon": 73.41669,
+        "elev_m": 457.39,
+        "bore_m": 297.13,
+        "overburden_m": 160.26
+      },
+      {
+        "dist_km": 10.513,
+        "lat": 18.9036,
+        "lon": 73.41842,
+        "elev_m": 424.64,
+        "bore_m": 301.53,
+        "overburden_m": 123.11
+      },
+      {
+        "dist_km": 10.697,
+        "lat": 18.90331,
+        "lon": 73.42014,
+        "elev_m": 479.15,
+        "bore_m": 305.93,
+        "overburden_m": 173.22
+      },
+      {
+        "dist_km": 10.882,
+        "lat": 18.90302,
+        "lon": 73.42187,
+        "elev_m": 429.48,
+        "bore_m": 310.32,
+        "overburden_m": 119.16
+      },
+      {
+        "dist_km": 11.066,
+        "lat": 18.90273,
+        "lon": 73.4236,
+        "elev_m": 342.74,
+        "bore_m": 314.72,
+        "overburden_m": 28.02
+      },
+      {
+        "dist_km": 11.251,
+        "lat": 18.90245,
+        "lon": 73.42532,
+        "elev_m": 330.21,
+        "bore_m": 319.11,
+        "overburden_m": 11.1
+      },
+      {
+        "dist_km": 11.435,
+        "lat": 18.90216,
+        "lon": 73.42705,
+        "elev_m": 313.64,
+        "bore_m": 323.51,
+        "overburden_m": -9.87
+      },
+      {
+        "dist_km": 11.62,
+        "lat": 18.90187,
+        "lon": 73.42878,
+        "elev_m": 278.45,
+        "bore_m": 327.91,
+        "overburden_m": -49.46
+      },
+      {
+        "dist_km": 11.804,
+        "lat": 18.90158,
+        "lon": 73.4305,
+        "elev_m": 206.62,
+        "bore_m": 332.3,
+        "overburden_m": -125.68
+      },
+      {
+        "dist_km": 11.988,
+        "lat": 18.90129,
+        "lon": 73.43223,
+        "elev_m": 150.29,
+        "bore_m": 336.7,
+        "overburden_m": -186.41
+      },
+      {
+        "dist_km": 12.173,
+        "lat": 18.90101,
+        "lon": 73.43396,
+        "elev_m": 170.95,
+        "bore_m": 341.09,
+        "overburden_m": -170.14
+      },
+      {
+        "dist_km": 12.357,
+        "lat": 18.90072,
+        "lon": 73.43568,
+        "elev_m": 203.85,
+        "bore_m": 345.49,
+        "overburden_m": -141.64
+      },
+      {
+        "dist_km": 12.542,
+        "lat": 18.90043,
+        "lon": 73.43741,
+        "elev_m": 310.83,
+        "bore_m": 349.89,
+        "overburden_m": -39.06
+      },
+      {
+        "dist_km": 12.726,
+        "lat": 18.90014,
+        "lon": 73.43914,
+        "elev_m": 426.95,
+        "bore_m": 354.28,
+        "overburden_m": 72.67
+      },
+      {
+        "dist_km": 12.911,
+        "lat": 18.89986,
+        "lon": 73.44086,
+        "elev_m": 505.65,
+        "bore_m": 358.68,
+        "overburden_m": 146.97
+      },
+      {
+        "dist_km": 13.095,
+        "lat": 18.89957,
+        "lon": 73.44259,
+        "elev_m": 652.73,
+        "bore_m": 363.07,
+        "overburden_m": 289.66
+      },
+      {
+        "dist_km": 13.279,
+        "lat": 18.89928,
+        "lon": 73.44432,
+        "elev_m": 672.97,
+        "bore_m": 367.47,
+        "overburden_m": 305.5
+      },
+      {
+        "dist_km": 13.464,
+        "lat": 18.89899,
+        "lon": 73.44604,
+        "elev_m": 670.65,
+        "bore_m": 371.87,
+        "overburden_m": 298.78
+      },
+      {
+        "dist_km": 13.648,
+        "lat": 18.89871,
+        "lon": 73.44777,
+        "elev_m": 670.84,
+        "bore_m": 376.26,
+        "overburden_m": 294.58
+      },
+      {
+        "dist_km": 13.833,
+        "lat": 18.89842,
+        "lon": 73.4495,
+        "elev_m": 658.92,
+        "bore_m": 380.66,
+        "overburden_m": 278.26
+      },
+      {
+        "dist_km": 14.017,
+        "lat": 18.89813,
+        "lon": 73.45122,
+        "elev_m": 676.93,
+        "bore_m": 385.05,
+        "overburden_m": 291.88
+      },
+      {
+        "dist_km": 14.202,
+        "lat": 18.89784,
+        "lon": 73.45295,
+        "elev_m": 689.56,
+        "bore_m": 389.45,
+        "overburden_m": 300.11
+      },
+      {
+        "dist_km": 14.386,
+        "lat": 18.89755,
+        "lon": 73.45468,
+        "elev_m": 709.27,
+        "bore_m": 393.85,
+        "overburden_m": 315.42
+      },
+      {
+        "dist_km": 14.571,
+        "lat": 18.89727,
+        "lon": 73.4564,
+        "elev_m": 746.04,
+        "bore_m": 398.24,
+        "overburden_m": 347.8
+      },
+      {
+        "dist_km": 14.755,
+        "lat": 18.89698,
+        "lon": 73.45813,
+        "elev_m": 834.76,
+        "bore_m": 402.64,
+        "overburden_m": 432.12
+      },
+      {
+        "dist_km": 14.939,
+        "lat": 18.89669,
+        "lon": 73.45986,
+        "elev_m": 867.01,
+        "bore_m": 407.03,
+        "overburden_m": 459.98
+      },
+      {
+        "dist_km": 15.124,
+        "lat": 18.8964,
+        "lon": 73.46158,
+        "elev_m": 920.72,
+        "bore_m": 411.43,
+        "overburden_m": 509.29
+      },
+      {
+        "dist_km": 15.308,
+        "lat": 18.89612,
+        "lon": 73.46331,
+        "elev_m": 914.12,
+        "bore_m": 415.83,
+        "overburden_m": 498.29
+      },
+      {
+        "dist_km": 15.493,
+        "lat": 18.89583,
+        "lon": 73.46504,
+        "elev_m": 859.53,
+        "bore_m": 420.22,
+        "overburden_m": 439.31
+      },
+      {
+        "dist_km": 15.677,
+        "lat": 18.89554,
+        "lon": 73.46676,
+        "elev_m": 852.3,
+        "bore_m": 424.62,
+        "overburden_m": 427.68
+      },
+      {
+        "dist_km": 15.862,
+        "lat": 18.89525,
+        "lon": 73.46849,
+        "elev_m": 748.33,
+        "bore_m": 429.01,
+        "overburden_m": 319.32
+      },
+      {
+        "dist_km": 16.046,
+        "lat": 18.89496,
+        "lon": 73.47022,
+        "elev_m": 727.7,
+        "bore_m": 433.41,
+        "overburden_m": 294.29
+      },
+      {
+        "dist_km": 16.23,
+        "lat": 18.89468,
+        "lon": 73.47194,
+        "elev_m": 728.79,
+        "bore_m": 437.81,
+        "overburden_m": 290.98
+      },
+      {
+        "dist_km": 16.415,
+        "lat": 18.89439,
+        "lon": 73.47367,
+        "elev_m": 720.78,
+        "bore_m": 442.2,
+        "overburden_m": 278.58
+      },
+      {
+        "dist_km": 16.599,
+        "lat": 18.8941,
+        "lon": 73.4754,
+        "elev_m": 740.77,
+        "bore_m": 446.6,
+        "overburden_m": 294.17
+      },
+      {
+        "dist_km": 16.784,
+        "lat": 18.89381,
+        "lon": 73.47712,
+        "elev_m": 740.41,
+        "bore_m": 450.99,
+        "overburden_m": 289.42
+      },
+      {
+        "dist_km": 16.968,
+        "lat": 18.89353,
+        "lon": 73.47885,
+        "elev_m": 724.87,
+        "bore_m": 455.39,
+        "overburden_m": 269.48
+      },
+      {
+        "dist_km": 17.153,
+        "lat": 18.89324,
+        "lon": 73.48058,
+        "elev_m": 748.05,
+        "bore_m": 459.79,
+        "overburden_m": 288.26
+      },
+      {
+        "dist_km": 17.337,
+        "lat": 18.89295,
+        "lon": 73.4823,
+        "elev_m": 767.96,
+        "bore_m": 464.18,
+        "overburden_m": 303.78
+      },
+      {
+        "dist_km": 17.522,
+        "lat": 18.89266,
+        "lon": 73.48403,
+        "elev_m": 830.85,
+        "bore_m": 468.58,
+        "overburden_m": 362.27
+      },
+      {
+        "dist_km": 17.706,
+        "lat": 18.89237,
+        "lon": 73.48576,
+        "elev_m": 782.78,
+        "bore_m": 472.97,
+        "overburden_m": 309.81
+      },
+      {
+        "dist_km": 17.89,
+        "lat": 18.89209,
+        "lon": 73.48748,
+        "elev_m": 716.85,
+        "bore_m": 477.37,
+        "overburden_m": 239.48
+      },
+      {
+        "dist_km": 18.075,
+        "lat": 18.8918,
+        "lon": 73.48921,
+        "elev_m": 685.0,
+        "bore_m": 481.77,
+        "overburden_m": 203.23
+      },
+      {
+        "dist_km": 18.259,
+        "lat": 18.89151,
+        "lon": 73.49094,
+        "elev_m": 671.87,
+        "bore_m": 486.16,
+        "overburden_m": 185.71
+      },
+      {
+        "dist_km": 18.444,
+        "lat": 18.89122,
+        "lon": 73.49266,
+        "elev_m": 675.13,
+        "bore_m": 490.56,
+        "overburden_m": 184.57
+      },
+      {
+        "dist_km": 18.628,
+        "lat": 18.89094,
+        "lon": 73.49439,
+        "elev_m": 665.5,
+        "bore_m": 494.95,
+        "overburden_m": 170.55
+      },
+      {
+        "dist_km": 18.813,
+        "lat": 18.89065,
+        "lon": 73.49612,
+        "elev_m": 662.0,
+        "bore_m": 499.35,
+        "overburden_m": 162.65
+      },
+      {
+        "dist_km": 18.997,
+        "lat": 18.89036,
+        "lon": 73.49784,
+        "elev_m": 673.43,
+        "bore_m": 503.75,
+        "overburden_m": 169.68
+      },
+      {
+        "dist_km": 19.181,
+        "lat": 18.89007,
+        "lon": 73.49957,
+        "elev_m": 674.1,
+        "bore_m": 508.14,
+        "overburden_m": 165.96
+      },
+      {
+        "dist_km": 19.366,
+        "lat": 18.88978,
+        "lon": 73.50129,
+        "elev_m": 666.24,
+        "bore_m": 512.54,
+        "overburden_m": 153.7
+      },
+      {
+        "dist_km": 19.55,
+        "lat": 18.8895,
+        "lon": 73.50302,
+        "elev_m": 678.15,
+        "bore_m": 516.93,
+        "overburden_m": 161.22
+      },
+      {
+        "dist_km": 19.735,
+        "lat": 18.88921,
+        "lon": 73.50475,
+        "elev_m": 691.3,
+        "bore_m": 521.33,
+        "overburden_m": 169.97
+      },
+      {
+        "dist_km": 19.919,
+        "lat": 18.88892,
+        "lon": 73.50647,
+        "elev_m": 689.39,
+        "bore_m": 525.72,
+        "overburden_m": 163.67
+      },
+      {
+        "dist_km": 20.104,
+        "lat": 18.88863,
+        "lon": 73.5082,
+        "elev_m": 702.11,
+        "bore_m": 530.12,
+        "overburden_m": 171.99
+      },
+      {
+        "dist_km": 20.288,
+        "lat": 18.88835,
+        "lon": 73.50993,
+        "elev_m": 692.6,
+        "bore_m": 534.52,
+        "overburden_m": 158.08
+      },
+      {
+        "dist_km": 20.473,
+        "lat": 18.88806,
+        "lon": 73.51165,
+        "elev_m": 699.77,
+        "bore_m": 538.91,
+        "overburden_m": 160.86
+      },
+      {
+        "dist_km": 20.657,
+        "lat": 18.88777,
+        "lon": 73.51338,
+        "elev_m": 681.26,
+        "bore_m": 543.31,
+        "overburden_m": 137.95
+      },
+      {
+        "dist_km": 20.841,
+        "lat": 18.88748,
+        "lon": 73.51511,
+        "elev_m": 662.0,
+        "bore_m": 547.7,
+        "overburden_m": 114.3
+      },
+      {
+        "dist_km": 21.026,
+        "lat": 18.88719,
+        "lon": 73.51683,
+        "elev_m": 674.51,
+        "bore_m": 552.1,
+        "overburden_m": 122.41
+      },
+      {
+        "dist_km": 21.21,
+        "lat": 18.88691,
+        "lon": 73.51856,
+        "elev_m": 678.97,
+        "bore_m": 556.5,
+        "overburden_m": 122.47
+      },
+      {
+        "dist_km": 21.395,
+        "lat": 18.88662,
+        "lon": 73.52029,
+        "elev_m": 685.39,
+        "bore_m": 560.89,
+        "overburden_m": 124.5
+      },
+      {
+        "dist_km": 21.579,
+        "lat": 18.88633,
+        "lon": 73.52201,
+        "elev_m": 692.63,
+        "bore_m": 565.29,
+        "overburden_m": 127.34
+      },
+      {
+        "dist_km": 21.764,
+        "lat": 18.88604,
+        "lon": 73.52374,
+        "elev_m": 691.28,
+        "bore_m": 569.68,
+        "overburden_m": 121.6
+      },
+      {
+        "dist_km": 21.948,
+        "lat": 18.88576,
+        "lon": 73.52547,
+        "elev_m": 681.35,
+        "bore_m": 574.08,
+        "overburden_m": 107.27
+      },
+      {
+        "dist_km": 22.132,
+        "lat": 18.88547,
+        "lon": 73.52719,
+        "elev_m": 678.52,
+        "bore_m": 578.48,
+        "overburden_m": 100.04
+      },
+      {
+        "dist_km": 22.317,
+        "lat": 18.88518,
+        "lon": 73.52892,
+        "elev_m": 679.17,
+        "bore_m": 582.87,
+        "overburden_m": 96.3
+      },
+      {
+        "dist_km": 22.501,
+        "lat": 18.88489,
+        "lon": 73.53065,
+        "elev_m": 690.3,
+        "bore_m": 587.27,
+        "overburden_m": 103.03
+      },
+      {
+        "dist_km": 22.686,
+        "lat": 18.8846,
+        "lon": 73.53237,
+        "elev_m": 685.34,
+        "bore_m": 591.66,
+        "overburden_m": 93.68
+      },
+      {
+        "dist_km": 22.87,
+        "lat": 18.88432,
+        "lon": 73.5341,
+        "elev_m": 680.38,
+        "bore_m": 596.06,
+        "overburden_m": 84.32
+      },
+      {
+        "dist_km": 23.055,
+        "lat": 18.88403,
+        "lon": 73.53583,
+        "elev_m": 680.34,
+        "bore_m": 600.46,
+        "overburden_m": 79.88
+      },
+      {
+        "dist_km": 23.239,
+        "lat": 18.88374,
+        "lon": 73.53755,
+        "elev_m": 668.93,
+        "bore_m": 604.85,
+        "overburden_m": 64.08
+      },
+      {
+        "dist_km": 23.424,
+        "lat": 18.88345,
+        "lon": 73.53928,
+        "elev_m": 662.0,
+        "bore_m": 609.25,
+        "overburden_m": 52.75
+      },
+      {
+        "dist_km": 23.608,
+        "lat": 18.88317,
+        "lon": 73.54101,
+        "elev_m": 672.63,
+        "bore_m": 613.64,
+        "overburden_m": 58.99
+      },
+      {
+        "dist_km": 23.792,
+        "lat": 18.88288,
+        "lon": 73.54273,
+        "elev_m": 673.14,
+        "bore_m": 618.04,
+        "overburden_m": 55.1
+      },
+      {
+        "dist_km": 23.977,
+        "lat": 18.88259,
+        "lon": 73.54446,
+        "elev_m": 662.0,
+        "bore_m": 622.44,
+        "overburden_m": 39.56
+      },
+      {
+        "dist_km": 24.161,
+        "lat": 18.8823,
+        "lon": 73.54619,
+        "elev_m": 662.0,
+        "bore_m": 626.83,
+        "overburden_m": 35.17
+      },
+      {
+        "dist_km": 24.346,
+        "lat": 18.88201,
+        "lon": 73.54791,
+        "elev_m": 662.0,
+        "bore_m": 631.23,
+        "overburden_m": 30.77
+      },
+      {
+        "dist_km": 24.53,
+        "lat": 18.88173,
+        "lon": 73.54964,
+        "elev_m": 662.0,
+        "bore_m": 635.62,
+        "overburden_m": 26.38
+      },
+      {
+        "dist_km": 24.715,
+        "lat": 18.88144,
+        "lon": 73.55137,
+        "elev_m": 668.09,
+        "bore_m": 640.02,
+        "overburden_m": 28.07
+      },
+      {
+        "dist_km": 24.899,
+        "lat": 18.88115,
+        "lon": 73.55309,
+        "elev_m": 662.0,
+        "bore_m": 644.42,
+        "overburden_m": 17.58
+      },
+      {
+        "dist_km": 25.083,
+        "lat": 18.88086,
+        "lon": 73.55482,
+        "elev_m": 670.06,
+        "bore_m": 648.81,
+        "overburden_m": 21.25
+      },
+      {
+        "dist_km": 25.268,
+        "lat": 18.88058,
+        "lon": 73.55655,
+        "elev_m": 676.25,
+        "bore_m": 653.21,
+        "overburden_m": 23.04
+      },
+      {
+        "dist_km": 25.452,
+        "lat": 18.88029,
+        "lon": 73.55827,
+        "elev_m": 672.37,
+        "bore_m": 657.6,
+        "overburden_m": 14.77
+      },
+      {
+        "dist_km": 25.637,
+        "lat": 18.88,
+        "lon": 73.56,
+        "elev_m": 662.0,
+        "bore_m": 662.0,
+        "overburden_m": 0.0
+      }
+    ]
+  },
+  "desal-mumbai-pune": {
+    "id": "desal-mumbai-pune",
+    "name": "Coastal Desal Pipe (Navi Mumbai -> Pune)",
+    "subtitle": "Arabian Sea Intake (Uran) across Bor Ghat via Rail/NH48 RoW",
+    "lat1": 18.88,
+    "lon1": 72.92,
+    "lat2": 18.52,
+    "lon2": 73.85,
+    "note": "Shows horizontal friction over 106 km (~0.11 kWh/m^3) is tiny compared to the +600 m Bor Ghat vertical climb (~2.2 kWh/m^3) + ~3.0 kWh/m^3 SWRO.",
+    "total_km": 105.82,
+    "n_pts": 140,
+    "sources": [
+      "Copernicus_GLO30"
+    ],
+    "start_elev_m": 11.5,
+    "end_elev_m": 554.3,
+    "min_elev_m": 0.0,
+    "max_elev_m": 1004.4,
+    "total_climb_m": 2975.1,
+    "total_descent_m": 2432.4,
+    "max_overburden_m": 602.4,
+    "surface_static_lift_m": 992.8,
+    "friction_head_m": 102.5,
+    "kwh_per_m3_surface_pipe": 3.827,
+    "kwh_per_m3_tunnel": 2.254,
+    "gravity_feasible_tunnel": false,
+    "points": [
+      {
+        "dist_km": 0.0,
+        "lat": 18.88,
+        "lon": 72.92,
+        "elev_m": 11.54,
+        "bore_m": 11.54,
+        "overburden_m": 0.0
+      },
+      {
+        "dist_km": 0.761,
+        "lat": 18.87741,
+        "lon": 72.92669,
+        "elev_m": 7.64,
+        "bore_m": 15.44,
+        "overburden_m": -7.8
+      },
+      {
+        "dist_km": 1.523,
+        "lat": 18.87482,
+        "lon": 72.93338,
+        "elev_m": 13.23,
+        "bore_m": 19.35,
+        "overburden_m": -6.12
+      },
+      {
+        "dist_km": 2.284,
+        "lat": 18.87223,
+        "lon": 72.94007,
+        "elev_m": 24.07,
+        "bore_m": 23.25,
+        "overburden_m": 0.82
+      },
+      {
+        "dist_km": 3.045,
+        "lat": 18.86964,
+        "lon": 72.94676,
+        "elev_m": 9.62,
+        "bore_m": 27.16,
+        "overburden_m": -17.54
+      },
+      {
+        "dist_km": 3.806,
+        "lat": 18.86705,
+        "lon": 72.95345,
+        "elev_m": 3.73,
+        "bore_m": 31.06,
+        "overburden_m": -27.33
+      },
+      {
+        "dist_km": 4.568,
+        "lat": 18.86446,
+        "lon": 72.96014,
+        "elev_m": 1.5,
+        "bore_m": 34.97,
+        "overburden_m": -33.47
+      },
+      {
+        "dist_km": 5.329,
+        "lat": 18.86187,
+        "lon": 72.96683,
+        "elev_m": 2.38,
+        "bore_m": 38.87,
+        "overburden_m": -36.49
+      },
+      {
+        "dist_km": 6.09,
+        "lat": 18.85928,
+        "lon": 72.97353,
+        "elev_m": 0.0,
+        "bore_m": 42.78,
+        "overburden_m": -42.78
+      },
+      {
+        "dist_km": 6.851,
+        "lat": 18.85669,
+        "lon": 72.98022,
+        "elev_m": 0.0,
+        "bore_m": 46.68,
+        "overburden_m": -46.68
+      },
+      {
+        "dist_km": 7.613,
+        "lat": 18.8541,
+        "lon": 72.98691,
+        "elev_m": 1.47,
+        "bore_m": 50.58,
+        "overburden_m": -49.11
+      },
+      {
+        "dist_km": 8.374,
+        "lat": 18.85151,
+        "lon": 72.9936,
+        "elev_m": 1.74,
+        "bore_m": 54.49,
+        "overburden_m": -52.75
+      },
+      {
+        "dist_km": 9.135,
+        "lat": 18.84892,
+        "lon": 73.00029,
+        "elev_m": 1.48,
+        "bore_m": 58.39,
+        "overburden_m": -56.91
+      },
+      {
+        "dist_km": 9.896,
+        "lat": 18.84633,
+        "lon": 73.00698,
+        "elev_m": 1.73,
+        "bore_m": 62.3,
+        "overburden_m": -60.57
+      },
+      {
+        "dist_km": 10.658,
+        "lat": 18.84374,
+        "lon": 73.01367,
+        "elev_m": 12.85,
+        "bore_m": 66.2,
+        "overburden_m": -53.35
+      },
+      {
+        "dist_km": 11.419,
+        "lat": 18.84115,
+        "lon": 73.02036,
+        "elev_m": 1.25,
+        "bore_m": 70.11,
+        "overburden_m": -68.86
+      },
+      {
+        "dist_km": 12.18,
+        "lat": 18.83856,
+        "lon": 73.02705,
+        "elev_m": 48.5,
+        "bore_m": 74.01,
+        "overburden_m": -25.51
+      },
+      {
+        "dist_km": 12.942,
+        "lat": 18.83597,
+        "lon": 73.03374,
+        "elev_m": 46.39,
+        "bore_m": 77.92,
+        "overburden_m": -31.53
+      },
+      {
+        "dist_km": 13.703,
+        "lat": 18.83338,
+        "lon": 73.04043,
+        "elev_m": 2.0,
+        "bore_m": 81.82,
+        "overburden_m": -79.82
+      },
+      {
+        "dist_km": 14.464,
+        "lat": 18.83079,
+        "lon": 73.04712,
+        "elev_m": 7.25,
+        "bore_m": 85.72,
+        "overburden_m": -78.47
+      },
+      {
+        "dist_km": 15.225,
+        "lat": 18.8282,
+        "lon": 73.05381,
+        "elev_m": 1.45,
+        "bore_m": 89.63,
+        "overburden_m": -88.18
+      },
+      {
+        "dist_km": 15.987,
+        "lat": 18.82561,
+        "lon": 73.0605,
+        "elev_m": 1.69,
+        "bore_m": 93.53,
+        "overburden_m": -91.84
+      },
+      {
+        "dist_km": 16.748,
+        "lat": 18.82302,
+        "lon": 73.06719,
+        "elev_m": 1.42,
+        "bore_m": 97.44,
+        "overburden_m": -96.02
+      },
+      {
+        "dist_km": 17.509,
+        "lat": 18.82043,
+        "lon": 73.07388,
+        "elev_m": 1.67,
+        "bore_m": 101.34,
+        "overburden_m": -99.67
+      },
+      {
+        "dist_km": 18.27,
+        "lat": 18.81784,
+        "lon": 73.08058,
+        "elev_m": 1.91,
+        "bore_m": 105.25,
+        "overburden_m": -103.34
+      },
+      {
+        "dist_km": 19.032,
+        "lat": 18.81525,
+        "lon": 73.08727,
+        "elev_m": 9.37,
+        "bore_m": 109.15,
+        "overburden_m": -99.78
+      },
+      {
+        "dist_km": 19.793,
+        "lat": 18.81266,
+        "lon": 73.09396,
+        "elev_m": 31.69,
+        "bore_m": 113.06,
+        "overburden_m": -81.37
+      },
+      {
+        "dist_km": 20.554,
+        "lat": 18.81007,
+        "lon": 73.10065,
+        "elev_m": 29.95,
+        "bore_m": 116.96,
+        "overburden_m": -87.01
+      },
+      {
+        "dist_km": 21.315,
+        "lat": 18.80748,
+        "lon": 73.10734,
+        "elev_m": 33.19,
+        "bore_m": 120.86,
+        "overburden_m": -87.67
+      },
+      {
+        "dist_km": 22.077,
+        "lat": 18.80489,
+        "lon": 73.11403,
+        "elev_m": 45.44,
+        "bore_m": 124.77,
+        "overburden_m": -79.33
+      },
+      {
+        "dist_km": 22.838,
+        "lat": 18.8023,
+        "lon": 73.12072,
+        "elev_m": 85.86,
+        "bore_m": 128.67,
+        "overburden_m": -42.81
+      },
+      {
+        "dist_km": 23.599,
+        "lat": 18.79971,
+        "lon": 73.12741,
+        "elev_m": 31.09,
+        "bore_m": 132.58,
+        "overburden_m": -101.49
+      },
+      {
+        "dist_km": 24.36,
+        "lat": 18.79712,
+        "lon": 73.1341,
+        "elev_m": 25.87,
+        "bore_m": 136.48,
+        "overburden_m": -110.61
+      },
+      {
+        "dist_km": 25.122,
+        "lat": 18.79453,
+        "lon": 73.14079,
+        "elev_m": 28.85,
+        "bore_m": 140.39,
+        "overburden_m": -111.54
+      },
+      {
+        "dist_km": 25.883,
+        "lat": 18.79194,
+        "lon": 73.14748,
+        "elev_m": 92.85,
+        "bore_m": 144.29,
+        "overburden_m": -51.44
+      },
+      {
+        "dist_km": 26.644,
+        "lat": 18.78935,
+        "lon": 73.15417,
+        "elev_m": 34.36,
+        "bore_m": 148.2,
+        "overburden_m": -113.84
+      },
+      {
+        "dist_km": 27.406,
+        "lat": 18.78676,
+        "lon": 73.16086,
+        "elev_m": 28.3,
+        "bore_m": 152.1,
+        "overburden_m": -123.8
+      },
+      {
+        "dist_km": 28.167,
+        "lat": 18.78417,
+        "lon": 73.16755,
+        "elev_m": 78.57,
+        "bore_m": 156.01,
+        "overburden_m": -77.44
+      },
+      {
+        "dist_km": 28.928,
+        "lat": 18.78158,
+        "lon": 73.17424,
+        "elev_m": 75.95,
+        "bore_m": 159.91,
+        "overburden_m": -83.96
+      },
+      {
+        "dist_km": 29.689,
+        "lat": 18.77899,
+        "lon": 73.18094,
+        "elev_m": 75.82,
+        "bore_m": 163.81,
+        "overburden_m": -87.99
+      },
+      {
+        "dist_km": 30.451,
+        "lat": 18.7764,
+        "lon": 73.18763,
+        "elev_m": 65.69,
+        "bore_m": 167.72,
+        "overburden_m": -102.03
+      },
+      {
+        "dist_km": 31.212,
+        "lat": 18.77381,
+        "lon": 73.19432,
+        "elev_m": 79.38,
+        "bore_m": 171.62,
+        "overburden_m": -92.24
+      },
+      {
+        "dist_km": 31.973,
+        "lat": 18.77122,
+        "lon": 73.20101,
+        "elev_m": 107.01,
+        "bore_m": 175.53,
+        "overburden_m": -68.52
+      },
+      {
+        "dist_km": 32.734,
+        "lat": 18.76863,
+        "lon": 73.2077,
+        "elev_m": 65.25,
+        "bore_m": 179.43,
+        "overburden_m": -114.18
+      },
+      {
+        "dist_km": 33.496,
+        "lat": 18.76604,
+        "lon": 73.21439,
+        "elev_m": 63.72,
+        "bore_m": 183.34,
+        "overburden_m": -119.62
+      },
+      {
+        "dist_km": 34.257,
+        "lat": 18.76345,
+        "lon": 73.22108,
+        "elev_m": 67.65,
+        "bore_m": 187.24,
+        "overburden_m": -119.59
+      },
+      {
+        "dist_km": 35.018,
+        "lat": 18.76086,
+        "lon": 73.22777,
+        "elev_m": 117.83,
+        "bore_m": 191.15,
+        "overburden_m": -73.32
+      },
+      {
+        "dist_km": 35.779,
+        "lat": 18.75827,
+        "lon": 73.23446,
+        "elev_m": 75.95,
+        "bore_m": 195.05,
+        "overburden_m": -119.1
+      },
+      {
+        "dist_km": 36.541,
+        "lat": 18.75568,
+        "lon": 73.24115,
+        "elev_m": 70.37,
+        "bore_m": 198.95,
+        "overburden_m": -128.58
+      },
+      {
+        "dist_km": 37.302,
+        "lat": 18.75309,
+        "lon": 73.24784,
+        "elev_m": 77.19,
+        "bore_m": 202.86,
+        "overburden_m": -125.67
+      },
+      {
+        "dist_km": 38.063,
+        "lat": 18.7505,
+        "lon": 73.25453,
+        "elev_m": 92.66,
+        "bore_m": 206.76,
+        "overburden_m": -114.1
+      },
+      {
+        "dist_km": 38.825,
+        "lat": 18.74791,
+        "lon": 73.26122,
+        "elev_m": 95.44,
+        "bore_m": 210.67,
+        "overburden_m": -115.23
+      },
+      {
+        "dist_km": 39.586,
+        "lat": 18.74532,
+        "lon": 73.26791,
+        "elev_m": 87.02,
+        "bore_m": 214.57,
+        "overburden_m": -127.55
+      },
+      {
+        "dist_km": 40.347,
+        "lat": 18.74273,
+        "lon": 73.2746,
+        "elev_m": 78.92,
+        "bore_m": 218.48,
+        "overburden_m": -139.56
+      },
+      {
+        "dist_km": 41.108,
+        "lat": 18.74014,
+        "lon": 73.28129,
+        "elev_m": 88.72,
+        "bore_m": 222.38,
+        "overburden_m": -133.66
+      },
+      {
+        "dist_km": 41.87,
+        "lat": 18.73755,
+        "lon": 73.28799,
+        "elev_m": 94.93,
+        "bore_m": 226.29,
+        "overburden_m": -131.36
+      },
+      {
+        "dist_km": 42.631,
+        "lat": 18.73496,
+        "lon": 73.29468,
+        "elev_m": 83.57,
+        "bore_m": 230.19,
+        "overburden_m": -146.62
+      },
+      {
+        "dist_km": 43.392,
+        "lat": 18.73237,
+        "lon": 73.30137,
+        "elev_m": 98.43,
+        "bore_m": 234.09,
+        "overburden_m": -135.66
+      },
+      {
+        "dist_km": 44.153,
+        "lat": 18.72978,
+        "lon": 73.30806,
+        "elev_m": 91.29,
+        "bore_m": 238.0,
+        "overburden_m": -146.71
+      },
+      {
+        "dist_km": 44.915,
+        "lat": 18.72719,
+        "lon": 73.31475,
+        "elev_m": 136.64,
+        "bore_m": 241.9,
+        "overburden_m": -105.26
+      },
+      {
+        "dist_km": 45.676,
+        "lat": 18.7246,
+        "lon": 73.32144,
+        "elev_m": 174.03,
+        "bore_m": 245.81,
+        "overburden_m": -71.78
+      },
+      {
+        "dist_km": 46.437,
+        "lat": 18.72201,
+        "lon": 73.32813,
+        "elev_m": 146.98,
+        "bore_m": 249.71,
+        "overburden_m": -102.73
+      },
+      {
+        "dist_km": 47.198,
+        "lat": 18.71942,
+        "lon": 73.33482,
+        "elev_m": 110.53,
+        "bore_m": 253.62,
+        "overburden_m": -143.09
+      },
+      {
+        "dist_km": 47.96,
+        "lat": 18.71683,
+        "lon": 73.34151,
+        "elev_m": 231.93,
+        "bore_m": 257.52,
+        "overburden_m": -25.59
+      },
+      {
+        "dist_km": 48.721,
+        "lat": 18.71424,
+        "lon": 73.3482,
+        "elev_m": 429.84,
+        "bore_m": 261.43,
+        "overburden_m": 168.41
+      },
+      {
+        "dist_km": 49.482,
+        "lat": 18.71165,
+        "lon": 73.35489,
+        "elev_m": 396.1,
+        "bore_m": 265.33,
+        "overburden_m": 130.77
+      },
+      {
+        "dist_km": 50.243,
+        "lat": 18.70906,
+        "lon": 73.36158,
+        "elev_m": 341.81,
+        "bore_m": 269.23,
+        "overburden_m": 72.58
+      },
+      {
+        "dist_km": 51.005,
+        "lat": 18.70647,
+        "lon": 73.36827,
+        "elev_m": 423.08,
+        "bore_m": 273.14,
+        "overburden_m": 149.94
+      },
+      {
+        "dist_km": 51.766,
+        "lat": 18.70388,
+        "lon": 73.37496,
+        "elev_m": 204.09,
+        "bore_m": 277.04,
+        "overburden_m": -72.95
+      },
+      {
+        "dist_km": 52.527,
+        "lat": 18.70129,
+        "lon": 73.38165,
+        "elev_m": 425.44,
+        "bore_m": 280.95,
+        "overburden_m": 144.49
+      },
+      {
+        "dist_km": 53.289,
+        "lat": 18.69871,
+        "lon": 73.38835,
+        "elev_m": 768.57,
+        "bore_m": 284.85,
+        "overburden_m": 483.72
+      },
+      {
+        "dist_km": 54.05,
+        "lat": 18.69612,
+        "lon": 73.39504,
+        "elev_m": 694.73,
+        "bore_m": 288.76,
+        "overburden_m": 405.97
+      },
+      {
+        "dist_km": 54.811,
+        "lat": 18.69353,
+        "lon": 73.40173,
+        "elev_m": 694.48,
+        "bore_m": 292.66,
+        "overburden_m": 401.82
+      },
+      {
+        "dist_km": 55.572,
+        "lat": 18.69094,
+        "lon": 73.40842,
+        "elev_m": 621.01,
+        "bore_m": 296.57,
+        "overburden_m": 324.44
+      },
+      {
+        "dist_km": 56.334,
+        "lat": 18.68835,
+        "lon": 73.41511,
+        "elev_m": 614.35,
+        "bore_m": 300.47,
+        "overburden_m": 313.88
+      },
+      {
+        "dist_km": 57.095,
+        "lat": 18.68576,
+        "lon": 73.4218,
+        "elev_m": 611.5,
+        "bore_m": 304.37,
+        "overburden_m": 307.13
+      },
+      {
+        "dist_km": 57.856,
+        "lat": 18.68317,
+        "lon": 73.42849,
+        "elev_m": 688.81,
+        "bore_m": 308.28,
+        "overburden_m": 380.53
+      },
+      {
+        "dist_km": 58.617,
+        "lat": 18.68058,
+        "lon": 73.43518,
+        "elev_m": 740.61,
+        "bore_m": 312.18,
+        "overburden_m": 428.43
+      },
+      {
+        "dist_km": 59.379,
+        "lat": 18.67799,
+        "lon": 73.44187,
+        "elev_m": 618.29,
+        "bore_m": 316.09,
+        "overburden_m": 302.2
+      },
+      {
+        "dist_km": 60.14,
+        "lat": 18.6754,
+        "lon": 73.44856,
+        "elev_m": 737.47,
+        "bore_m": 319.99,
+        "overburden_m": 417.48
+      },
+      {
+        "dist_km": 60.901,
+        "lat": 18.67281,
+        "lon": 73.45525,
+        "elev_m": 656.55,
+        "bore_m": 323.9,
+        "overburden_m": 332.65
+      },
+      {
+        "dist_km": 61.662,
+        "lat": 18.67022,
+        "lon": 73.46194,
+        "elev_m": 667.95,
+        "bore_m": 327.8,
+        "overburden_m": 340.15
+      },
+      {
+        "dist_km": 62.424,
+        "lat": 18.66763,
+        "lon": 73.46863,
+        "elev_m": 771.36,
+        "bore_m": 331.71,
+        "overburden_m": 439.65
+      },
+      {
+        "dist_km": 63.185,
+        "lat": 18.66504,
+        "lon": 73.47532,
+        "elev_m": 674.7,
+        "bore_m": 335.61,
+        "overburden_m": 339.09
+      },
+      {
+        "dist_km": 63.946,
+        "lat": 18.66245,
+        "lon": 73.48201,
+        "elev_m": 611.5,
+        "bore_m": 339.51,
+        "overburden_m": 271.99
+      },
+      {
+        "dist_km": 64.708,
+        "lat": 18.65986,
+        "lon": 73.48871,
+        "elev_m": 611.5,
+        "bore_m": 343.42,
+        "overburden_m": 268.08
+      },
+      {
+        "dist_km": 65.469,
+        "lat": 18.65727,
+        "lon": 73.4954,
+        "elev_m": 622.12,
+        "bore_m": 347.32,
+        "overburden_m": 274.8
+      },
+      {
+        "dist_km": 66.23,
+        "lat": 18.65468,
+        "lon": 73.50209,
+        "elev_m": 650.91,
+        "bore_m": 351.23,
+        "overburden_m": 299.68
+      },
+      {
+        "dist_km": 66.991,
+        "lat": 18.65209,
+        "lon": 73.50878,
+        "elev_m": 658.68,
+        "bore_m": 355.13,
+        "overburden_m": 303.55
+      },
+      {
+        "dist_km": 67.753,
+        "lat": 18.6495,
+        "lon": 73.51547,
+        "elev_m": 650.78,
+        "bore_m": 359.04,
+        "overburden_m": 291.74
+      },
+      {
+        "dist_km": 68.514,
+        "lat": 18.64691,
+        "lon": 73.52216,
+        "elev_m": 622.58,
+        "bore_m": 362.94,
+        "overburden_m": 259.64
+      },
+      {
+        "dist_km": 69.275,
+        "lat": 18.64432,
+        "lon": 73.52885,
+        "elev_m": 658.45,
+        "bore_m": 366.85,
+        "overburden_m": 291.6
+      },
+      {
+        "dist_km": 70.036,
+        "lat": 18.64173,
+        "lon": 73.53554,
+        "elev_m": 719.49,
+        "bore_m": 370.75,
+        "overburden_m": 348.74
+      },
+      {
+        "dist_km": 70.798,
+        "lat": 18.63914,
+        "lon": 73.54223,
+        "elev_m": 862.18,
+        "bore_m": 374.65,
+        "overburden_m": 487.53
+      },
+      {
+        "dist_km": 71.559,
+        "lat": 18.63655,
+        "lon": 73.54892,
+        "elev_m": 922.64,
+        "bore_m": 378.56,
+        "overburden_m": 544.08
+      },
+      {
+        "dist_km": 72.32,
+        "lat": 18.63396,
+        "lon": 73.55561,
+        "elev_m": 798.35,
+        "bore_m": 382.46,
+        "overburden_m": 415.89
+      },
+      {
+        "dist_km": 73.081,
+        "lat": 18.63137,
+        "lon": 73.5623,
+        "elev_m": 739.87,
+        "bore_m": 386.37,
+        "overburden_m": 353.5
+      },
+      {
+        "dist_km": 73.843,
+        "lat": 18.62878,
+        "lon": 73.56899,
+        "elev_m": 751.26,
+        "bore_m": 390.27,
+        "overburden_m": 360.99
+      },
+      {
+        "dist_km": 74.604,
+        "lat": 18.62619,
+        "lon": 73.57568,
+        "elev_m": 805.13,
+        "bore_m": 394.18,
+        "overburden_m": 410.95
+      },
+      {
+        "dist_km": 75.365,
+        "lat": 18.6236,
+        "lon": 73.58237,
+        "elev_m": 892.04,
+        "bore_m": 398.08,
+        "overburden_m": 493.96
+      },
+      {
+        "dist_km": 76.126,
+        "lat": 18.62101,
+        "lon": 73.58906,
+        "elev_m": 1004.38,
+        "bore_m": 401.99,
+        "overburden_m": 602.39
+      },
+      {
+        "dist_km": 76.888,
+        "lat": 18.61842,
+        "lon": 73.59576,
+        "elev_m": 940.61,
+        "bore_m": 405.89,
+        "overburden_m": 534.72
+      },
+      {
+        "dist_km": 77.649,
+        "lat": 18.61583,
+        "lon": 73.60245,
+        "elev_m": 830.72,
+        "bore_m": 409.79,
+        "overburden_m": 420.93
+      },
+      {
+        "dist_km": 78.41,
+        "lat": 18.61324,
+        "lon": 73.60914,
+        "elev_m": 770.4,
+        "bore_m": 413.7,
+        "overburden_m": 356.7
+      },
+      {
+        "dist_km": 79.172,
+        "lat": 18.61065,
+        "lon": 73.61583,
+        "elev_m": 738.5,
+        "bore_m": 417.6,
+        "overburden_m": 320.9
+      },
+      {
+        "dist_km": 79.933,
+        "lat": 18.60806,
+        "lon": 73.62252,
+        "elev_m": 851.34,
+        "bore_m": 421.51,
+        "overburden_m": 429.83
+      },
+      {
+        "dist_km": 80.694,
+        "lat": 18.60547,
+        "lon": 73.62921,
+        "elev_m": 748.13,
+        "bore_m": 425.41,
+        "overburden_m": 322.72
+      },
+      {
+        "dist_km": 81.455,
+        "lat": 18.60288,
+        "lon": 73.6359,
+        "elev_m": 891.96,
+        "bore_m": 429.32,
+        "overburden_m": 462.64
+      },
+      {
+        "dist_km": 82.217,
+        "lat": 18.60029,
+        "lon": 73.64259,
+        "elev_m": 898.23,
+        "bore_m": 433.22,
+        "overburden_m": 465.01
+      },
+      {
+        "dist_km": 82.978,
+        "lat": 18.5977,
+        "lon": 73.64928,
+        "elev_m": 894.24,
+        "bore_m": 437.13,
+        "overburden_m": 457.11
+      },
+      {
+        "dist_km": 83.739,
+        "lat": 18.59511,
+        "lon": 73.65597,
+        "elev_m": 905.86,
+        "bore_m": 441.03,
+        "overburden_m": 464.83
+      },
+      {
+        "dist_km": 84.5,
+        "lat": 18.59252,
+        "lon": 73.66266,
+        "elev_m": 914.63,
+        "bore_m": 444.94,
+        "overburden_m": 469.69
+      },
+      {
+        "dist_km": 85.262,
+        "lat": 18.58993,
+        "lon": 73.66935,
+        "elev_m": 711.85,
+        "bore_m": 448.84,
+        "overburden_m": 263.01
+      },
+      {
+        "dist_km": 86.023,
+        "lat": 18.58734,
+        "lon": 73.67604,
+        "elev_m": 673.9,
+        "bore_m": 452.74,
+        "overburden_m": 221.16
+      },
+      {
+        "dist_km": 86.784,
+        "lat": 18.58475,
+        "lon": 73.68273,
+        "elev_m": 634.15,
+        "bore_m": 456.65,
+        "overburden_m": 177.5
+      },
+      {
+        "dist_km": 87.545,
+        "lat": 18.58216,
+        "lon": 73.68942,
+        "elev_m": 619.92,
+        "bore_m": 460.55,
+        "overburden_m": 159.37
+      },
+      {
+        "dist_km": 88.307,
+        "lat": 18.57957,
+        "lon": 73.69612,
+        "elev_m": 599.96,
+        "bore_m": 464.46,
+        "overburden_m": 135.5
+      },
+      {
+        "dist_km": 89.068,
+        "lat": 18.57698,
+        "lon": 73.70281,
+        "elev_m": 584.78,
+        "bore_m": 468.36,
+        "overburden_m": 116.42
+      },
+      {
+        "dist_km": 89.829,
+        "lat": 18.57439,
+        "lon": 73.7095,
+        "elev_m": 575.52,
+        "bore_m": 472.27,
+        "overburden_m": 103.25
+      },
+      {
+        "dist_km": 90.591,
+        "lat": 18.5718,
+        "lon": 73.71619,
+        "elev_m": 569.07,
+        "bore_m": 476.17,
+        "overburden_m": 92.9
+      },
+      {
+        "dist_km": 91.352,
+        "lat": 18.56921,
+        "lon": 73.72288,
+        "elev_m": 564.08,
+        "bore_m": 480.08,
+        "overburden_m": 84.0
+      },
+      {
+        "dist_km": 92.113,
+        "lat": 18.56662,
+        "lon": 73.72957,
+        "elev_m": 556.55,
+        "bore_m": 483.98,
+        "overburden_m": 72.57
+      },
+      {
+        "dist_km": 92.874,
+        "lat": 18.56403,
+        "lon": 73.73626,
+        "elev_m": 578.87,
+        "bore_m": 487.88,
+        "overburden_m": 90.99
+      },
+      {
+        "dist_km": 93.636,
+        "lat": 18.56144,
+        "lon": 73.74295,
+        "elev_m": 610.64,
+        "bore_m": 491.79,
+        "overburden_m": 118.85
+      },
+      {
+        "dist_km": 94.397,
+        "lat": 18.55885,
+        "lon": 73.74964,
+        "elev_m": 582.01,
+        "bore_m": 495.69,
+        "overburden_m": 86.32
+      },
+      {
+        "dist_km": 95.158,
+        "lat": 18.55626,
+        "lon": 73.75633,
+        "elev_m": 583.9,
+        "bore_m": 499.6,
+        "overburden_m": 84.3
+      },
+      {
+        "dist_km": 95.919,
+        "lat": 18.55367,
+        "lon": 73.76302,
+        "elev_m": 600.3,
+        "bore_m": 503.5,
+        "overburden_m": 96.8
+      },
+      {
+        "dist_km": 96.681,
+        "lat": 18.55108,
+        "lon": 73.76971,
+        "elev_m": 591.57,
+        "bore_m": 507.41,
+        "overburden_m": 84.16
+      },
+      {
+        "dist_km": 97.442,
+        "lat": 18.54849,
+        "lon": 73.7764,
+        "elev_m": 654.49,
+        "bore_m": 511.31,
+        "overburden_m": 143.18
+      },
+      {
+        "dist_km": 98.203,
+        "lat": 18.5459,
+        "lon": 73.78309,
+        "elev_m": 609.81,
+        "bore_m": 515.22,
+        "overburden_m": 94.59
+      },
+      {
+        "dist_km": 98.964,
+        "lat": 18.54331,
+        "lon": 73.78978,
+        "elev_m": 583.64,
+        "bore_m": 519.12,
+        "overburden_m": 64.52
+      },
+      {
+        "dist_km": 99.726,
+        "lat": 18.54072,
+        "lon": 73.79647,
+        "elev_m": 579.84,
+        "bore_m": 523.02,
+        "overburden_m": 56.82
+      },
+      {
+        "dist_km": 100.487,
+        "lat": 18.53813,
+        "lon": 73.80317,
+        "elev_m": 588.01,
+        "bore_m": 526.93,
+        "overburden_m": 61.08
+      },
+      {
+        "dist_km": 101.248,
+        "lat": 18.53554,
+        "lon": 73.80986,
+        "elev_m": 594.13,
+        "bore_m": 530.83,
+        "overburden_m": 63.3
+      },
+      {
+        "dist_km": 102.01,
+        "lat": 18.53295,
+        "lon": 73.81655,
+        "elev_m": 675.69,
+        "bore_m": 534.74,
+        "overburden_m": 140.95
+      },
+      {
+        "dist_km": 102.771,
+        "lat": 18.53036,
+        "lon": 73.82324,
+        "elev_m": 597.18,
+        "bore_m": 538.64,
+        "overburden_m": 58.54
+      },
+      {
+        "dist_km": 103.532,
+        "lat": 18.52777,
+        "lon": 73.82993,
+        "elev_m": 584.17,
+        "bore_m": 542.55,
+        "overburden_m": 41.62
+      },
+      {
+        "dist_km": 104.293,
+        "lat": 18.52518,
+        "lon": 73.83662,
+        "elev_m": 580.52,
+        "bore_m": 546.45,
+        "overburden_m": 34.07
+      },
+      {
+        "dist_km": 105.055,
+        "lat": 18.52259,
+        "lon": 73.84331,
+        "elev_m": 563.0,
+        "bore_m": 550.36,
+        "overburden_m": 12.64
+      },
+      {
+        "dist_km": 105.816,
+        "lat": 18.52,
+        "lon": 73.85,
+        "elev_m": 554.26,
+        "bore_m": 554.26,
+        "overburden_m": 0.0
+      }
+    ]
+  },
+  "mumbai-aarey-mithi": {
+    "id": "mumbai-aarey-mithi",
+    "name": "Mumbai Counterfactual (SGNP -> Aarey -> Kanjurmarg)",
+    "subtitle": "SGNP Forest Ridge across Aarey Colony & Mithi Basin to Eastern Salt Pans",
+    "lat1": 19.19,
+    "lon1": 72.89,
+    "lat2": 19.13,
+    "lon2": 72.94,
+    "note": "Illustrates the 30 m DEM contrast between SGNP hills, Aarey green belt, and tidal Kanjurmarg flats.",
+    "total_km": 8.49,
+    "n_pts": 140,
+    "sources": [
+      "Copernicus_GLO30"
+    ],
+    "start_elev_m": 196.2,
+    "end_elev_m": 3.6,
+    "min_elev_m": 0.2,
+    "max_elev_m": 361.1,
+    "total_climb_m": 277.3,
+    "total_descent_m": 469.9,
+    "max_overburden_m": 207.8,
+    "surface_static_lift_m": 164.8,
+    "friction_head_m": 8.2,
+    "kwh_per_m3_surface_pipe": 0.605,
+    "kwh_per_m3_tunnel": 0.029,
+    "gravity_feasible_tunnel": true,
+    "points": [
+      {
+        "dist_km": 0.0,
+        "lat": 19.19,
+        "lon": 72.89,
+        "elev_m": 196.25,
+        "bore_m": 196.25,
+        "overburden_m": 0.0
+      },
+      {
+        "dist_km": 0.061,
+        "lat": 19.18957,
+        "lon": 72.89036,
+        "elev_m": 206.02,
+        "bore_m": 194.86,
+        "overburden_m": 11.16
+      },
+      {
+        "dist_km": 0.122,
+        "lat": 19.18914,
+        "lon": 72.89072,
+        "elev_m": 219.04,
+        "bore_m": 193.48,
+        "overburden_m": 25.56
+      },
+      {
+        "dist_km": 0.183,
+        "lat": 19.18871,
+        "lon": 72.89108,
+        "elev_m": 231.04,
+        "bore_m": 192.09,
+        "overburden_m": 38.95
+      },
+      {
+        "dist_km": 0.244,
+        "lat": 19.18827,
+        "lon": 72.89144,
+        "elev_m": 241.67,
+        "bore_m": 190.71,
+        "overburden_m": 50.96
+      },
+      {
+        "dist_km": 0.305,
+        "lat": 19.18784,
+        "lon": 72.8918,
+        "elev_m": 249.2,
+        "bore_m": 189.32,
+        "overburden_m": 59.88
+      },
+      {
+        "dist_km": 0.367,
+        "lat": 19.18741,
+        "lon": 72.89216,
+        "elev_m": 263.84,
+        "bore_m": 187.93,
+        "overburden_m": 75.91
+      },
+      {
+        "dist_km": 0.428,
+        "lat": 19.18698,
+        "lon": 72.89252,
+        "elev_m": 271.8,
+        "bore_m": 186.55,
+        "overburden_m": 85.25
+      },
+      {
+        "dist_km": 0.489,
+        "lat": 19.18655,
+        "lon": 72.89288,
+        "elev_m": 273.41,
+        "bore_m": 185.16,
+        "overburden_m": 88.25
+      },
+      {
+        "dist_km": 0.55,
+        "lat": 19.18612,
+        "lon": 72.89324,
+        "elev_m": 272.46,
+        "bore_m": 183.77,
+        "overburden_m": 88.69
+      },
+      {
+        "dist_km": 0.611,
+        "lat": 19.18568,
+        "lon": 72.8936,
+        "elev_m": 275.74,
+        "bore_m": 182.39,
+        "overburden_m": 93.35
+      },
+      {
+        "dist_km": 0.672,
+        "lat": 19.18525,
+        "lon": 72.89396,
+        "elev_m": 272.78,
+        "bore_m": 181.0,
+        "overburden_m": 91.78
+      },
+      {
+        "dist_km": 0.733,
+        "lat": 19.18482,
+        "lon": 72.89432,
+        "elev_m": 284.46,
+        "bore_m": 179.62,
+        "overburden_m": 104.84
+      },
+      {
+        "dist_km": 0.794,
+        "lat": 19.18439,
+        "lon": 72.89468,
+        "elev_m": 285.19,
+        "bore_m": 178.23,
+        "overburden_m": 106.96
+      },
+      {
+        "dist_km": 0.855,
+        "lat": 19.18396,
+        "lon": 72.89504,
+        "elev_m": 272.22,
+        "bore_m": 176.84,
+        "overburden_m": 95.38
+      },
+      {
+        "dist_km": 0.916,
+        "lat": 19.18353,
+        "lon": 72.8954,
+        "elev_m": 279.58,
+        "bore_m": 175.46,
+        "overburden_m": 104.12
+      },
+      {
+        "dist_km": 0.977,
+        "lat": 19.18309,
+        "lon": 72.89576,
+        "elev_m": 300.05,
+        "bore_m": 174.07,
+        "overburden_m": 125.98
+      },
+      {
+        "dist_km": 1.038,
+        "lat": 19.18266,
+        "lon": 72.89612,
+        "elev_m": 307.14,
+        "bore_m": 172.68,
+        "overburden_m": 134.46
+      },
+      {
+        "dist_km": 1.1,
+        "lat": 19.18223,
+        "lon": 72.89647,
+        "elev_m": 309.9,
+        "bore_m": 171.3,
+        "overburden_m": 138.6
+      },
+      {
+        "dist_km": 1.161,
+        "lat": 19.1818,
+        "lon": 72.89683,
+        "elev_m": 314.81,
+        "bore_m": 169.91,
+        "overburden_m": 144.9
+      },
+      {
+        "dist_km": 1.222,
+        "lat": 19.18137,
+        "lon": 72.89719,
+        "elev_m": 314.31,
+        "bore_m": 168.53,
+        "overburden_m": 145.78
+      },
+      {
+        "dist_km": 1.283,
+        "lat": 19.18094,
+        "lon": 72.89755,
+        "elev_m": 307.18,
+        "bore_m": 167.14,
+        "overburden_m": 140.04
+      },
+      {
+        "dist_km": 1.344,
+        "lat": 19.1805,
+        "lon": 72.89791,
+        "elev_m": 308.3,
+        "bore_m": 165.75,
+        "overburden_m": 142.55
+      },
+      {
+        "dist_km": 1.405,
+        "lat": 19.18007,
+        "lon": 72.89827,
+        "elev_m": 321.15,
+        "bore_m": 164.37,
+        "overburden_m": 156.78
+      },
+      {
+        "dist_km": 1.466,
+        "lat": 19.17964,
+        "lon": 72.89863,
+        "elev_m": 330.29,
+        "bore_m": 162.98,
+        "overburden_m": 167.31
+      },
+      {
+        "dist_km": 1.527,
+        "lat": 19.17921,
+        "lon": 72.89899,
+        "elev_m": 329.84,
+        "bore_m": 161.6,
+        "overburden_m": 168.24
+      },
+      {
+        "dist_km": 1.588,
+        "lat": 19.17878,
+        "lon": 72.89935,
+        "elev_m": 328.22,
+        "bore_m": 160.21,
+        "overburden_m": 168.01
+      },
+      {
+        "dist_km": 1.649,
+        "lat": 19.17835,
+        "lon": 72.89971,
+        "elev_m": 317.33,
+        "bore_m": 158.82,
+        "overburden_m": 158.51
+      },
+      {
+        "dist_km": 1.71,
+        "lat": 19.17791,
+        "lon": 72.90007,
+        "elev_m": 319.68,
+        "bore_m": 157.44,
+        "overburden_m": 162.24
+      },
+      {
+        "dist_km": 1.771,
+        "lat": 19.17748,
+        "lon": 72.90043,
+        "elev_m": 327.03,
+        "bore_m": 156.05,
+        "overburden_m": 170.98
+      },
+      {
+        "dist_km": 1.833,
+        "lat": 19.17705,
+        "lon": 72.90079,
+        "elev_m": 346.81,
+        "bore_m": 154.66,
+        "overburden_m": 192.15
+      },
+      {
+        "dist_km": 1.894,
+        "lat": 19.17662,
+        "lon": 72.90115,
+        "elev_m": 361.07,
+        "bore_m": 153.28,
+        "overburden_m": 207.79
+      },
+      {
+        "dist_km": 1.955,
+        "lat": 19.17619,
+        "lon": 72.90151,
+        "elev_m": 338.98,
+        "bore_m": 151.89,
+        "overburden_m": 187.09
+      },
+      {
+        "dist_km": 2.016,
+        "lat": 19.17576,
+        "lon": 72.90187,
+        "elev_m": 294.74,
+        "bore_m": 150.51,
+        "overburden_m": 144.23
+      },
+      {
+        "dist_km": 2.077,
+        "lat": 19.17532,
+        "lon": 72.90223,
+        "elev_m": 269.35,
+        "bore_m": 149.12,
+        "overburden_m": 120.23
+      },
+      {
+        "dist_km": 2.138,
+        "lat": 19.17489,
+        "lon": 72.90259,
+        "elev_m": 265.69,
+        "bore_m": 147.73,
+        "overburden_m": 117.96
+      },
+      {
+        "dist_km": 2.199,
+        "lat": 19.17446,
+        "lon": 72.90295,
+        "elev_m": 218.47,
+        "bore_m": 146.35,
+        "overburden_m": 72.12
+      },
+      {
+        "dist_km": 2.26,
+        "lat": 19.17403,
+        "lon": 72.90331,
+        "elev_m": 186.52,
+        "bore_m": 144.96,
+        "overburden_m": 41.56
+      },
+      {
+        "dist_km": 2.321,
+        "lat": 19.1736,
+        "lon": 72.90367,
+        "elev_m": 157.53,
+        "bore_m": 143.57,
+        "overburden_m": 13.96
+      },
+      {
+        "dist_km": 2.382,
+        "lat": 19.17317,
+        "lon": 72.90403,
+        "elev_m": 139.23,
+        "bore_m": 142.19,
+        "overburden_m": -2.96
+      },
+      {
+        "dist_km": 2.443,
+        "lat": 19.17273,
+        "lon": 72.90439,
+        "elev_m": 128.89,
+        "bore_m": 140.8,
+        "overburden_m": -11.91
+      },
+      {
+        "dist_km": 2.504,
+        "lat": 19.1723,
+        "lon": 72.90475,
+        "elev_m": 119.54,
+        "bore_m": 139.42,
+        "overburden_m": -19.88
+      },
+      {
+        "dist_km": 2.566,
+        "lat": 19.17187,
+        "lon": 72.90511,
+        "elev_m": 112.49,
+        "bore_m": 138.03,
+        "overburden_m": -25.54
+      },
+      {
+        "dist_km": 2.627,
+        "lat": 19.17144,
+        "lon": 72.90547,
+        "elev_m": 89.29,
+        "bore_m": 136.64,
+        "overburden_m": -47.35
+      },
+      {
+        "dist_km": 2.688,
+        "lat": 19.17101,
+        "lon": 72.90583,
+        "elev_m": 88.36,
+        "bore_m": 135.26,
+        "overburden_m": -46.9
+      },
+      {
+        "dist_km": 2.749,
+        "lat": 19.17058,
+        "lon": 72.90619,
+        "elev_m": 84.79,
+        "bore_m": 133.87,
+        "overburden_m": -49.08
+      },
+      {
+        "dist_km": 2.81,
+        "lat": 19.17014,
+        "lon": 72.90655,
+        "elev_m": 80.8,
+        "bore_m": 132.49,
+        "overburden_m": -51.69
+      },
+      {
+        "dist_km": 2.871,
+        "lat": 19.16971,
+        "lon": 72.90691,
+        "elev_m": 74.92,
+        "bore_m": 131.1,
+        "overburden_m": -56.18
+      },
+      {
+        "dist_km": 2.932,
+        "lat": 19.16928,
+        "lon": 72.90727,
+        "elev_m": 69.9,
+        "bore_m": 129.71,
+        "overburden_m": -59.81
+      },
+      {
+        "dist_km": 2.993,
+        "lat": 19.16885,
+        "lon": 72.90763,
+        "elev_m": 67.24,
+        "bore_m": 128.33,
+        "overburden_m": -61.09
+      },
+      {
+        "dist_km": 3.054,
+        "lat": 19.16842,
+        "lon": 72.90799,
+        "elev_m": 64.13,
+        "bore_m": 126.94,
+        "overburden_m": -62.81
+      },
+      {
+        "dist_km": 3.115,
+        "lat": 19.16799,
+        "lon": 72.90835,
+        "elev_m": 63.53,
+        "bore_m": 125.55,
+        "overburden_m": -62.02
+      },
+      {
+        "dist_km": 3.176,
+        "lat": 19.16755,
+        "lon": 72.90871,
+        "elev_m": 59.17,
+        "bore_m": 124.17,
+        "overburden_m": -65.0
+      },
+      {
+        "dist_km": 3.237,
+        "lat": 19.16712,
+        "lon": 72.90906,
+        "elev_m": 54.84,
+        "bore_m": 122.78,
+        "overburden_m": -67.94
+      },
+      {
+        "dist_km": 3.299,
+        "lat": 19.16669,
+        "lon": 72.90942,
+        "elev_m": 54.05,
+        "bore_m": 121.4,
+        "overburden_m": -67.35
+      },
+      {
+        "dist_km": 3.36,
+        "lat": 19.16626,
+        "lon": 72.90978,
+        "elev_m": 53.74,
+        "bore_m": 120.01,
+        "overburden_m": -66.27
+      },
+      {
+        "dist_km": 3.421,
+        "lat": 19.16583,
+        "lon": 72.91014,
+        "elev_m": 52.5,
+        "bore_m": 118.62,
+        "overburden_m": -66.12
+      },
+      {
+        "dist_km": 3.482,
+        "lat": 19.1654,
+        "lon": 72.9105,
+        "elev_m": 52.5,
+        "bore_m": 117.24,
+        "overburden_m": -64.74
+      },
+      {
+        "dist_km": 3.543,
+        "lat": 19.16496,
+        "lon": 72.91086,
+        "elev_m": 52.5,
+        "bore_m": 115.85,
+        "overburden_m": -63.35
+      },
+      {
+        "dist_km": 3.604,
+        "lat": 19.16453,
+        "lon": 72.91122,
+        "elev_m": 52.5,
+        "bore_m": 114.46,
+        "overburden_m": -61.96
+      },
+      {
+        "dist_km": 3.665,
+        "lat": 19.1641,
+        "lon": 72.91158,
+        "elev_m": 52.5,
+        "bore_m": 113.08,
+        "overburden_m": -60.58
+      },
+      {
+        "dist_km": 3.726,
+        "lat": 19.16367,
+        "lon": 72.91194,
+        "elev_m": 52.5,
+        "bore_m": 111.69,
+        "overburden_m": -59.19
+      },
+      {
+        "dist_km": 3.787,
+        "lat": 19.16324,
+        "lon": 72.9123,
+        "elev_m": 52.5,
+        "bore_m": 110.31,
+        "overburden_m": -57.81
+      },
+      {
+        "dist_km": 3.848,
+        "lat": 19.16281,
+        "lon": 72.91266,
+        "elev_m": 52.5,
+        "bore_m": 108.92,
+        "overburden_m": -56.42
+      },
+      {
+        "dist_km": 3.909,
+        "lat": 19.16237,
+        "lon": 72.91302,
+        "elev_m": 52.5,
+        "bore_m": 107.53,
+        "overburden_m": -55.03
+      },
+      {
+        "dist_km": 3.97,
+        "lat": 19.16194,
+        "lon": 72.91338,
+        "elev_m": 52.5,
+        "bore_m": 106.15,
+        "overburden_m": -53.65
+      },
+      {
+        "dist_km": 4.032,
+        "lat": 19.16151,
+        "lon": 72.91374,
+        "elev_m": 52.5,
+        "bore_m": 104.76,
+        "overburden_m": -52.26
+      },
+      {
+        "dist_km": 4.093,
+        "lat": 19.16108,
+        "lon": 72.9141,
+        "elev_m": 52.5,
+        "bore_m": 103.38,
+        "overburden_m": -50.88
+      },
+      {
+        "dist_km": 4.154,
+        "lat": 19.16065,
+        "lon": 72.91446,
+        "elev_m": 52.5,
+        "bore_m": 101.99,
+        "overburden_m": -49.49
+      },
+      {
+        "dist_km": 4.215,
+        "lat": 19.16022,
+        "lon": 72.91482,
+        "elev_m": 52.5,
+        "bore_m": 100.6,
+        "overburden_m": -48.1
+      },
+      {
+        "dist_km": 4.276,
+        "lat": 19.15978,
+        "lon": 72.91518,
+        "elev_m": 52.5,
+        "bore_m": 99.22,
+        "overburden_m": -46.72
+      },
+      {
+        "dist_km": 4.337,
+        "lat": 19.15935,
+        "lon": 72.91554,
+        "elev_m": 52.5,
+        "bore_m": 97.83,
+        "overburden_m": -45.33
+      },
+      {
+        "dist_km": 4.398,
+        "lat": 19.15892,
+        "lon": 72.9159,
+        "elev_m": 52.5,
+        "bore_m": 96.44,
+        "overburden_m": -43.94
+      },
+      {
+        "dist_km": 4.459,
+        "lat": 19.15849,
+        "lon": 72.91626,
+        "elev_m": 52.5,
+        "bore_m": 95.06,
+        "overburden_m": -42.56
+      },
+      {
+        "dist_km": 4.52,
+        "lat": 19.15806,
+        "lon": 72.91662,
+        "elev_m": 52.5,
+        "bore_m": 93.67,
+        "overburden_m": -41.17
+      },
+      {
+        "dist_km": 4.581,
+        "lat": 19.15763,
+        "lon": 72.91698,
+        "elev_m": 52.5,
+        "bore_m": 92.29,
+        "overburden_m": -39.79
+      },
+      {
+        "dist_km": 4.642,
+        "lat": 19.15719,
+        "lon": 72.91734,
+        "elev_m": 52.5,
+        "bore_m": 90.9,
+        "overburden_m": -38.4
+      },
+      {
+        "dist_km": 4.704,
+        "lat": 19.15676,
+        "lon": 72.9177,
+        "elev_m": 52.5,
+        "bore_m": 89.51,
+        "overburden_m": -37.01
+      },
+      {
+        "dist_km": 4.765,
+        "lat": 19.15633,
+        "lon": 72.91806,
+        "elev_m": 52.5,
+        "bore_m": 88.13,
+        "overburden_m": -35.63
+      },
+      {
+        "dist_km": 4.826,
+        "lat": 19.1559,
+        "lon": 72.91842,
+        "elev_m": 52.5,
+        "bore_m": 86.74,
+        "overburden_m": -34.24
+      },
+      {
+        "dist_km": 4.887,
+        "lat": 19.15547,
+        "lon": 72.91878,
+        "elev_m": 52.5,
+        "bore_m": 85.36,
+        "overburden_m": -32.86
+      },
+      {
+        "dist_km": 4.948,
+        "lat": 19.15504,
+        "lon": 72.91914,
+        "elev_m": 52.5,
+        "bore_m": 83.97,
+        "overburden_m": -31.47
+      },
+      {
+        "dist_km": 5.009,
+        "lat": 19.1546,
+        "lon": 72.9195,
+        "elev_m": 52.5,
+        "bore_m": 82.58,
+        "overburden_m": -30.08
+      },
+      {
+        "dist_km": 5.07,
+        "lat": 19.15417,
+        "lon": 72.91986,
+        "elev_m": 52.5,
+        "bore_m": 81.2,
+        "overburden_m": -28.7
+      },
+      {
+        "dist_km": 5.131,
+        "lat": 19.15374,
+        "lon": 72.92022,
+        "elev_m": 52.5,
+        "bore_m": 79.81,
+        "overburden_m": -27.31
+      },
+      {
+        "dist_km": 5.192,
+        "lat": 19.15331,
+        "lon": 72.92058,
+        "elev_m": 52.5,
+        "bore_m": 78.42,
+        "overburden_m": -25.92
+      },
+      {
+        "dist_km": 5.253,
+        "lat": 19.15288,
+        "lon": 72.92094,
+        "elev_m": 52.5,
+        "bore_m": 77.04,
+        "overburden_m": -24.54
+      },
+      {
+        "dist_km": 5.314,
+        "lat": 19.15245,
+        "lon": 72.92129,
+        "elev_m": 52.5,
+        "bore_m": 75.65,
+        "overburden_m": -23.15
+      },
+      {
+        "dist_km": 5.375,
+        "lat": 19.15201,
+        "lon": 72.92165,
+        "elev_m": 52.5,
+        "bore_m": 74.27,
+        "overburden_m": -21.77
+      },
+      {
+        "dist_km": 5.437,
+        "lat": 19.15158,
+        "lon": 72.92201,
+        "elev_m": 52.5,
+        "bore_m": 72.88,
+        "overburden_m": -20.38
+      },
+      {
+        "dist_km": 5.498,
+        "lat": 19.15115,
+        "lon": 72.92237,
+        "elev_m": 65.29,
+        "bore_m": 71.49,
+        "overburden_m": -6.2
+      },
+      {
+        "dist_km": 5.559,
+        "lat": 19.15072,
+        "lon": 72.92273,
+        "elev_m": 69.18,
+        "bore_m": 70.11,
+        "overburden_m": -0.93
+      },
+      {
+        "dist_km": 5.62,
+        "lat": 19.15029,
+        "lon": 72.92309,
+        "elev_m": 69.49,
+        "bore_m": 68.72,
+        "overburden_m": 0.77
+      },
+      {
+        "dist_km": 5.681,
+        "lat": 19.14986,
+        "lon": 72.92345,
+        "elev_m": 71.65,
+        "bore_m": 67.33,
+        "overburden_m": 4.32
+      },
+      {
+        "dist_km": 5.742,
+        "lat": 19.14942,
+        "lon": 72.92381,
+        "elev_m": 70.31,
+        "bore_m": 65.95,
+        "overburden_m": 4.36
+      },
+      {
+        "dist_km": 5.803,
+        "lat": 19.14899,
+        "lon": 72.92417,
+        "elev_m": 71.68,
+        "bore_m": 64.56,
+        "overburden_m": 7.12
+      },
+      {
+        "dist_km": 5.864,
+        "lat": 19.14856,
+        "lon": 72.92453,
+        "elev_m": 61.31,
+        "bore_m": 63.18,
+        "overburden_m": -1.87
+      },
+      {
+        "dist_km": 5.925,
+        "lat": 19.14813,
+        "lon": 72.92489,
+        "elev_m": 44.79,
+        "bore_m": 61.79,
+        "overburden_m": -17.0
+      },
+      {
+        "dist_km": 5.986,
+        "lat": 19.1477,
+        "lon": 72.92525,
+        "elev_m": 39.77,
+        "bore_m": 60.4,
+        "overburden_m": -20.63
+      },
+      {
+        "dist_km": 6.047,
+        "lat": 19.14727,
+        "lon": 72.92561,
+        "elev_m": 33.16,
+        "bore_m": 59.02,
+        "overburden_m": -25.86
+      },
+      {
+        "dist_km": 6.108,
+        "lat": 19.14683,
+        "lon": 72.92597,
+        "elev_m": 30.2,
+        "bore_m": 57.63,
+        "overburden_m": -27.43
+      },
+      {
+        "dist_km": 6.17,
+        "lat": 19.1464,
+        "lon": 72.92633,
+        "elev_m": 28.87,
+        "bore_m": 56.25,
+        "overburden_m": -27.38
+      },
+      {
+        "dist_km": 6.231,
+        "lat": 19.14597,
+        "lon": 72.92669,
+        "elev_m": 29.74,
+        "bore_m": 54.86,
+        "overburden_m": -25.12
+      },
+      {
+        "dist_km": 6.292,
+        "lat": 19.14554,
+        "lon": 72.92705,
+        "elev_m": 26.86,
+        "bore_m": 53.47,
+        "overburden_m": -26.61
+      },
+      {
+        "dist_km": 6.353,
+        "lat": 19.14511,
+        "lon": 72.92741,
+        "elev_m": 25.07,
+        "bore_m": 52.09,
+        "overburden_m": -27.02
+      },
+      {
+        "dist_km": 6.414,
+        "lat": 19.14468,
+        "lon": 72.92777,
+        "elev_m": 25.43,
+        "bore_m": 50.7,
+        "overburden_m": -25.27
+      },
+      {
+        "dist_km": 6.475,
+        "lat": 19.14424,
+        "lon": 72.92813,
+        "elev_m": 26.29,
+        "bore_m": 49.31,
+        "overburden_m": -23.02
+      },
+      {
+        "dist_km": 6.536,
+        "lat": 19.14381,
+        "lon": 72.92849,
+        "elev_m": 23.76,
+        "bore_m": 47.93,
+        "overburden_m": -24.17
+      },
+      {
+        "dist_km": 6.597,
+        "lat": 19.14338,
+        "lon": 72.92885,
+        "elev_m": 28.26,
+        "bore_m": 46.54,
+        "overburden_m": -18.28
+      },
+      {
+        "dist_km": 6.658,
+        "lat": 19.14295,
+        "lon": 72.92921,
+        "elev_m": 37.06,
+        "bore_m": 45.16,
+        "overburden_m": -8.1
+      },
+      {
+        "dist_km": 6.719,
+        "lat": 19.14252,
+        "lon": 72.92957,
+        "elev_m": 33.64,
+        "bore_m": 43.77,
+        "overburden_m": -10.13
+      },
+      {
+        "dist_km": 6.78,
+        "lat": 19.14209,
+        "lon": 72.92993,
+        "elev_m": 21.56,
+        "bore_m": 42.38,
+        "overburden_m": -20.82
+      },
+      {
+        "dist_km": 6.841,
+        "lat": 19.14165,
+        "lon": 72.93029,
+        "elev_m": 24.0,
+        "bore_m": 41.0,
+        "overburden_m": -17.0
+      },
+      {
+        "dist_km": 6.903,
+        "lat": 19.14122,
+        "lon": 72.93065,
+        "elev_m": 29.23,
+        "bore_m": 39.61,
+        "overburden_m": -10.38
+      },
+      {
+        "dist_km": 6.964,
+        "lat": 19.14079,
+        "lon": 72.93101,
+        "elev_m": 16.9,
+        "bore_m": 38.22,
+        "overburden_m": -21.32
+      },
+      {
+        "dist_km": 7.025,
+        "lat": 19.14036,
+        "lon": 72.93137,
+        "elev_m": 17.29,
+        "bore_m": 36.84,
+        "overburden_m": -19.55
+      },
+      {
+        "dist_km": 7.086,
+        "lat": 19.13993,
+        "lon": 72.93173,
+        "elev_m": 15.68,
+        "bore_m": 35.45,
+        "overburden_m": -19.77
+      },
+      {
+        "dist_km": 7.147,
+        "lat": 19.1395,
+        "lon": 72.93209,
+        "elev_m": 11.7,
+        "bore_m": 34.07,
+        "overburden_m": -22.37
+      },
+      {
+        "dist_km": 7.208,
+        "lat": 19.13906,
+        "lon": 72.93245,
+        "elev_m": 10.8,
+        "bore_m": 32.68,
+        "overburden_m": -21.88
+      },
+      {
+        "dist_km": 7.269,
+        "lat": 19.13863,
+        "lon": 72.93281,
+        "elev_m": 10.23,
+        "bore_m": 31.29,
+        "overburden_m": -21.06
+      },
+      {
+        "dist_km": 7.33,
+        "lat": 19.1382,
+        "lon": 72.93317,
+        "elev_m": 0.18,
+        "bore_m": 29.91,
+        "overburden_m": -29.73
+      },
+      {
+        "dist_km": 7.391,
+        "lat": 19.13777,
+        "lon": 72.93353,
+        "elev_m": 14.45,
+        "bore_m": 28.52,
+        "overburden_m": -14.07
+      },
+      {
+        "dist_km": 7.452,
+        "lat": 19.13734,
+        "lon": 72.93388,
+        "elev_m": 6.9,
+        "bore_m": 27.14,
+        "overburden_m": -20.24
+      },
+      {
+        "dist_km": 7.513,
+        "lat": 19.13691,
+        "lon": 72.93424,
+        "elev_m": 11.69,
+        "bore_m": 25.75,
+        "overburden_m": -14.06
+      },
+      {
+        "dist_km": 7.574,
+        "lat": 19.13647,
+        "lon": 72.9346,
+        "elev_m": 18.06,
+        "bore_m": 24.36,
+        "overburden_m": -6.3
+      },
+      {
+        "dist_km": 7.636,
+        "lat": 19.13604,
+        "lon": 72.93496,
+        "elev_m": 16.35,
+        "bore_m": 22.98,
+        "overburden_m": -6.63
+      },
+      {
+        "dist_km": 7.697,
+        "lat": 19.13561,
+        "lon": 72.93532,
+        "elev_m": 12.35,
+        "bore_m": 21.59,
+        "overburden_m": -9.24
+      },
+      {
+        "dist_km": 7.758,
+        "lat": 19.13518,
+        "lon": 72.93568,
+        "elev_m": 12.95,
+        "bore_m": 20.2,
+        "overburden_m": -7.25
+      },
+      {
+        "dist_km": 7.819,
+        "lat": 19.13475,
+        "lon": 72.93604,
+        "elev_m": 16.14,
+        "bore_m": 18.82,
+        "overburden_m": -2.68
+      },
+      {
+        "dist_km": 7.88,
+        "lat": 19.13432,
+        "lon": 72.9364,
+        "elev_m": 16.75,
+        "bore_m": 17.43,
+        "overburden_m": -0.68
+      },
+      {
+        "dist_km": 7.941,
+        "lat": 19.13388,
+        "lon": 72.93676,
+        "elev_m": 14.49,
+        "bore_m": 16.05,
+        "overburden_m": -1.56
+      },
+      {
+        "dist_km": 8.002,
+        "lat": 19.13345,
+        "lon": 72.93712,
+        "elev_m": 15.43,
+        "bore_m": 14.66,
+        "overburden_m": 0.77
+      },
+      {
+        "dist_km": 8.063,
+        "lat": 19.13302,
+        "lon": 72.93748,
+        "elev_m": 12.34,
+        "bore_m": 13.27,
+        "overburden_m": -0.93
+      },
+      {
+        "dist_km": 8.124,
+        "lat": 19.13259,
+        "lon": 72.93784,
+        "elev_m": 9.06,
+        "bore_m": 11.89,
+        "overburden_m": -2.83
+      },
+      {
+        "dist_km": 8.185,
+        "lat": 19.13216,
+        "lon": 72.9382,
+        "elev_m": 7.74,
+        "bore_m": 10.5,
+        "overburden_m": -2.76
+      },
+      {
+        "dist_km": 8.246,
+        "lat": 19.13173,
+        "lon": 72.93856,
+        "elev_m": 6.53,
+        "bore_m": 9.11,
+        "overburden_m": -2.58
+      },
+      {
+        "dist_km": 8.307,
+        "lat": 19.13129,
+        "lon": 72.93892,
+        "elev_m": 6.77,
+        "bore_m": 7.73,
+        "overburden_m": -0.96
+      },
+      {
+        "dist_km": 8.369,
+        "lat": 19.13086,
+        "lon": 72.93928,
+        "elev_m": 4.72,
+        "bore_m": 6.34,
+        "overburden_m": -1.62
+      },
+      {
+        "dist_km": 8.43,
+        "lat": 19.13043,
+        "lon": 72.93964,
+        "elev_m": 4.58,
+        "bore_m": 4.96,
+        "overburden_m": -0.38
+      },
+      {
+        "dist_km": 8.491,
+        "lat": 19.13,
+        "lon": 72.94,
+        "elev_m": 3.57,
+        "bore_m": 3.57,
+        "overburden_m": 0.0
+      }
+    ]
+  },
+  "narmada-kutch": {
+    "id": "narmada-kutch",
+    "name": "Sardar Sarovar -> Kutch Gravity/Lift Trunk",
+    "subtitle": "Narmada Main Canal Corridor to Arid Kutch Plains",
+    "lat1": 21.83,
+    "lon1": 73.75,
+    "lat2": 23.25,
+    "lon2": 69.67,
+    "note": "440 km gentle-grade plains transect: low static lift shows why flat corridors scale far better than escarpment climbs.",
+    "total_km": 447.76,
+    "n_pts": 140,
+    "sources": [
+      "Copernicus_GLO90"
+    ],
+    "start_elev_m": 103.7,
+    "end_elev_m": 99.7,
+    "min_elev_m": 0.0,
+    "max_elev_m": 169.4,
+    "total_climb_m": 447.1,
+    "total_descent_m": 451.1,
+    "max_overburden_m": 69.6,
+    "surface_static_lift_m": 65.8,
+    "friction_head_m": 433.6,
+    "kwh_per_m3_surface_pipe": 1.745,
+    "kwh_per_m3_tunnel": 1.515,
+    "gravity_feasible_tunnel": false,
+    "points": [
+      {
+        "dist_km": 0.0,
+        "lat": 21.83,
+        "lon": 73.75,
+        "elev_m": 103.65,
+        "bore_m": 103.65,
+        "overburden_m": 0.0
+      },
+      {
+        "dist_km": 3.221,
+        "lat": 21.84022,
+        "lon": 73.72065,
+        "elev_m": 47.41,
+        "bore_m": 103.62,
+        "overburden_m": -56.21
+      },
+      {
+        "dist_km": 6.443,
+        "lat": 21.85043,
+        "lon": 73.69129,
+        "elev_m": 99.71,
+        "bore_m": 103.59,
+        "overburden_m": -3.88
+      },
+      {
+        "dist_km": 9.664,
+        "lat": 21.86065,
+        "lon": 73.66194,
+        "elev_m": 66.02,
+        "bore_m": 103.56,
+        "overburden_m": -37.54
+      },
+      {
+        "dist_km": 12.885,
+        "lat": 21.87086,
+        "lon": 73.63259,
+        "elev_m": 56.43,
+        "bore_m": 103.54,
+        "overburden_m": -47.11
+      },
+      {
+        "dist_km": 16.106,
+        "lat": 21.88108,
+        "lon": 73.60324,
+        "elev_m": 50.39,
+        "bore_m": 103.51,
+        "overburden_m": -53.12
+      },
+      {
+        "dist_km": 19.328,
+        "lat": 21.89129,
+        "lon": 73.57388,
+        "elev_m": 53.42,
+        "bore_m": 103.48,
+        "overburden_m": -50.06
+      },
+      {
+        "dist_km": 22.549,
+        "lat": 21.90151,
+        "lon": 73.54453,
+        "elev_m": 53.96,
+        "bore_m": 103.45,
+        "overburden_m": -49.49
+      },
+      {
+        "dist_km": 25.77,
+        "lat": 21.91173,
+        "lon": 73.51518,
+        "elev_m": 46.55,
+        "bore_m": 103.42,
+        "overburden_m": -56.87
+      },
+      {
+        "dist_km": 28.991,
+        "lat": 21.92194,
+        "lon": 73.48583,
+        "elev_m": 43.99,
+        "bore_m": 103.39,
+        "overburden_m": -59.4
+      },
+      {
+        "dist_km": 32.213,
+        "lat": 21.93216,
+        "lon": 73.45647,
+        "elev_m": 42.03,
+        "bore_m": 103.36,
+        "overburden_m": -61.33
+      },
+      {
+        "dist_km": 35.434,
+        "lat": 21.94237,
+        "lon": 73.42712,
+        "elev_m": 28.23,
+        "bore_m": 103.34,
+        "overburden_m": -75.11
+      },
+      {
+        "dist_km": 38.655,
+        "lat": 21.95259,
+        "lon": 73.39777,
+        "elev_m": 41.33,
+        "bore_m": 103.31,
+        "overburden_m": -61.98
+      },
+      {
+        "dist_km": 41.876,
+        "lat": 21.96281,
+        "lon": 73.36842,
+        "elev_m": 41.89,
+        "bore_m": 103.28,
+        "overburden_m": -61.39
+      },
+      {
+        "dist_km": 45.098,
+        "lat": 21.97302,
+        "lon": 73.33906,
+        "elev_m": 41.41,
+        "bore_m": 103.25,
+        "overburden_m": -61.84
+      },
+      {
+        "dist_km": 48.319,
+        "lat": 21.98324,
+        "lon": 73.30971,
+        "elev_m": 37.35,
+        "bore_m": 103.22,
+        "overburden_m": -65.87
+      },
+      {
+        "dist_km": 51.54,
+        "lat": 21.99345,
+        "lon": 73.28036,
+        "elev_m": 35.28,
+        "bore_m": 103.19,
+        "overburden_m": -67.91
+      },
+      {
+        "dist_km": 54.761,
+        "lat": 22.00367,
+        "lon": 73.25101,
+        "elev_m": 34.08,
+        "bore_m": 103.16,
+        "overburden_m": -69.08
+      },
+      {
+        "dist_km": 57.983,
+        "lat": 22.01388,
+        "lon": 73.22165,
+        "elev_m": 34.03,
+        "bore_m": 103.14,
+        "overburden_m": -69.11
+      },
+      {
+        "dist_km": 61.204,
+        "lat": 22.0241,
+        "lon": 73.1923,
+        "elev_m": 33.16,
+        "bore_m": 103.11,
+        "overburden_m": -69.95
+      },
+      {
+        "dist_km": 64.425,
+        "lat": 22.03432,
+        "lon": 73.16295,
+        "elev_m": 30.96,
+        "bore_m": 103.08,
+        "overburden_m": -72.12
+      },
+      {
+        "dist_km": 67.646,
+        "lat": 22.04453,
+        "lon": 73.1336,
+        "elev_m": 28.83,
+        "bore_m": 103.05,
+        "overburden_m": -74.22
+      },
+      {
+        "dist_km": 70.868,
+        "lat": 22.05475,
+        "lon": 73.10424,
+        "elev_m": 25.05,
+        "bore_m": 103.02,
+        "overburden_m": -77.97
+      },
+      {
+        "dist_km": 74.089,
+        "lat": 22.06496,
+        "lon": 73.07489,
+        "elev_m": 22.72,
+        "bore_m": 102.99,
+        "overburden_m": -80.27
+      },
+      {
+        "dist_km": 77.31,
+        "lat": 22.07518,
+        "lon": 73.04554,
+        "elev_m": 25.6,
+        "bore_m": 102.96,
+        "overburden_m": -77.36
+      },
+      {
+        "dist_km": 80.531,
+        "lat": 22.0854,
+        "lon": 73.01619,
+        "elev_m": 20.41,
+        "bore_m": 102.94,
+        "overburden_m": -82.53
+      },
+      {
+        "dist_km": 83.753,
+        "lat": 22.09561,
+        "lon": 72.98683,
+        "elev_m": 19.44,
+        "bore_m": 102.91,
+        "overburden_m": -83.47
+      },
+      {
+        "dist_km": 86.974,
+        "lat": 22.10583,
+        "lon": 72.95748,
+        "elev_m": 19.5,
+        "bore_m": 102.88,
+        "overburden_m": -83.38
+      },
+      {
+        "dist_km": 90.195,
+        "lat": 22.11604,
+        "lon": 72.92813,
+        "elev_m": 18.94,
+        "bore_m": 102.85,
+        "overburden_m": -83.91
+      },
+      {
+        "dist_km": 93.417,
+        "lat": 22.12626,
+        "lon": 72.89878,
+        "elev_m": 18.9,
+        "bore_m": 102.82,
+        "overburden_m": -83.92
+      },
+      {
+        "dist_km": 96.638,
+        "lat": 22.13647,
+        "lon": 72.86942,
+        "elev_m": 18.71,
+        "bore_m": 102.79,
+        "overburden_m": -84.08
+      },
+      {
+        "dist_km": 99.859,
+        "lat": 22.14669,
+        "lon": 72.84007,
+        "elev_m": 18.65,
+        "bore_m": 102.76,
+        "overburden_m": -84.11
+      },
+      {
+        "dist_km": 103.08,
+        "lat": 22.15691,
+        "lon": 72.81072,
+        "elev_m": 17.03,
+        "bore_m": 102.74,
+        "overburden_m": -85.71
+      },
+      {
+        "dist_km": 106.302,
+        "lat": 22.16712,
+        "lon": 72.78137,
+        "elev_m": 7.91,
+        "bore_m": 102.71,
+        "overburden_m": -94.8
+      },
+      {
+        "dist_km": 109.523,
+        "lat": 22.17734,
+        "lon": 72.75201,
+        "elev_m": 6.74,
+        "bore_m": 102.68,
+        "overburden_m": -95.94
+      },
+      {
+        "dist_km": 112.744,
+        "lat": 22.18755,
+        "lon": 72.72266,
+        "elev_m": 5.17,
+        "bore_m": 102.65,
+        "overburden_m": -97.48
+      },
+      {
+        "dist_km": 115.965,
+        "lat": 22.19777,
+        "lon": 72.69331,
+        "elev_m": 4.29,
+        "bore_m": 102.62,
+        "overburden_m": -98.33
+      },
+      {
+        "dist_km": 119.187,
+        "lat": 22.20799,
+        "lon": 72.66396,
+        "elev_m": 0.0,
+        "bore_m": 102.59,
+        "overburden_m": -102.59
+      },
+      {
+        "dist_km": 122.408,
+        "lat": 22.2182,
+        "lon": 72.6346,
+        "elev_m": 0.0,
+        "bore_m": 102.56,
+        "overburden_m": -102.56
+      },
+      {
+        "dist_km": 125.629,
+        "lat": 22.22842,
+        "lon": 72.60525,
+        "elev_m": 0.0,
+        "bore_m": 102.54,
+        "overburden_m": -102.54
+      },
+      {
+        "dist_km": 128.85,
+        "lat": 22.23863,
+        "lon": 72.5759,
+        "elev_m": 0.0,
+        "bore_m": 102.51,
+        "overburden_m": -102.51
+      },
+      {
+        "dist_km": 132.072,
+        "lat": 22.24885,
+        "lon": 72.54655,
+        "elev_m": 0.0,
+        "bore_m": 102.48,
+        "overburden_m": -102.48
+      },
+      {
+        "dist_km": 135.293,
+        "lat": 22.25906,
+        "lon": 72.51719,
+        "elev_m": 0.0,
+        "bore_m": 102.45,
+        "overburden_m": -102.45
+      },
+      {
+        "dist_km": 138.514,
+        "lat": 22.26928,
+        "lon": 72.48784,
+        "elev_m": 4.69,
+        "bore_m": 102.42,
+        "overburden_m": -97.73
+      },
+      {
+        "dist_km": 141.735,
+        "lat": 22.2795,
+        "lon": 72.45849,
+        "elev_m": 6.54,
+        "bore_m": 102.39,
+        "overburden_m": -95.85
+      },
+      {
+        "dist_km": 144.957,
+        "lat": 22.28971,
+        "lon": 72.42914,
+        "elev_m": 6.19,
+        "bore_m": 102.36,
+        "overburden_m": -96.17
+      },
+      {
+        "dist_km": 148.178,
+        "lat": 22.29993,
+        "lon": 72.39978,
+        "elev_m": 5.63,
+        "bore_m": 102.34,
+        "overburden_m": -96.71
+      },
+      {
+        "dist_km": 151.399,
+        "lat": 22.31014,
+        "lon": 72.37043,
+        "elev_m": 0.0,
+        "bore_m": 102.31,
+        "overburden_m": -102.31
+      },
+      {
+        "dist_km": 154.62,
+        "lat": 22.32036,
+        "lon": 72.34108,
+        "elev_m": 7.27,
+        "bore_m": 102.28,
+        "overburden_m": -95.01
+      },
+      {
+        "dist_km": 157.842,
+        "lat": 22.33058,
+        "lon": 72.31173,
+        "elev_m": 6.8,
+        "bore_m": 102.25,
+        "overburden_m": -95.45
+      },
+      {
+        "dist_km": 161.063,
+        "lat": 22.34079,
+        "lon": 72.28237,
+        "elev_m": 7.08,
+        "bore_m": 102.22,
+        "overburden_m": -95.14
+      },
+      {
+        "dist_km": 164.284,
+        "lat": 22.35101,
+        "lon": 72.25302,
+        "elev_m": 8.12,
+        "bore_m": 102.19,
+        "overburden_m": -94.07
+      },
+      {
+        "dist_km": 167.506,
+        "lat": 22.36122,
+        "lon": 72.22367,
+        "elev_m": 8.76,
+        "bore_m": 102.16,
+        "overburden_m": -93.4
+      },
+      {
+        "dist_km": 170.727,
+        "lat": 22.37144,
+        "lon": 72.19432,
+        "elev_m": 9.29,
+        "bore_m": 102.14,
+        "overburden_m": -92.85
+      },
+      {
+        "dist_km": 173.948,
+        "lat": 22.38165,
+        "lon": 72.16496,
+        "elev_m": 9.41,
+        "bore_m": 102.11,
+        "overburden_m": -92.7
+      },
+      {
+        "dist_km": 177.169,
+        "lat": 22.39187,
+        "lon": 72.13561,
+        "elev_m": 9.45,
+        "bore_m": 102.08,
+        "overburden_m": -92.63
+      },
+      {
+        "dist_km": 180.391,
+        "lat": 22.40209,
+        "lon": 72.10626,
+        "elev_m": 10.22,
+        "bore_m": 102.05,
+        "overburden_m": -91.83
+      },
+      {
+        "dist_km": 183.612,
+        "lat": 22.4123,
+        "lon": 72.07691,
+        "elev_m": 11.15,
+        "bore_m": 102.02,
+        "overburden_m": -90.87
+      },
+      {
+        "dist_km": 186.833,
+        "lat": 22.42252,
+        "lon": 72.04755,
+        "elev_m": 12.34,
+        "bore_m": 101.99,
+        "overburden_m": -89.65
+      },
+      {
+        "dist_km": 190.054,
+        "lat": 22.43273,
+        "lon": 72.0182,
+        "elev_m": 14.12,
+        "bore_m": 101.96,
+        "overburden_m": -87.84
+      },
+      {
+        "dist_km": 193.276,
+        "lat": 22.44295,
+        "lon": 71.98885,
+        "elev_m": 16.02,
+        "bore_m": 101.94,
+        "overburden_m": -85.92
+      },
+      {
+        "dist_km": 196.497,
+        "lat": 22.45317,
+        "lon": 71.9595,
+        "elev_m": 18.57,
+        "bore_m": 101.91,
+        "overburden_m": -83.34
+      },
+      {
+        "dist_km": 199.718,
+        "lat": 22.46338,
+        "lon": 71.93014,
+        "elev_m": 21.62,
+        "bore_m": 101.88,
+        "overburden_m": -80.26
+      },
+      {
+        "dist_km": 202.939,
+        "lat": 22.4736,
+        "lon": 71.90079,
+        "elev_m": 26.03,
+        "bore_m": 101.85,
+        "overburden_m": -75.82
+      },
+      {
+        "dist_km": 206.161,
+        "lat": 22.48381,
+        "lon": 71.87144,
+        "elev_m": 30.89,
+        "bore_m": 101.82,
+        "overburden_m": -70.93
+      },
+      {
+        "dist_km": 209.382,
+        "lat": 22.49403,
+        "lon": 71.84209,
+        "elev_m": 35.81,
+        "bore_m": 101.79,
+        "overburden_m": -65.98
+      },
+      {
+        "dist_km": 212.603,
+        "lat": 22.50424,
+        "lon": 71.81273,
+        "elev_m": 40.08,
+        "bore_m": 101.76,
+        "overburden_m": -61.68
+      },
+      {
+        "dist_km": 215.824,
+        "lat": 22.51446,
+        "lon": 71.78338,
+        "elev_m": 50.59,
+        "bore_m": 101.74,
+        "overburden_m": -51.15
+      },
+      {
+        "dist_km": 219.046,
+        "lat": 22.52468,
+        "lon": 71.75403,
+        "elev_m": 57.93,
+        "bore_m": 101.71,
+        "overburden_m": -43.78
+      },
+      {
+        "dist_km": 222.267,
+        "lat": 22.53489,
+        "lon": 71.72468,
+        "elev_m": 62.46,
+        "bore_m": 101.68,
+        "overburden_m": -39.22
+      },
+      {
+        "dist_km": 225.488,
+        "lat": 22.54511,
+        "lon": 71.69532,
+        "elev_m": 66.73,
+        "bore_m": 101.65,
+        "overburden_m": -34.92
+      },
+      {
+        "dist_km": 228.709,
+        "lat": 22.55532,
+        "lon": 71.66597,
+        "elev_m": 69.92,
+        "bore_m": 101.62,
+        "overburden_m": -31.7
+      },
+      {
+        "dist_km": 231.931,
+        "lat": 22.56554,
+        "lon": 71.63662,
+        "elev_m": 77.46,
+        "bore_m": 101.59,
+        "overburden_m": -24.13
+      },
+      {
+        "dist_km": 235.152,
+        "lat": 22.57576,
+        "lon": 71.60727,
+        "elev_m": 84.73,
+        "bore_m": 101.57,
+        "overburden_m": -16.84
+      },
+      {
+        "dist_km": 238.373,
+        "lat": 22.58597,
+        "lon": 71.57791,
+        "elev_m": 94.55,
+        "bore_m": 101.54,
+        "overburden_m": -6.99
+      },
+      {
+        "dist_km": 241.594,
+        "lat": 22.59619,
+        "lon": 71.54856,
+        "elev_m": 103.21,
+        "bore_m": 101.51,
+        "overburden_m": 1.7
+      },
+      {
+        "dist_km": 244.816,
+        "lat": 22.6064,
+        "lon": 71.51921,
+        "elev_m": 108.71,
+        "bore_m": 101.48,
+        "overburden_m": 7.23
+      },
+      {
+        "dist_km": 248.037,
+        "lat": 22.61662,
+        "lon": 71.48986,
+        "elev_m": 112.7,
+        "bore_m": 101.45,
+        "overburden_m": 11.25
+      },
+      {
+        "dist_km": 251.258,
+        "lat": 22.62683,
+        "lon": 71.4605,
+        "elev_m": 111.48,
+        "bore_m": 101.42,
+        "overburden_m": 10.06
+      },
+      {
+        "dist_km": 254.48,
+        "lat": 22.63705,
+        "lon": 71.43115,
+        "elev_m": 113.33,
+        "bore_m": 101.39,
+        "overburden_m": 11.94
+      },
+      {
+        "dist_km": 257.701,
+        "lat": 22.64727,
+        "lon": 71.4018,
+        "elev_m": 123.81,
+        "bore_m": 101.37,
+        "overburden_m": 22.44
+      },
+      {
+        "dist_km": 260.922,
+        "lat": 22.65748,
+        "lon": 71.37245,
+        "elev_m": 139.55,
+        "bore_m": 101.34,
+        "overburden_m": 38.21
+      },
+      {
+        "dist_km": 264.143,
+        "lat": 22.6677,
+        "lon": 71.34309,
+        "elev_m": 134.76,
+        "bore_m": 101.31,
+        "overburden_m": 33.45
+      },
+      {
+        "dist_km": 267.365,
+        "lat": 22.67791,
+        "lon": 71.31374,
+        "elev_m": 138.2,
+        "bore_m": 101.28,
+        "overburden_m": 36.92
+      },
+      {
+        "dist_km": 270.586,
+        "lat": 22.68813,
+        "lon": 71.28439,
+        "elev_m": 128.04,
+        "bore_m": 101.25,
+        "overburden_m": 26.79
+      },
+      {
+        "dist_km": 273.807,
+        "lat": 22.69835,
+        "lon": 71.25504,
+        "elev_m": 115.67,
+        "bore_m": 101.22,
+        "overburden_m": 14.45
+      },
+      {
+        "dist_km": 277.028,
+        "lat": 22.70856,
+        "lon": 71.22568,
+        "elev_m": 121.57,
+        "bore_m": 101.19,
+        "overburden_m": 20.38
+      },
+      {
+        "dist_km": 280.25,
+        "lat": 22.71878,
+        "lon": 71.19633,
+        "elev_m": 110.27,
+        "bore_m": 101.17,
+        "overburden_m": 9.1
+      },
+      {
+        "dist_km": 283.471,
+        "lat": 22.72899,
+        "lon": 71.16698,
+        "elev_m": 92.07,
+        "bore_m": 101.14,
+        "overburden_m": -9.07
+      },
+      {
+        "dist_km": 286.692,
+        "lat": 22.73921,
+        "lon": 71.13763,
+        "elev_m": 97.68,
+        "bore_m": 101.11,
+        "overburden_m": -3.43
+      },
+      {
+        "dist_km": 289.913,
+        "lat": 22.74942,
+        "lon": 71.10827,
+        "elev_m": 95.7,
+        "bore_m": 101.08,
+        "overburden_m": -5.38
+      },
+      {
+        "dist_km": 293.135,
+        "lat": 22.75964,
+        "lon": 71.07892,
+        "elev_m": 107.55,
+        "bore_m": 101.05,
+        "overburden_m": 6.5
+      },
+      {
+        "dist_km": 296.356,
+        "lat": 22.76986,
+        "lon": 71.04957,
+        "elev_m": 90.69,
+        "bore_m": 101.02,
+        "overburden_m": -10.33
+      },
+      {
+        "dist_km": 299.577,
+        "lat": 22.78007,
+        "lon": 71.02022,
+        "elev_m": 84.06,
+        "bore_m": 100.99,
+        "overburden_m": -16.93
+      },
+      {
+        "dist_km": 302.798,
+        "lat": 22.79029,
+        "lon": 70.99086,
+        "elev_m": 90.83,
+        "bore_m": 100.97,
+        "overburden_m": -10.14
+      },
+      {
+        "dist_km": 306.02,
+        "lat": 22.8005,
+        "lon": 70.96151,
+        "elev_m": 93.67,
+        "bore_m": 100.94,
+        "overburden_m": -7.27
+      },
+      {
+        "dist_km": 309.241,
+        "lat": 22.81072,
+        "lon": 70.93216,
+        "elev_m": 70.5,
+        "bore_m": 100.91,
+        "overburden_m": -30.41
+      },
+      {
+        "dist_km": 312.462,
+        "lat": 22.82094,
+        "lon": 70.90281,
+        "elev_m": 63.23,
+        "bore_m": 100.88,
+        "overburden_m": -37.65
+      },
+      {
+        "dist_km": 315.683,
+        "lat": 22.83115,
+        "lon": 70.87345,
+        "elev_m": 48.73,
+        "bore_m": 100.85,
+        "overburden_m": -52.12
+      },
+      {
+        "dist_km": 318.905,
+        "lat": 22.84137,
+        "lon": 70.8441,
+        "elev_m": 41.16,
+        "bore_m": 100.82,
+        "overburden_m": -59.66
+      },
+      {
+        "dist_km": 322.126,
+        "lat": 22.85158,
+        "lon": 70.81475,
+        "elev_m": 36.7,
+        "bore_m": 100.79,
+        "overburden_m": -64.09
+      },
+      {
+        "dist_km": 325.347,
+        "lat": 22.8618,
+        "lon": 70.7854,
+        "elev_m": 37.17,
+        "bore_m": 100.77,
+        "overburden_m": -63.6
+      },
+      {
+        "dist_km": 328.568,
+        "lat": 22.87201,
+        "lon": 70.75604,
+        "elev_m": 36.26,
+        "bore_m": 100.74,
+        "overburden_m": -64.48
+      },
+      {
+        "dist_km": 331.79,
+        "lat": 22.88223,
+        "lon": 70.72669,
+        "elev_m": 31.54,
+        "bore_m": 100.71,
+        "overburden_m": -69.17
+      },
+      {
+        "dist_km": 335.011,
+        "lat": 22.89245,
+        "lon": 70.69734,
+        "elev_m": 28.73,
+        "bore_m": 100.68,
+        "overburden_m": -71.95
+      },
+      {
+        "dist_km": 338.232,
+        "lat": 22.90266,
+        "lon": 70.66799,
+        "elev_m": 21.91,
+        "bore_m": 100.65,
+        "overburden_m": -78.74
+      },
+      {
+        "dist_km": 341.454,
+        "lat": 22.91288,
+        "lon": 70.63863,
+        "elev_m": 18.3,
+        "bore_m": 100.62,
+        "overburden_m": -82.32
+      },
+      {
+        "dist_km": 344.675,
+        "lat": 22.92309,
+        "lon": 70.60928,
+        "elev_m": 13.38,
+        "bore_m": 100.59,
+        "overburden_m": -87.21
+      },
+      {
+        "dist_km": 347.896,
+        "lat": 22.93331,
+        "lon": 70.57993,
+        "elev_m": 8.41,
+        "bore_m": 100.57,
+        "overburden_m": -92.16
+      },
+      {
+        "dist_km": 351.117,
+        "lat": 22.94353,
+        "lon": 70.55058,
+        "elev_m": 3.0,
+        "bore_m": 100.54,
+        "overburden_m": -97.54
+      },
+      {
+        "dist_km": 354.339,
+        "lat": 22.95374,
+        "lon": 70.52122,
+        "elev_m": 3.71,
+        "bore_m": 100.51,
+        "overburden_m": -96.8
+      },
+      {
+        "dist_km": 357.56,
+        "lat": 22.96396,
+        "lon": 70.49187,
+        "elev_m": 3.15,
+        "bore_m": 100.48,
+        "overburden_m": -97.33
+      },
+      {
+        "dist_km": 360.781,
+        "lat": 22.97417,
+        "lon": 70.46252,
+        "elev_m": 3.2,
+        "bore_m": 100.45,
+        "overburden_m": -97.25
+      },
+      {
+        "dist_km": 364.002,
+        "lat": 22.98439,
+        "lon": 70.43317,
+        "elev_m": 0.0,
+        "bore_m": 100.42,
+        "overburden_m": -100.42
+      },
+      {
+        "dist_km": 367.224,
+        "lat": 22.9946,
+        "lon": 70.40381,
+        "elev_m": 0.0,
+        "bore_m": 100.39,
+        "overburden_m": -100.39
+      },
+      {
+        "dist_km": 370.445,
+        "lat": 23.00482,
+        "lon": 70.37446,
+        "elev_m": 3.16,
+        "bore_m": 100.37,
+        "overburden_m": -97.21
+      },
+      {
+        "dist_km": 373.666,
+        "lat": 23.01504,
+        "lon": 70.34511,
+        "elev_m": 3.23,
+        "bore_m": 100.34,
+        "overburden_m": -97.11
+      },
+      {
+        "dist_km": 376.887,
+        "lat": 23.02525,
+        "lon": 70.31576,
+        "elev_m": 3.06,
+        "bore_m": 100.31,
+        "overburden_m": -97.25
+      },
+      {
+        "dist_km": 380.109,
+        "lat": 23.03547,
+        "lon": 70.2864,
+        "elev_m": 2.92,
+        "bore_m": 100.28,
+        "overburden_m": -97.36
+      },
+      {
+        "dist_km": 383.33,
+        "lat": 23.04568,
+        "lon": 70.25705,
+        "elev_m": 3.11,
+        "bore_m": 100.25,
+        "overburden_m": -97.14
+      },
+      {
+        "dist_km": 386.551,
+        "lat": 23.0559,
+        "lon": 70.2277,
+        "elev_m": 3.12,
+        "bore_m": 100.22,
+        "overburden_m": -97.1
+      },
+      {
+        "dist_km": 389.772,
+        "lat": 23.06612,
+        "lon": 70.19835,
+        "elev_m": 3.0,
+        "bore_m": 100.19,
+        "overburden_m": -97.19
+      },
+      {
+        "dist_km": 392.994,
+        "lat": 23.07633,
+        "lon": 70.16899,
+        "elev_m": 6.42,
+        "bore_m": 100.17,
+        "overburden_m": -93.75
+      },
+      {
+        "dist_km": 396.215,
+        "lat": 23.08655,
+        "lon": 70.13964,
+        "elev_m": 18.04,
+        "bore_m": 100.14,
+        "overburden_m": -82.1
+      },
+      {
+        "dist_km": 399.436,
+        "lat": 23.09676,
+        "lon": 70.11029,
+        "elev_m": 24.96,
+        "bore_m": 100.11,
+        "overburden_m": -75.15
+      },
+      {
+        "dist_km": 402.657,
+        "lat": 23.10698,
+        "lon": 70.08094,
+        "elev_m": 34.37,
+        "bore_m": 100.08,
+        "overburden_m": -65.71
+      },
+      {
+        "dist_km": 405.879,
+        "lat": 23.11719,
+        "lon": 70.05158,
+        "elev_m": 43.09,
+        "bore_m": 100.05,
+        "overburden_m": -56.96
+      },
+      {
+        "dist_km": 409.1,
+        "lat": 23.12741,
+        "lon": 70.02223,
+        "elev_m": 66.99,
+        "bore_m": 100.02,
+        "overburden_m": -33.03
+      },
+      {
+        "dist_km": 412.321,
+        "lat": 23.13763,
+        "lon": 69.99288,
+        "elev_m": 98.78,
+        "bore_m": 99.99,
+        "overburden_m": -1.21
+      },
+      {
+        "dist_km": 415.543,
+        "lat": 23.14784,
+        "lon": 69.96353,
+        "elev_m": 90.31,
+        "bore_m": 99.97,
+        "overburden_m": -9.66
+      },
+      {
+        "dist_km": 418.764,
+        "lat": 23.15806,
+        "lon": 69.93417,
+        "elev_m": 103.75,
+        "bore_m": 99.94,
+        "overburden_m": 3.81
+      },
+      {
+        "dist_km": 421.985,
+        "lat": 23.16827,
+        "lon": 69.90482,
+        "elev_m": 127.38,
+        "bore_m": 99.91,
+        "overburden_m": 27.47
+      },
+      {
+        "dist_km": 425.206,
+        "lat": 23.17849,
+        "lon": 69.87547,
+        "elev_m": 139.47,
+        "bore_m": 99.88,
+        "overburden_m": 39.59
+      },
+      {
+        "dist_km": 428.428,
+        "lat": 23.18871,
+        "lon": 69.84612,
+        "elev_m": 169.44,
+        "bore_m": 99.85,
+        "overburden_m": 69.59
+      },
+      {
+        "dist_km": 431.649,
+        "lat": 23.19892,
+        "lon": 69.81676,
+        "elev_m": 143.65,
+        "bore_m": 99.82,
+        "overburden_m": 43.83
+      },
+      {
+        "dist_km": 434.87,
+        "lat": 23.20914,
+        "lon": 69.78741,
+        "elev_m": 126.36,
+        "bore_m": 99.79,
+        "overburden_m": 26.57
+      },
+      {
+        "dist_km": 438.091,
+        "lat": 23.21935,
+        "lon": 69.75806,
+        "elev_m": 133.83,
+        "bore_m": 99.77,
+        "overburden_m": 34.06
+      },
+      {
+        "dist_km": 441.313,
+        "lat": 23.22957,
+        "lon": 69.72871,
+        "elev_m": 102.33,
+        "bore_m": 99.74,
+        "overburden_m": 2.59
+      },
+      {
+        "dist_km": 444.534,
+        "lat": 23.23978,
+        "lon": 69.69935,
+        "elev_m": 105.73,
+        "bore_m": 99.71,
+        "overburden_m": 6.02
+      },
+      {
+        "dist_km": 447.755,
+        "lat": 23.25,
+        "lon": 69.67,
+        "elev_m": 99.68,
+        "bore_m": 99.68,
+        "overburden_m": 0.0
+      }
+    ]
+  },
+  "upper-ganga-head": {
+    "id": "upper-ganga-head",
+    "name": "Himalayan Drop (Uttarkashi -> Haridwar)",
+    "subtitle": "Bhagirathi Valley Drop along NH34 Corridor",
+    "lat1": 30.73,
+    "lon1": 78.44,
+    "lat2": 29.95,
+    "lon2": 78.16,
+    "note": "Steep Himalayan valley drop (~900 m over 90 km) illustrating run-of-river head potential & sediment/landslide gradient.",
+    "total_km": 90.8,
+    "n_pts": 140,
+    "sources": [
+      "Copernicus_GLO90"
+    ],
+    "start_elev_m": 1156.3,
+    "end_elev_m": 296.3,
+    "min_elev_m": 296.3,
+    "max_elev_m": 2536.4,
+    "total_climb_m": 8144.8,
+    "total_descent_m": 9004.8,
+    "max_overburden_m": 1605.8,
+    "surface_static_lift_m": 1380.1,
+    "friction_head_m": 87.9,
+    "kwh_per_m3_surface_pipe": 5.129,
+    "kwh_per_m3_tunnel": 0.307,
+    "gravity_feasible_tunnel": true,
+    "points": [
+      {
+        "dist_km": 0.0,
+        "lat": 30.73,
+        "lon": 78.44,
+        "elev_m": 1156.33,
+        "bore_m": 1156.33,
+        "overburden_m": 0.0
+      },
+      {
+        "dist_km": 0.653,
+        "lat": 30.72439,
+        "lon": 78.43799,
+        "elev_m": 1141.95,
+        "bore_m": 1150.14,
+        "overburden_m": -8.19
+      },
+      {
+        "dist_km": 1.306,
+        "lat": 30.71878,
+        "lon": 78.43597,
+        "elev_m": 1274.51,
+        "bore_m": 1143.96,
+        "overburden_m": 130.55
+      },
+      {
+        "dist_km": 1.96,
+        "lat": 30.71317,
+        "lon": 78.43396,
+        "elev_m": 1461.16,
+        "bore_m": 1137.77,
+        "overburden_m": 323.39
+      },
+      {
+        "dist_km": 2.613,
+        "lat": 30.70755,
+        "lon": 78.43194,
+        "elev_m": 1714.05,
+        "bore_m": 1131.58,
+        "overburden_m": 582.47
+      },
+      {
+        "dist_km": 3.266,
+        "lat": 30.70194,
+        "lon": 78.42993,
+        "elev_m": 1965.74,
+        "bore_m": 1125.4,
+        "overburden_m": 840.34
+      },
+      {
+        "dist_km": 3.919,
+        "lat": 30.69633,
+        "lon": 78.42791,
+        "elev_m": 2312.08,
+        "bore_m": 1119.21,
+        "overburden_m": 1192.87
+      },
+      {
+        "dist_km": 4.573,
+        "lat": 30.69072,
+        "lon": 78.4259,
+        "elev_m": 2481.66,
+        "bore_m": 1113.02,
+        "overburden_m": 1368.64
+      },
+      {
+        "dist_km": 5.226,
+        "lat": 30.68511,
+        "lon": 78.42388,
+        "elev_m": 2536.42,
+        "bore_m": 1106.83,
+        "overburden_m": 1429.59
+      },
+      {
+        "dist_km": 5.879,
+        "lat": 30.6795,
+        "lon": 78.42187,
+        "elev_m": 2172.86,
+        "bore_m": 1100.65,
+        "overburden_m": 1072.21
+      },
+      {
+        "dist_km": 6.532,
+        "lat": 30.67388,
+        "lon": 78.41986,
+        "elev_m": 1753.47,
+        "bore_m": 1094.46,
+        "overburden_m": 659.01
+      },
+      {
+        "dist_km": 7.186,
+        "lat": 30.66827,
+        "lon": 78.41784,
+        "elev_m": 1750.82,
+        "bore_m": 1088.27,
+        "overburden_m": 662.55
+      },
+      {
+        "dist_km": 7.839,
+        "lat": 30.66266,
+        "lon": 78.41583,
+        "elev_m": 1741.95,
+        "bore_m": 1082.09,
+        "overburden_m": 659.86
+      },
+      {
+        "dist_km": 8.492,
+        "lat": 30.65705,
+        "lon": 78.41381,
+        "elev_m": 1419.91,
+        "bore_m": 1075.9,
+        "overburden_m": 344.01
+      },
+      {
+        "dist_km": 9.145,
+        "lat": 30.65144,
+        "lon": 78.4118,
+        "elev_m": 1275.23,
+        "bore_m": 1069.71,
+        "overburden_m": 205.52
+      },
+      {
+        "dist_km": 9.798,
+        "lat": 30.64583,
+        "lon": 78.40978,
+        "elev_m": 1531.79,
+        "bore_m": 1063.53,
+        "overburden_m": 468.26
+      },
+      {
+        "dist_km": 10.452,
+        "lat": 30.64022,
+        "lon": 78.40777,
+        "elev_m": 1688.1,
+        "bore_m": 1057.34,
+        "overburden_m": 630.76
+      },
+      {
+        "dist_km": 11.105,
+        "lat": 30.6346,
+        "lon": 78.40576,
+        "elev_m": 1510.01,
+        "bore_m": 1051.15,
+        "overburden_m": 458.86
+      },
+      {
+        "dist_km": 11.758,
+        "lat": 30.62899,
+        "lon": 78.40374,
+        "elev_m": 1880.6,
+        "bore_m": 1044.96,
+        "overburden_m": 835.64
+      },
+      {
+        "dist_km": 12.411,
+        "lat": 30.62338,
+        "lon": 78.40173,
+        "elev_m": 2176.64,
+        "bore_m": 1038.78,
+        "overburden_m": 1137.86
+      },
+      {
+        "dist_km": 13.065,
+        "lat": 30.61777,
+        "lon": 78.39971,
+        "elev_m": 2269.44,
+        "bore_m": 1032.59,
+        "overburden_m": 1236.85
+      },
+      {
+        "dist_km": 13.718,
+        "lat": 30.61216,
+        "lon": 78.3977,
+        "elev_m": 2130.07,
+        "bore_m": 1026.4,
+        "overburden_m": 1103.67
+      },
+      {
+        "dist_km": 14.371,
+        "lat": 30.60655,
+        "lon": 78.39568,
+        "elev_m": 2395.37,
+        "bore_m": 1020.22,
+        "overburden_m": 1375.15
+      },
+      {
+        "dist_km": 15.024,
+        "lat": 30.60094,
+        "lon": 78.39367,
+        "elev_m": 2416.89,
+        "bore_m": 1014.03,
+        "overburden_m": 1402.86
+      },
+      {
+        "dist_km": 15.678,
+        "lat": 30.59532,
+        "lon": 78.39165,
+        "elev_m": 2239.47,
+        "bore_m": 1007.84,
+        "overburden_m": 1231.63
+      },
+      {
+        "dist_km": 16.331,
+        "lat": 30.58971,
+        "lon": 78.38964,
+        "elev_m": 2148.52,
+        "bore_m": 1001.66,
+        "overburden_m": 1146.86
+      },
+      {
+        "dist_km": 16.984,
+        "lat": 30.5841,
+        "lon": 78.38763,
+        "elev_m": 2288.83,
+        "bore_m": 995.47,
+        "overburden_m": 1293.36
+      },
+      {
+        "dist_km": 17.637,
+        "lat": 30.57849,
+        "lon": 78.38561,
+        "elev_m": 2262.53,
+        "bore_m": 989.28,
+        "overburden_m": 1273.25
+      },
+      {
+        "dist_km": 18.29,
+        "lat": 30.57288,
+        "lon": 78.3836,
+        "elev_m": 2171.58,
+        "bore_m": 983.09,
+        "overburden_m": 1188.49
+      },
+      {
+        "dist_km": 18.944,
+        "lat": 30.56727,
+        "lon": 78.38158,
+        "elev_m": 1892.71,
+        "bore_m": 976.91,
+        "overburden_m": 915.8
+      },
+      {
+        "dist_km": 19.597,
+        "lat": 30.56165,
+        "lon": 78.37957,
+        "elev_m": 1614.65,
+        "bore_m": 970.72,
+        "overburden_m": 643.93
+      },
+      {
+        "dist_km": 20.25,
+        "lat": 30.55604,
+        "lon": 78.37755,
+        "elev_m": 1402.07,
+        "bore_m": 964.53,
+        "overburden_m": 437.54
+      },
+      {
+        "dist_km": 20.903,
+        "lat": 30.55043,
+        "lon": 78.37554,
+        "elev_m": 1106.37,
+        "bore_m": 958.35,
+        "overburden_m": 148.02
+      },
+      {
+        "dist_km": 21.557,
+        "lat": 30.54482,
+        "lon": 78.37353,
+        "elev_m": 1435.61,
+        "bore_m": 952.16,
+        "overburden_m": 483.45
+      },
+      {
+        "dist_km": 22.21,
+        "lat": 30.53921,
+        "lon": 78.37151,
+        "elev_m": 1433.66,
+        "bore_m": 945.97,
+        "overburden_m": 487.69
+      },
+      {
+        "dist_km": 22.863,
+        "lat": 30.5336,
+        "lon": 78.3695,
+        "elev_m": 1147.91,
+        "bore_m": 939.79,
+        "overburden_m": 208.12
+      },
+      {
+        "dist_km": 23.516,
+        "lat": 30.52799,
+        "lon": 78.36748,
+        "elev_m": 934.63,
+        "bore_m": 933.6,
+        "overburden_m": 1.03
+      },
+      {
+        "dist_km": 24.17,
+        "lat": 30.52237,
+        "lon": 78.36547,
+        "elev_m": 814.0,
+        "bore_m": 927.41,
+        "overburden_m": -113.41
+      },
+      {
+        "dist_km": 24.823,
+        "lat": 30.51676,
+        "lon": 78.36345,
+        "elev_m": 949.14,
+        "bore_m": 921.22,
+        "overburden_m": 27.92
+      },
+      {
+        "dist_km": 25.476,
+        "lat": 30.51115,
+        "lon": 78.36144,
+        "elev_m": 1223.79,
+        "bore_m": 915.04,
+        "overburden_m": 308.75
+      },
+      {
+        "dist_km": 26.129,
+        "lat": 30.50554,
+        "lon": 78.35942,
+        "elev_m": 1309.63,
+        "bore_m": 908.85,
+        "overburden_m": 400.78
+      },
+      {
+        "dist_km": 26.782,
+        "lat": 30.49993,
+        "lon": 78.35741,
+        "elev_m": 1163.17,
+        "bore_m": 902.66,
+        "overburden_m": 260.51
+      },
+      {
+        "dist_km": 27.436,
+        "lat": 30.49432,
+        "lon": 78.3554,
+        "elev_m": 1514.08,
+        "bore_m": 896.48,
+        "overburden_m": 617.6
+      },
+      {
+        "dist_km": 28.089,
+        "lat": 30.48871,
+        "lon": 78.35338,
+        "elev_m": 1423.38,
+        "bore_m": 890.29,
+        "overburden_m": 533.09
+      },
+      {
+        "dist_km": 28.742,
+        "lat": 30.48309,
+        "lon": 78.35137,
+        "elev_m": 1261.43,
+        "bore_m": 884.1,
+        "overburden_m": 377.33
+      },
+      {
+        "dist_km": 29.395,
+        "lat": 30.47748,
+        "lon": 78.34935,
+        "elev_m": 1064.21,
+        "bore_m": 877.92,
+        "overburden_m": 186.29
+      },
+      {
+        "dist_km": 30.049,
+        "lat": 30.47187,
+        "lon": 78.34734,
+        "elev_m": 956.88,
+        "bore_m": 871.73,
+        "overburden_m": 85.15
+      },
+      {
+        "dist_km": 30.702,
+        "lat": 30.46626,
+        "lon": 78.34532,
+        "elev_m": 1195.33,
+        "bore_m": 865.54,
+        "overburden_m": 329.79
+      },
+      {
+        "dist_km": 31.355,
+        "lat": 30.46065,
+        "lon": 78.34331,
+        "elev_m": 1445.09,
+        "bore_m": 859.36,
+        "overburden_m": 585.73
+      },
+      {
+        "dist_km": 32.008,
+        "lat": 30.45504,
+        "lon": 78.34129,
+        "elev_m": 1309.69,
+        "bore_m": 853.17,
+        "overburden_m": 456.52
+      },
+      {
+        "dist_km": 32.661,
+        "lat": 30.44942,
+        "lon": 78.33928,
+        "elev_m": 1588.13,
+        "bore_m": 846.98,
+        "overburden_m": 741.15
+      },
+      {
+        "dist_km": 33.315,
+        "lat": 30.44381,
+        "lon": 78.33727,
+        "elev_m": 1861.01,
+        "bore_m": 840.79,
+        "overburden_m": 1020.22
+      },
+      {
+        "dist_km": 33.968,
+        "lat": 30.4382,
+        "lon": 78.33525,
+        "elev_m": 2038.75,
+        "bore_m": 834.61,
+        "overburden_m": 1204.14
+      },
+      {
+        "dist_km": 34.621,
+        "lat": 30.43259,
+        "lon": 78.33324,
+        "elev_m": 2222.8,
+        "bore_m": 828.42,
+        "overburden_m": 1394.38
+      },
+      {
+        "dist_km": 35.274,
+        "lat": 30.42698,
+        "lon": 78.33122,
+        "elev_m": 2413.61,
+        "bore_m": 822.23,
+        "overburden_m": 1591.38
+      },
+      {
+        "dist_km": 35.928,
+        "lat": 30.42137,
+        "lon": 78.32921,
+        "elev_m": 2329.09,
+        "bore_m": 816.05,
+        "overburden_m": 1513.04
+      },
+      {
+        "dist_km": 36.581,
+        "lat": 30.41576,
+        "lon": 78.32719,
+        "elev_m": 2229.62,
+        "bore_m": 809.86,
+        "overburden_m": 1419.76
+      },
+      {
+        "dist_km": 37.234,
+        "lat": 30.41014,
+        "lon": 78.32518,
+        "elev_m": 2055.25,
+        "bore_m": 803.67,
+        "overburden_m": 1251.58
+      },
+      {
+        "dist_km": 37.887,
+        "lat": 30.40453,
+        "lon": 78.32317,
+        "elev_m": 1844.38,
+        "bore_m": 797.49,
+        "overburden_m": 1046.89
+      },
+      {
+        "dist_km": 38.541,
+        "lat": 30.39892,
+        "lon": 78.32115,
+        "elev_m": 1700.04,
+        "bore_m": 791.3,
+        "overburden_m": 908.74
+      },
+      {
+        "dist_km": 39.194,
+        "lat": 30.39331,
+        "lon": 78.31914,
+        "elev_m": 1817.1,
+        "bore_m": 785.11,
+        "overburden_m": 1031.99
+      },
+      {
+        "dist_km": 39.847,
+        "lat": 30.3877,
+        "lon": 78.31712,
+        "elev_m": 1691.12,
+        "bore_m": 778.92,
+        "overburden_m": 912.2
+      },
+      {
+        "dist_km": 40.5,
+        "lat": 30.38209,
+        "lon": 78.31511,
+        "elev_m": 1794.57,
+        "bore_m": 772.74,
+        "overburden_m": 1021.83
+      },
+      {
+        "dist_km": 41.153,
+        "lat": 30.37647,
+        "lon": 78.31309,
+        "elev_m": 1960.65,
+        "bore_m": 766.55,
+        "overburden_m": 1194.1
+      },
+      {
+        "dist_km": 41.807,
+        "lat": 30.37086,
+        "lon": 78.31108,
+        "elev_m": 2235.77,
+        "bore_m": 760.36,
+        "overburden_m": 1475.41
+      },
+      {
+        "dist_km": 42.46,
+        "lat": 30.36525,
+        "lon": 78.30906,
+        "elev_m": 2359.97,
+        "bore_m": 754.18,
+        "overburden_m": 1605.79
+      },
+      {
+        "dist_km": 43.113,
+        "lat": 30.35964,
+        "lon": 78.30705,
+        "elev_m": 2325.14,
+        "bore_m": 747.99,
+        "overburden_m": 1577.15
+      },
+      {
+        "dist_km": 43.766,
+        "lat": 30.35403,
+        "lon": 78.30504,
+        "elev_m": 1978.26,
+        "bore_m": 741.8,
+        "overburden_m": 1236.46
+      },
+      {
+        "dist_km": 44.42,
+        "lat": 30.34842,
+        "lon": 78.30302,
+        "elev_m": 1665.59,
+        "bore_m": 735.62,
+        "overburden_m": 929.97
+      },
+      {
+        "dist_km": 45.073,
+        "lat": 30.34281,
+        "lon": 78.30101,
+        "elev_m": 1580.28,
+        "bore_m": 729.43,
+        "overburden_m": 850.85
+      },
+      {
+        "dist_km": 45.726,
+        "lat": 30.33719,
+        "lon": 78.29899,
+        "elev_m": 1805.99,
+        "bore_m": 723.24,
+        "overburden_m": 1082.75
+      },
+      {
+        "dist_km": 46.379,
+        "lat": 30.33158,
+        "lon": 78.29698,
+        "elev_m": 1714.89,
+        "bore_m": 717.05,
+        "overburden_m": 997.84
+      },
+      {
+        "dist_km": 47.033,
+        "lat": 30.32597,
+        "lon": 78.29496,
+        "elev_m": 1849.45,
+        "bore_m": 710.87,
+        "overburden_m": 1138.58
+      },
+      {
+        "dist_km": 47.686,
+        "lat": 30.32036,
+        "lon": 78.29295,
+        "elev_m": 1844.11,
+        "bore_m": 704.68,
+        "overburden_m": 1139.43
+      },
+      {
+        "dist_km": 48.339,
+        "lat": 30.31475,
+        "lon": 78.29094,
+        "elev_m": 1857.26,
+        "bore_m": 698.49,
+        "overburden_m": 1158.77
+      },
+      {
+        "dist_km": 48.992,
+        "lat": 30.30914,
+        "lon": 78.28892,
+        "elev_m": 1651.94,
+        "bore_m": 692.31,
+        "overburden_m": 959.63
+      },
+      {
+        "dist_km": 49.645,
+        "lat": 30.30353,
+        "lon": 78.28691,
+        "elev_m": 1413.15,
+        "bore_m": 686.12,
+        "overburden_m": 727.03
+      },
+      {
+        "dist_km": 50.299,
+        "lat": 30.29791,
+        "lon": 78.28489,
+        "elev_m": 1264.01,
+        "bore_m": 679.93,
+        "overburden_m": 584.08
+      },
+      {
+        "dist_km": 50.952,
+        "lat": 30.2923,
+        "lon": 78.28288,
+        "elev_m": 1230.65,
+        "bore_m": 673.75,
+        "overburden_m": 556.9
+      },
+      {
+        "dist_km": 51.605,
+        "lat": 30.28669,
+        "lon": 78.28086,
+        "elev_m": 1145.49,
+        "bore_m": 667.56,
+        "overburden_m": 477.93
+      },
+      {
+        "dist_km": 52.258,
+        "lat": 30.28108,
+        "lon": 78.27885,
+        "elev_m": 1170.15,
+        "bore_m": 661.37,
+        "overburden_m": 508.78
+      },
+      {
+        "dist_km": 52.912,
+        "lat": 30.27547,
+        "lon": 78.27683,
+        "elev_m": 1203.92,
+        "bore_m": 655.18,
+        "overburden_m": 548.74
+      },
+      {
+        "dist_km": 53.565,
+        "lat": 30.26986,
+        "lon": 78.27482,
+        "elev_m": 989.49,
+        "bore_m": 649.0,
+        "overburden_m": 340.49
+      },
+      {
+        "dist_km": 54.218,
+        "lat": 30.26424,
+        "lon": 78.27281,
+        "elev_m": 909.03,
+        "bore_m": 642.81,
+        "overburden_m": 266.22
+      },
+      {
+        "dist_km": 54.871,
+        "lat": 30.25863,
+        "lon": 78.27079,
+        "elev_m": 927.62,
+        "bore_m": 636.62,
+        "overburden_m": 291.0
+      },
+      {
+        "dist_km": 55.525,
+        "lat": 30.25302,
+        "lon": 78.26878,
+        "elev_m": 1025.67,
+        "bore_m": 630.44,
+        "overburden_m": 395.23
+      },
+      {
+        "dist_km": 56.178,
+        "lat": 30.24741,
+        "lon": 78.26676,
+        "elev_m": 1169.82,
+        "bore_m": 624.25,
+        "overburden_m": 545.57
+      },
+      {
+        "dist_km": 56.831,
+        "lat": 30.2418,
+        "lon": 78.26475,
+        "elev_m": 838.2,
+        "bore_m": 618.06,
+        "overburden_m": 220.14
+      },
+      {
+        "dist_km": 57.484,
+        "lat": 30.23619,
+        "lon": 78.26273,
+        "elev_m": 1107.13,
+        "bore_m": 611.88,
+        "overburden_m": 495.25
+      },
+      {
+        "dist_km": 58.137,
+        "lat": 30.23058,
+        "lon": 78.26072,
+        "elev_m": 1189.08,
+        "bore_m": 605.69,
+        "overburden_m": 583.39
+      },
+      {
+        "dist_km": 58.791,
+        "lat": 30.22496,
+        "lon": 78.25871,
+        "elev_m": 1129.68,
+        "bore_m": 599.5,
+        "overburden_m": 530.18
+      },
+      {
+        "dist_km": 59.444,
+        "lat": 30.21935,
+        "lon": 78.25669,
+        "elev_m": 1095.3,
+        "bore_m": 593.31,
+        "overburden_m": 501.99
+      },
+      {
+        "dist_km": 60.097,
+        "lat": 30.21374,
+        "lon": 78.25468,
+        "elev_m": 1017.75,
+        "bore_m": 587.13,
+        "overburden_m": 430.62
+      },
+      {
+        "dist_km": 60.75,
+        "lat": 30.20813,
+        "lon": 78.25266,
+        "elev_m": 987.21,
+        "bore_m": 580.94,
+        "overburden_m": 406.27
+      },
+      {
+        "dist_km": 61.404,
+        "lat": 30.20252,
+        "lon": 78.25065,
+        "elev_m": 871.92,
+        "bore_m": 574.75,
+        "overburden_m": 297.17
+      },
+      {
+        "dist_km": 62.057,
+        "lat": 30.19691,
+        "lon": 78.24863,
+        "elev_m": 781.54,
+        "bore_m": 568.57,
+        "overburden_m": 212.97
+      },
+      {
+        "dist_km": 62.71,
+        "lat": 30.19129,
+        "lon": 78.24662,
+        "elev_m": 798.72,
+        "bore_m": 562.38,
+        "overburden_m": 236.34
+      },
+      {
+        "dist_km": 63.363,
+        "lat": 30.18568,
+        "lon": 78.2446,
+        "elev_m": 684.65,
+        "bore_m": 556.19,
+        "overburden_m": 128.46
+      },
+      {
+        "dist_km": 64.017,
+        "lat": 30.18007,
+        "lon": 78.24259,
+        "elev_m": 595.5,
+        "bore_m": 550.01,
+        "overburden_m": 45.49
+      },
+      {
+        "dist_km": 64.67,
+        "lat": 30.17446,
+        "lon": 78.24058,
+        "elev_m": 581.4,
+        "bore_m": 543.82,
+        "overburden_m": 37.58
+      },
+      {
+        "dist_km": 65.323,
+        "lat": 30.16885,
+        "lon": 78.23856,
+        "elev_m": 546.15,
+        "bore_m": 537.63,
+        "overburden_m": 8.52
+      },
+      {
+        "dist_km": 65.976,
+        "lat": 30.16324,
+        "lon": 78.23655,
+        "elev_m": 524.08,
+        "bore_m": 531.45,
+        "overburden_m": -7.37
+      },
+      {
+        "dist_km": 66.629,
+        "lat": 30.15763,
+        "lon": 78.23453,
+        "elev_m": 511.43,
+        "bore_m": 525.26,
+        "overburden_m": -13.83
+      },
+      {
+        "dist_km": 67.283,
+        "lat": 30.15201,
+        "lon": 78.23252,
+        "elev_m": 520.33,
+        "bore_m": 519.07,
+        "overburden_m": 1.26
+      },
+      {
+        "dist_km": 67.936,
+        "lat": 30.1464,
+        "lon": 78.2305,
+        "elev_m": 513.09,
+        "bore_m": 512.88,
+        "overburden_m": 0.21
+      },
+      {
+        "dist_km": 68.589,
+        "lat": 30.14079,
+        "lon": 78.22849,
+        "elev_m": 501.65,
+        "bore_m": 506.7,
+        "overburden_m": -5.05
+      },
+      {
+        "dist_km": 69.242,
+        "lat": 30.13518,
+        "lon": 78.22647,
+        "elev_m": 489.24,
+        "bore_m": 500.51,
+        "overburden_m": -11.27
+      },
+      {
+        "dist_km": 69.896,
+        "lat": 30.12957,
+        "lon": 78.22446,
+        "elev_m": 465.95,
+        "bore_m": 494.32,
+        "overburden_m": -28.37
+      },
+      {
+        "dist_km": 70.549,
+        "lat": 30.12396,
+        "lon": 78.22245,
+        "elev_m": 449.27,
+        "bore_m": 488.14,
+        "overburden_m": -38.87
+      },
+      {
+        "dist_km": 71.202,
+        "lat": 30.11835,
+        "lon": 78.22043,
+        "elev_m": 437.11,
+        "bore_m": 481.95,
+        "overburden_m": -44.84
+      },
+      {
+        "dist_km": 71.855,
+        "lat": 30.11273,
+        "lon": 78.21842,
+        "elev_m": 425.16,
+        "bore_m": 475.76,
+        "overburden_m": -50.6
+      },
+      {
+        "dist_km": 72.509,
+        "lat": 30.10712,
+        "lon": 78.2164,
+        "elev_m": 436.02,
+        "bore_m": 469.58,
+        "overburden_m": -33.56
+      },
+      {
+        "dist_km": 73.162,
+        "lat": 30.10151,
+        "lon": 78.21439,
+        "elev_m": 419.26,
+        "bore_m": 463.39,
+        "overburden_m": -44.13
+      },
+      {
+        "dist_km": 73.815,
+        "lat": 30.0959,
+        "lon": 78.21237,
+        "elev_m": 403.09,
+        "bore_m": 457.2,
+        "overburden_m": -54.11
+      },
+      {
+        "dist_km": 74.468,
+        "lat": 30.09029,
+        "lon": 78.21036,
+        "elev_m": 380.81,
+        "bore_m": 451.01,
+        "overburden_m": -70.2
+      },
+      {
+        "dist_km": 75.121,
+        "lat": 30.08468,
+        "lon": 78.20835,
+        "elev_m": 400.24,
+        "bore_m": 444.83,
+        "overburden_m": -44.59
+      },
+      {
+        "dist_km": 75.775,
+        "lat": 30.07906,
+        "lon": 78.20633,
+        "elev_m": 379.93,
+        "bore_m": 438.64,
+        "overburden_m": -58.71
+      },
+      {
+        "dist_km": 76.428,
+        "lat": 30.07345,
+        "lon": 78.20432,
+        "elev_m": 361.88,
+        "bore_m": 432.45,
+        "overburden_m": -70.57
+      },
+      {
+        "dist_km": 77.081,
+        "lat": 30.06784,
+        "lon": 78.2023,
+        "elev_m": 369.86,
+        "bore_m": 426.27,
+        "overburden_m": -56.41
+      },
+      {
+        "dist_km": 77.734,
+        "lat": 30.06223,
+        "lon": 78.20029,
+        "elev_m": 350.5,
+        "bore_m": 420.08,
+        "overburden_m": -69.58
+      },
+      {
+        "dist_km": 78.388,
+        "lat": 30.05662,
+        "lon": 78.19827,
+        "elev_m": 364.64,
+        "bore_m": 413.89,
+        "overburden_m": -49.25
+      },
+      {
+        "dist_km": 79.041,
+        "lat": 30.05101,
+        "lon": 78.19626,
+        "elev_m": 356.59,
+        "bore_m": 407.71,
+        "overburden_m": -51.12
+      },
+      {
+        "dist_km": 79.694,
+        "lat": 30.0454,
+        "lon": 78.19424,
+        "elev_m": 494.39,
+        "bore_m": 401.52,
+        "overburden_m": 92.87
+      },
+      {
+        "dist_km": 80.347,
+        "lat": 30.03978,
+        "lon": 78.19223,
+        "elev_m": 536.93,
+        "bore_m": 395.33,
+        "overburden_m": 141.6
+      },
+      {
+        "dist_km": 81.0,
+        "lat": 30.03417,
+        "lon": 78.19022,
+        "elev_m": 484.64,
+        "bore_m": 389.14,
+        "overburden_m": 95.5
+      },
+      {
+        "dist_km": 81.654,
+        "lat": 30.02856,
+        "lon": 78.1882,
+        "elev_m": 437.53,
+        "bore_m": 382.96,
+        "overburden_m": 54.57
+      },
+      {
+        "dist_km": 82.307,
+        "lat": 30.02295,
+        "lon": 78.18619,
+        "elev_m": 407.6,
+        "bore_m": 376.77,
+        "overburden_m": 30.83
+      },
+      {
+        "dist_km": 82.96,
+        "lat": 30.01734,
+        "lon": 78.18417,
+        "elev_m": 419.35,
+        "bore_m": 370.58,
+        "overburden_m": 48.77
+      },
+      {
+        "dist_km": 83.613,
+        "lat": 30.01173,
+        "lon": 78.18216,
+        "elev_m": 362.4,
+        "bore_m": 364.4,
+        "overburden_m": -2.0
+      },
+      {
+        "dist_km": 84.267,
+        "lat": 30.00612,
+        "lon": 78.18014,
+        "elev_m": 416.32,
+        "bore_m": 358.21,
+        "overburden_m": 58.11
+      },
+      {
+        "dist_km": 84.92,
+        "lat": 30.0005,
+        "lon": 78.17813,
+        "elev_m": 407.4,
+        "bore_m": 352.02,
+        "overburden_m": 55.38
+      },
+      {
+        "dist_km": 85.573,
+        "lat": 29.99489,
+        "lon": 78.17612,
+        "elev_m": 378.45,
+        "bore_m": 345.84,
+        "overburden_m": 32.61
+      },
+      {
+        "dist_km": 86.226,
+        "lat": 29.98928,
+        "lon": 78.1741,
+        "elev_m": 362.47,
+        "bore_m": 339.65,
+        "overburden_m": 22.82
+      },
+      {
+        "dist_km": 86.88,
+        "lat": 29.98367,
+        "lon": 78.17209,
+        "elev_m": 349.32,
+        "bore_m": 333.46,
+        "overburden_m": 15.86
+      },
+      {
+        "dist_km": 87.533,
+        "lat": 29.97806,
+        "lon": 78.17007,
+        "elev_m": 330.53,
+        "bore_m": 327.27,
+        "overburden_m": 3.26
+      },
+      {
+        "dist_km": 88.186,
+        "lat": 29.97245,
+        "lon": 78.16806,
+        "elev_m": 329.26,
+        "bore_m": 321.09,
+        "overburden_m": 8.17
+      },
+      {
+        "dist_km": 88.839,
+        "lat": 29.96683,
+        "lon": 78.16604,
+        "elev_m": 541.82,
+        "bore_m": 314.9,
+        "overburden_m": 226.92
+      },
+      {
+        "dist_km": 89.492,
+        "lat": 29.96122,
+        "lon": 78.16403,
+        "elev_m": 404.69,
+        "bore_m": 308.71,
+        "overburden_m": 95.98
+      },
+      {
+        "dist_km": 90.146,
+        "lat": 29.95561,
+        "lon": 78.16201,
+        "elev_m": 421.18,
+        "bore_m": 302.53,
+        "overburden_m": 118.65
+      },
+      {
+        "dist_km": 90.799,
+        "lat": 29.95,
+        "lon": 78.16,
+        "elev_m": 296.34,
+        "bore_m": 296.34,
+        "overburden_m": 0.0
+      }
+    ]
+  }
+}

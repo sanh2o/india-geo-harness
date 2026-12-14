@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kutch–Rajasthan Reverse River Observatory · IndiaGeoHarness</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="../vendor/d3.v7.min.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap">
+      <div class="masthead-top">
+        <div>
+          <div class="kicker">IndiaGeoHarness · Dedicated Counterfactual Geoengineering Dashboard</div>
+          <h1>Kutch–Rajasthan Reverse River &amp; Desalination Observatory</h1>
+          <p class="subtitle">
+            Interactive physics &amp; economics sandbox coupling Gulf of Kutch SWRO/CCRO thermodynamics (39 g/L),
+            sub-₹1.5/kWh daytime solar + water-buffer storage, ZLD brine mining, 4 Copernicus GLO-90 inland spines,
+            14 IMD districts, and industrial/greenfield-city viability.
+          </p>
+        </div>
+        <a class="back-link" href="../">&larr; Back to IndiaGeoHarness</a>
+      </div>
+    </div>
+  </header>
+
+  <nav class="sticky-nav" aria-label="Dashboard sections and presets">
+    <div class="wrap nav-inner">
+      <div class="jump-links">
+        <a href="#physics">1. Desal &amp; Breakthroughs</a>
+        <a href="#corridors">2. Terrain &amp; Conduits</a>
+        <a href="#climate">3. IMD Aridity &amp; MAR</a>
+        <a href="#industries">4. Industry Viability</a>
+        <a href="#cities">5. Cities &amp; 2045 Grid</a>
+      </div>
+      <div class="preset-strip" id="preset-strip">
+        <span class="preset-label">Regime:</span>
+      </div>
+    </div>
+  </nav>
+
+  <main class="wrap">
+    <section class="kpi-strip" id="hero-kpis"></section>
+
+    <!-- Section 1: Desalination, Energy & Breakthrough Simulator -->
+    <section id="physics" class="card">
+      <div class="card-head">
+        <div>
+          <h2>1. Desalination Thermodynamics, Energy Costs &amp; Breakthrough Simulator</h2>
+          <p class="lead">
+            Adjust salinity, plant SEC, solar tariff, capacity factor, CAPEX, O&amp;M, and Kutch brine credits in real time.
+            Second-law osmotic minimum limits how low energy can go; reaching <strong>&ge;80% cheaper water</strong> requires cutting CAPEX, tariff &amp; brine disposal together.
+          </p>
+        </div>
+        <button class="pill" id="btn-reset-preset" type="button">Reset to Preset</button>
+      </div>
+
+      <div class="grid-sliders">
+        <div class="slider-panel">
+          <div class="slider-row">
+            <div class="slider-head"><label for="sl-sal">Seawater Salinity (Gulf of Kutch = 39 g/L)</label><span class="sval" id="val-sal"></span></div>
+            <input id="sl-sal" type="range" min="35" max="42" step="0.5" value="39">
+            <div class="slider-hint" id="hint-thermo"></div>
+          </div>
+          <div class="slider-row" id="row-sec">
+            <div class="slider-head"><label for="sl-sec">Plant Specific Energy (SEC)</label><span class="sval" id="val-sec"></span></div>
+            <input id="sl-sec" type="range" min="1.45" max="3.50" step="0.05" value="1.85">
+            <div class="slider-hint" id="hint-sec"></div>
+          </div>
+          <div class="slider-row">
+            <div class="slider-head"><label for="sl-tariff">Captive Solar / Grid Tariff</label><span class="sval" id="val-tariff"></span></div>
+            <input id="sl-tariff" type="range" min="0.80" max="6.50" step="0.05" value="1.50">
+            <div class="slider-hint">Daytime Kutch PV + wind vs. 24x7 commercial grid power</div>
+          </div>
+          <div class="slider-row">
+            <div class="slider-head"><label for="sl-cf">Plant Capacity Factor (Water-Buffer Flex)</label><span class="sval" id="val-cf"></span></div>
+            <input id="sl-cf" type="range" min="0.45" max="0.95" step="0.01" value="0.62">
+            <div class="slider-hint">Lower CF avoids expensive BESS by running harder on daytime solar + terminal reservoirs</div>
+          </div>
+          <div class="slider-row">
+            <div class="slider-head"><label for="sl-capex">Plant CAPEX ($ per m&sup3;/day)</label><span class="sval" id="val-capex"></span></div>
+            <input id="sl-capex" type="range" min="250" max="1300" step="10" value="450">
+            <div class="slider-hint">Modular containerized trains vs. bespoke civil SWRO</div>
+          </div>
+          <div class="slider-row">
+            <div class="slider-head"><label for="sl-om">Membranes, Chemicals &amp; O&amp;M ($/m&sup3;)</label><span class="sval" id="val-om"></span></div>
+            <input id="sl-om" type="range" min="0.03" max="0.22" step="0.005" value="0.06">
+          </div>
+          <div class="slider-row">
+            <div class="slider-head"><label for="sl-brine">Brine Disposal (+) / Mineral Credit (&minus;)</label><span class="sval" id="val-brine"></span></div>
+            <input id="sl-brine" type="range" min="-8.0" max="3.0" step="0.5" value="-4.5">
+            <div class="slider-hint">Negative = net revenue from saltworks, Mg(OH)&#8322;, Br&#8322;, and chlor-alkali NaOH/Cl&#8322;</div>
+          </div>
+        </div>
+
+        <div>
+          <div class="chart-box">
+            <div class="chart-title">Coastal LCOW Waterfall: 2026 &ndash; 2045 Presets vs. Live Model (&#8377;/m&sup3;)</div>
+            <svg id="svg-lcow" viewBox="0 0 580 280" style="width:100%;height:auto;display:block"></svg>
+          </div>
+          <div class="callout" id="thermo-callout"></div>
+        </div>
+      </div>
+
+      <h3 style="margin:18px 0 10px;font:600 17px var(--serif)">Six Engineering Breakthroughs Required to Reach the 2040&ndash;2045 Regime</h3>
+      <div class="grid-3" id="breakthrough-grid"></div>
+    </section>
+
+    <!-- Section 2: Terrain Map & Corridor Hydraulics -->
+    <section id="corridors" class="card">
+      <div class="card-head">
+        <div>
+          <h2>2. Western India Copernicus GLO-90 Terrain Map &amp; Conduit Hydraulics</h2>
+          <p class="lead">
+            Click any corridor pill or polyline on the map. Adjust trunk pipe diameter, flow rate, and urban TBM tunnel share to inspect the 1/D&#8309; friction law and why buried RoW conduits beat open canals in Thar PET.
+          </p>
+        </div>
+      </div>
+
+      <div class="pill-bar" id="corr-pills"></div>
+
+      <div class="pipe-bar">
+        <div class="slider-row">
+          <div class="slider-head"><label for="sl-diam">Trunk Diameter (D)</label><span class="sval" id="val-diam"></span></div>
+          <input id="sl-diam" type="range" min="2.0" max="6.0" step="0.25" value="5.0">
+        </div>
+        <div class="slider-row">
+          <div class="slider-head"><label for="sl-flow">Trunk Design Flow (Q)</label><span class="sval" id="val-flow"></span></div>
+          <input id="sl-flow" type="range" min="5" max="40" step="1" value="25">
+        </div>
+        <div class="slider-row">
+          <div class="slider-head"><label for="sl-tun">Urban / Crossing TBM Tunnel Share</label><span class="sval" id="val-tun"></span></div>
+          <input id="sl-tun" type="range" min="0" max="0.35" step="0.01" value="0.08">
+        </div>
+      </div>
+
+      <div class="grid-map">
+        <div class="map-box">
+          <canvas id="kr-map-canvas" width="520" height="480"></canvas>
+          <svg id="kr-map-svg" viewBox="0 0 520 480" preserveAspectRatio="xMidYMid meet"></svg>
+          <div class="readout-bar">
+            <span id="map-hover">Hover Gujarat/Rajasthan map for elevation</span>
+            <span id="map-selected">Click a corridor to inspect</span>
+          </div>
+        </div>
+
+        <div>
+          <div class="stats-row" id="corr-stats"></div>
+          <div class="grid-charts">
+            <div class="chart-box">
+              <div class="chart-title">Elevation Profile (Copernicus GLO-90)</div>
+              <svg id="svg-elev" viewBox="0 0 360 220" style="width:100%;height:auto;display:block"></svg>
+            </div>
+            <div class="chart-box">
+              <div class="chart-title">Live Delivered Cost vs. Distance (&#8377;/m&sup3;)</div>
+              <svg id="svg-dist" viewBox="0 0 360 220" style="width:100%;height:auto;display:block"></svg>
+            </div>
+          </div>
+          <div class="chart-box" style="margin-top:12px">
+            <div class="chart-title">1/D&#8309; Friction Law: Pumping Head &amp; Cost vs. Pipe Diameter (at current Q)</div>
+            <svg id="svg-diam" viewBox="0 0 600 175" style="width:100%;height:auto;display:block"></svg>
+          </div>
+        </div>
+      </div>
+
+      <div class="callout" id="corr-callout"></div>
+    </section>
+
+    <!-- Section 3: 14-District IMD Aridity & MAR -->
+    <section id="climate" class="card">
+      <div class="card-head">
+        <div>
+          <h2>3. 14-District IMD Moisture Deficit &amp; Flash-Flood MAR Opportunity (1996&ndash;2025)</h2>
+          <p class="lead">
+            Why reverse rivers pair with Managed Aquifer Recharge (MAR): Thar districts lose 1,150&ndash;1,580 mm/yr to potential evapotranspiration, yet still receive 40&ndash;107 mm single-day monsoon bursts (`rx1day`) that can bypass RO membranes and recharge subsurface pits.
+          </p>
+        </div>
+      </div>
+
+      <div class="grid-sliders">
+        <div class="chart-box">
+          <div class="chart-title">Annual Rainfall vs. Potential Evapotranspiration Deficit (mm/yr)</div>
+          <svg id="svg-climate" viewBox="0 0 540 370" style="width:100%;height:auto;display:block"></svg>
+        </div>
+        <div style="overflow-x:auto;max-height:400px">
+          <table id="climate-table">
+            <thead>
+              <tr><th>District (State)</th><th>2026 Pop</th><th>Rain</th><th>PET</th><th>P&minus;PET</th><th>Rx1day</th><th>Whiplash</th></tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Industry Value-Density & Affordability -->
+    <section id="industries" class="card">
+      <div class="card-head">
+        <div>
+          <h2>4. Industry Value-Density &amp; Delivered Water Affordability Matrix</h2>
+          <p class="lead">
+            Select a delivery node to evaluate live water cost as a percentage of industrial output value under your current slider settings. Includes open-field staple crops as the physical negative control.
+          </p>
+        </div>
+      </div>
+
+      <div class="pill-bar" id="node-pills"></div>
+
+      <div class="grid-sliders">
+        <div class="chart-box">
+          <div class="chart-title">Water Cost Share of Output Value (%) &mdash; 2% Affordability Threshold</div>
+          <svg id="svg-ind" viewBox="0 0 520 270" style="width:100%;height:auto;display:block"></svg>
+        </div>
+        <div class="callout warn" id="ind-control-callout"></div>
+      </div>
+
+      <div style="overflow-x:auto;margin-top:12px">
+        <table id="ind-table">
+          <thead>
+            <tr><th>Industry / Use Case</th><th>Gross &rarr; Net Makeup</th><th>Value Density</th><th>Live Delivered Share</th><th>Max at 2%</th><th>Target Nodes &amp; Synergy</th></tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Section 5: Greenfield Cities & 2045 Regional Buildout -->
+    <section id="cities" class="card">
+      <div class="card-head">
+        <div>
+          <h2>5. Greenfield Cities, Quasi-Urban Hubs &amp; 2045 Corridor Energy/Trunk Sizing</h2>
+          <p class="lead">
+            Adjust urban closed-loop water reuse and 2045 population scale to compute net coastal makeup, monthly household water bills, gravity return flows freed for peri-urban farming, and total Khavda solar share.
+          </p>
+        </div>
+      </div>
+
+      <div class="pipe-bar">
+        <div class="slider-row">
+          <div class="slider-head"><label for="sl-reuse">Urban Closed-Loop Reuse Rate</label><span class="sval" id="val-reuse"></span></div>
+          <input id="sl-reuse" type="range" min="0.40" max="0.85" step="0.01" value="0.68">
+        </div>
+        <div class="slider-row">
+          <div class="slider-head"><label for="sl-pop">2045 Urban + Quasi-Urban Population Target</label><span class="sval" id="val-pop"></span></div>
+          <input id="sl-pop" type="range" min="5" max="35" step="1" value="20">
+        </div>
+        <div class="slider-row">
+          <div class="slider-head"><label for="sl-indmld">Industrial Net Desal Makeup (Anchor Clusters)</label><span class="sval" id="val-indmld"></span></div>
+          <input id="sl-indmld" type="range" min="400" max="3000" step="100" value="1600">
+        </div>
+      </div>
+
+      <div class="stats-row" id="agg-stats"></div>
+      <div class="proj-grid" id="urban-cards"></div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    Kutch–Rajasthan Reverse River Observatory · Part of <a href="../">IndiaGeoHarness</a> · Copernicus GLO-90 · OSM India Spine · IMD Gridded Climate (1996–2025)
+  </footer>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>
