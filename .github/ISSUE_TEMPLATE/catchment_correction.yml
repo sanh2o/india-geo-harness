@@ -1,0 +1,60 @@
+name: "Layer A: Catchment / Boundary Correction"
+description: "Report a district split, constituency change, coastal shift, or official open-data boundary correction."
+title: "[Catchment] "
+labels: ["layer-a-catchment", "needs-verification"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Submit a factual correction to Layer A's official catchment resolver.
+        Every boundary correction requires an **official public source URL** and **effective date** before human review and merge.
+  - type: input
+    id: coordinates
+    attributes:
+      label: "WGS84 Coordinates (lat, lon)"
+      description: "Decimal degrees (e.g., 18.9700, 73.0300)."
+      placeholder: "18.9700, 73.0300"
+    validations:
+      required: true
+  - type: dropdown
+    id: layer
+    attributes:
+      label: "Affected Jurisdiction Layer"
+      options:
+        - "District (post-2011 reorganisation / spelling)"
+        - "State / UT border"
+        - "Lok Sabha Parliamentary Constituency"
+        - "Vidhan Sabha Assembly Constituency"
+        - "Administrative Division"
+        - "Survey of India 1:50K Toposheet"
+        - "New Open Public Boundary Dataset (Ward / DISCOM / Police / Tehsil)"
+    validations:
+      required: true
+  - type: textarea
+    id: correction_detail
+    attributes:
+      label: "Observed vs. Official Catchment"
+      description: "Describe what IndiaGeoHarness currently shows and what the official gazette/dataset states."
+    validations:
+      required: true
+  - type: input
+    id: source_url
+    attributes:
+      label: "Official Source URL (Gazette / ECI / LGD / Open GIS Repo)"
+      placeholder: "https://..."
+    validations:
+      required: true
+  - type: input
+    id: effective_date
+    attributes:
+      label: "Effective Date / Snapshot Date"
+      placeholder: "YYYY-MM-DD"
+    validations:
+      required: true
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: "Verification Checklist"
+      options:
+        - label: "This submission cites an official public source or openly licensed dataset (no scraped private PII)."
+          required: true

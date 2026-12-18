@@ -5,8 +5,10 @@ import argparse
 import json
 from pathlib import Path
 
+from .catchment import resolve_catchment
 from .dem import fetch_glo30_bbox, sample_point, sample_transect
 from .reverse_river import build_kutch_rajasthan_study
+from .tenders import load_tender_pilot, validate_tender_pilot
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -37,6 +39,13 @@ def main() -> None:
 
     sub.add_parser("catalog", help="Print unified project & base-layer catalog JSON")
     sub.add_parser("reverse-river", help="Print Kutch-Rajasthan Reverse River study summary")
+
+    sc = sub.add_parser("catchment", help="Resolve official catchments & 'is NOT in' neighbors at lat lon")
+    sc.add_argument("lat", type=float)
+    sc.add_argument("lon", type=float)
+    sc.add_argument("--radius-km", type=float, default=20.0)
+
+    sub.add_parser("tenders", help="Validate and summarize Layer B tender pilot JSON")
 
     args = p.parse_args()
     if args.cmd == "status":
@@ -87,6 +96,18 @@ def main() -> None:
             "aggregate_2045": data["demand"]["aggregate_2045_kutch_rajasthan"],
         }
         print(json.dumps(summary, indent=2))
+    elif args.cmd == "catchment":
+        print(json.dumps(resolve_catchment(args.lat, args.lon, radius_km=args.radius_km), indent=2))
+    elif args.cmd == "tenders":
+        bundle = load_tender_pilot()
+        issues = validate_tender_pilot(bundle)
+        out = {
+            "pilot_id": bundle.get("pilot_id"),
+            "record_count": len(bundle.get("records", [])),
+            "validation_ok": len(issues) == 0,
+            "issues": issues,
+        }
+        print(json.dumps(out, indent=2))
 
 
 if __name__ == "__main__":

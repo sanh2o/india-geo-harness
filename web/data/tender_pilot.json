@@ -1,0 +1,211 @@
+{
+  "schema_version": "2.0.0",
+  "generated_utc": "2026-12-18T16:45:16Z",
+  "pilot_id": "mh-nh-morth-pwd-pilot-v1",
+  "pilot_scope": {
+    "title": "1-Source Public Works & Road Tender Pilot \u2014 Maharashtra NH-66 / NH-48 / MTHL Corridors",
+    "primary_agencies": [
+      "MoRTH",
+      "NHAI",
+      "Maharashtra PWD (NH Division)",
+      "MSRDC",
+      "MMRDA"
+    ],
+    "portal_references": [
+      {
+        "name": "Central Public Procurement Portal (eTenders)",
+        "url": "https://etenders.gov.in/eprocure/app"
+      },
+      {
+        "name": "Maharashtra e-Tendering Portal (MahaTenders)",
+        "url": "https://mahatenders.gov.in/nicgep/app"
+      },
+      {
+        "name": "Ministry of Road Transport & Highways (MoRTH)",
+        "url": "https://morth.nic.in/"
+      }
+    ],
+    "crawl_posture": "Static schema pilot \u2014 zero unapproved scraping or portal hammering without Indian egress. Every slot uses record_status='schema_example' and quoted_or_estimated_inr_crore=null until a verified public NIT PDF / portal record is attached and human-reviewed."
+  },
+  "framing_policy": {
+    "banner": "Public tender record / quoted figure \u2014 verify on site and against official NIT / award documents. Listed strictly as factual public procurement metadata with zero allegations and zero bidder PII.",
+    "zero_allegations": true,
+    "zero_bidder_pii": true,
+    "geocoding_confidence_levels": {
+      "exact_chainage": "Matched to published NH/SH km chainage posts or coordinates inside official NIT.",
+      "corridor_match": "Matched to named highway/bridge corridor segment from official tender title.",
+      "approximate": "Matched to district/taluka/village centroid only; exact work site must be verified on site.",
+      "schema_example": "Unpopulated pilot corridor slot awaiting a verified public NIT record."
+    }
+  },
+  "summary": {
+    "total_slots": 6,
+    "verified_public_records": 0,
+    "schema_example_slots": 6
+  },
+  "records": [
+    {
+      "record_id": "MH-NH66-SLOT-01",
+      "record_status": "schema_example",
+      "tender_id": "SLOT-AWAITING-VERIFIED-NIT-01",
+      "agency": "MoRTH / NHAI (Maharashtra RO)",
+      "corridor_id": "mumbai-goa-nh66",
+      "corridor_name": "Mumbai\u2013Goa Highway (NH-66)",
+      "work_title": "NH-66 Panvel\u2013Indapur Four-Laning & Nagothane Bypass Corridor Package (Schema Pilot Slot)",
+      "quoted_or_estimated_inr_crore": null,
+      "cost_basis": "schema_placeholder",
+      "published_date": null,
+      "lat": 18.535,
+      "lon": 73.195,
+      "chainage_label": "NH-66 km 0\u201384 (Panvel\u2013Indapur corridor anchor)",
+      "geocoding_confidence": "schema_example",
+      "source_portal": "Central Public Procurement Portal (eTenders.gov.in)",
+      "source_url": "https://etenders.gov.in/eprocure/app",
+      "verified_by_human": false,
+      "neutral_disclaimer": "Public tender record / quoted figure \u2014 verify on site and against official NIT / award documents. Listed strictly as factual public procurement metadata with zero allegations and zero bidder PII.",
+      "catchment_summary": {
+        "state": "Maharashtra",
+        "district_2011": "Raigarh",
+        "pc_2019": "Raigad",
+        "soi_50k": "E43H02"
+      },
+      "notes": "Schema pilot slot awaiting verified NIT ID, PDF link, and published estimated/awarded figure via Indian-egress portal check or community PR."
+    },
+    {
+      "record_id": "MH-NH66-SLOT-02",
+      "record_status": "schema_example",
+      "tender_id": "SLOT-AWAITING-VERIFIED-NIT-02",
+      "agency": "Maharashtra PWD (NH Division)",
+      "corridor_id": "mumbai-goa-nh66",
+      "corridor_name": "Mumbai\u2013Goa Highway (NH-66)",
+      "work_title": "NH-66 Kashedi Ghat Twin-Tunnel Approaches & Poladpur Slope Protection Works (Schema Pilot Slot)",
+      "quoted_or_estimated_inr_crore": null,
+      "cost_basis": "schema_placeholder",
+      "published_date": null,
+      "lat": 17.89,
+      "lon": 73.412,
+      "chainage_label": "NH-66 Kashedi Ghat / Poladpur\u2013Khed tunnel portal anchor",
+      "geocoding_confidence": "schema_example",
+      "source_portal": "Maharashtra e-Tendering Portal (MahaTenders)",
+      "source_url": "https://mahatenders.gov.in/nicgep/app",
+      "verified_by_human": false,
+      "neutral_disclaimer": "Public tender record / quoted figure \u2014 verify on site and against official NIT / award documents. Listed strictly as factual public procurement metadata with zero allegations and zero bidder PII.",
+      "catchment_summary": {
+        "state": "Maharashtra",
+        "district_2011": "Raigarh",
+        "pc_2019": "Raigad",
+        "soi_50k": "E43N05"
+      },
+      "notes": "Schema pilot slot anchored to Kashedi Ghat tunnel zone; verify exact chainage and published NIT on MahaTenders."
+    },
+    {
+      "record_id": "MH-NH66-SLOT-03",
+      "record_status": "schema_example",
+      "tender_id": "SLOT-AWAITING-VERIFIED-NIT-03",
+      "agency": "Maharashtra PWD (NH Division)",
+      "corridor_id": "mumbai-goa-nh66",
+      "corridor_name": "Mumbai\u2013Goa Highway (NH-66)",
+      "work_title": "NH-66 Chiplun Flyover & Parshuram Ghat Carriageway Realignment Package (Schema Pilot Slot)",
+      "quoted_or_estimated_inr_crore": null,
+      "cost_basis": "schema_placeholder",
+      "published_date": null,
+      "lat": 17.533,
+      "lon": 73.51,
+      "chainage_label": "NH-66 Chiplun\u2013Parshuram Ghat corridor anchor",
+      "geocoding_confidence": "schema_example",
+      "source_portal": "Maharashtra e-Tendering Portal (MahaTenders)",
+      "source_url": "https://mahatenders.gov.in/nicgep/app",
+      "verified_by_human": false,
+      "neutral_disclaimer": "Public tender record / quoted figure \u2014 verify on site and against official NIT / award documents. Listed strictly as factual public procurement metadata with zero allegations and zero bidder PII.",
+      "catchment_summary": {
+        "state": "Maharashtra",
+        "district_2011": "Ratnagiri",
+        "pc_2019": "Ratnagiri-Sindhudurg",
+        "soi_50k": "E43N10"
+      },
+      "notes": "Cross-linked to Layer C NH-66 Chiplun corridor slot for visual verification once a verified NIT ID is attached."
+    },
+    {
+      "record_id": "MH-NH48-SLOT-04",
+      "record_status": "schema_example",
+      "tender_id": "SLOT-AWAITING-VERIFIED-NIT-04",
+      "agency": "MSRDC (Maharashtra State Road Development Corp)",
+      "corridor_id": "mumbai-pune-missing-link",
+      "corridor_name": "Mumbai\u2013Pune Expressway Missing Link (NH-48 Interface)",
+      "work_title": "Khopoli\u2013Kusgaon Missing Link Tunnel Ventilation, Safety & Bor Ghat Interface Works (Schema Pilot Slot)",
+      "quoted_or_estimated_inr_crore": null,
+      "cost_basis": "schema_placeholder",
+      "published_date": null,
+      "lat": 18.774,
+      "lon": 73.356,
+      "chainage_label": "Mumbai\u2013Pune Expressway Khopoli\u2013Kusgaon missing link anchor",
+      "geocoding_confidence": "schema_example",
+      "source_portal": "Maharashtra e-Tendering Portal (MahaTenders)",
+      "source_url": "https://mahatenders.gov.in/nicgep/app",
+      "verified_by_human": false,
+      "neutral_disclaimer": "Public tender record / quoted figure \u2014 verify on site and against official NIT / award documents. Listed strictly as factual public procurement metadata with zero allegations and zero bidder PII.",
+      "catchment_summary": {
+        "state": "Maharashtra",
+        "district_2011": "Raigarh",
+        "pc_2019": "Maval",
+        "soi_50k": "E43H05"
+      },
+      "notes": "Anchored to MSRDC Missing Link corridor; no rupee figure invented prior to official NIT attachment."
+    },
+    {
+      "record_id": "MH-MTHL-SLOT-05",
+      "record_status": "schema_example",
+      "tender_id": "SLOT-AWAITING-VERIFIED-NIT-05",
+      "agency": "MMRDA / NHAI Interface",
+      "corridor_id": "atal-setu-mthl",
+      "corridor_name": "Atal Setu (MTHL) Chirle\u2013JNPT Connector",
+      "work_title": "Chirle Interchange\u2013JNPT / NH-348 Approach Connector Maintenance & Signalling (Schema Pilot Slot)",
+      "quoted_or_estimated_inr_crore": null,
+      "cost_basis": "schema_placeholder",
+      "published_date": null,
+      "lat": 18.9615,
+      "lon": 73.046,
+      "chainage_label": "Chirle / Ulwe MTHL eastern dispersal anchor",
+      "geocoding_confidence": "schema_example",
+      "source_portal": "Maharashtra e-Tendering Portal (MahaTenders)",
+      "source_url": "https://mahatenders.gov.in/nicgep/app",
+      "verified_by_human": false,
+      "neutral_disclaimer": "Public tender record / quoted figure \u2014 verify on site and against official NIT / award documents. Listed strictly as factual public procurement metadata with zero allegations and zero bidder PII.",
+      "catchment_summary": {
+        "state": "Maharashtra",
+        "district_2011": "Raigarh",
+        "pc_2019": "Maval",
+        "soi_50k": "E43H01"
+      },
+      "notes": "Demonstrates jurisdiction handoff at Ulwe/Chirle (Raigad District, Maval PC) between MMRDA sea bridge and NHAI trunk corridor."
+    },
+    {
+      "record_id": "MH-NH66-SLOT-06",
+      "record_status": "schema_example",
+      "tender_id": "SLOT-AWAITING-VERIFIED-NIT-06",
+      "agency": "MoRTH / Maharashtra PWD (NH Division)",
+      "corridor_id": "mumbai-goa-nh66",
+      "corridor_name": "Mumbai\u2013Goa Highway (NH-66)",
+      "work_title": "NH-66 Sangameshwar\u2013Lanja\u2013Rajapur Four-Laning & Bridge Strengthening (Schema Pilot Slot)",
+      "quoted_or_estimated_inr_crore": null,
+      "cost_basis": "schema_placeholder",
+      "published_date": null,
+      "lat": 17.185,
+      "lon": 73.55,
+      "chainage_label": "NH-66 Ratnagiri mid-corridor anchor",
+      "geocoding_confidence": "schema_example",
+      "source_portal": "MoRTH / eTenders Portal",
+      "source_url": "https://morth.nic.in/",
+      "verified_by_human": false,
+      "neutral_disclaimer": "Public tender record / quoted figure \u2014 verify on site and against official NIT / award documents. Listed strictly as factual public procurement metadata with zero allegations and zero bidder PII.",
+      "catchment_summary": {
+        "state": "Maharashtra",
+        "district_2011": "Ratnagiri",
+        "pc_2019": "Ratnagiri-Sindhudurg",
+        "soi_50k": "E43N12"
+      },
+      "notes": "Pilot slot covering Ratnagiri district NH-66 segment; awaiting verified NIT ID and published tender value."
+    }
+  ],
+  "issue_submit_url": "https://github.com/sanh2o/india-geo-harness/issues/new?template=tender_record.yml"
+}

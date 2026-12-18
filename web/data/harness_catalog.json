@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-13T20:00:22Z",
+  "generated_utc": "2026-12-18T17:37:24Z",
   "base_layers": [
     {
       "id": "copernicus_glo90",
@@ -15,10 +15,10 @@
       "id": "copernicus_glo30",
       "name": "Copernicus DEM GLO-30 (Corridor Pack + On-Demand)",
       "resolution": "30 m (1 arcsec COG)",
-      "coverage": "Western Ghats / Mumbai\u2013Pune (18 local; 422 S3 tiles available)",
+      "coverage": "Western Ghats / Mumbai\u2013Pune (31 local; 422 S3 tiles available)",
       "local_path": "~/hydrodata/raw/dem_copernicus_glo30",
       "symlink": "main/base/dem_copernicus_glo30",
-      "size_mb": 598.4,
+      "size_mb": 1065.8,
       "status": "ready"
     },
     {
@@ -108,7 +108,7 @@
   },
   "dem_index_summary": {
     "glo90_tiles": 422,
-    "glo30_local_tiles": 18,
+    "glo30_local_tiles": 31,
     "glo30_available_india_tiles": 422,
     "grid_4km": {
       "path": "./data/india_dem_4km.json",
@@ -125,8 +125,8 @@
       "id": "india-rail-sim",
       "layer": "Transport & Mobility",
       "title": "IndiaRailSim",
-      "status": "live \u00b7 GitHub Day 14",
-      "url": "https://india-rail-sim.aih2o.workers.dev/",
+      "status": "published \u00b7 GitHub Pages",
+      "url": "https://sanh2o.github.io/india-rail-sim/",
       "path": "~/projects/TeraIndia/main/themes/rail/",
       "uses_layers": [
         "datameet_maps",
@@ -152,8 +152,8 @@
       "id": "indiabus",
       "layer": "Transport & Mobility",
       "title": "IndiaBusAtlas",
-      "status": "live \u00b7 Cloudflare Worker",
-      "url": "https://indiabus.aih2o.workers.dev/",
+      "status": "published \u00b7 GitHub Pages",
+      "url": "https://sanh2o.github.io/india-bus-atlas/",
       "path": "~/projects/TeraIndia/main/themes/bus/",
       "uses_layers": [
         "terrarium_z7 (143 tiles)",
@@ -166,8 +166,8 @@
       "id": "mahabus",
       "layer": "Transport & Mobility",
       "title": "MahaBus",
-      "status": "live \u00b7 GitHub Day 12",
-      "url": "https://mahabus.aih2o.workers.dev/",
+      "status": "published \u00b7 GitHub Pages",
+      "url": "https://sanh2o.github.io/mahabus-routes/",
       "path": "~/projects/TeraIndia/main/themes/bus/states/maharashtra/",
       "uses_layers": [
         "copernicus_glo30 (Western Ghats)",
@@ -233,8 +233,8 @@
       "id": "drought-interp-lab",
       "layer": "Water & Climate",
       "title": "DroughtInterpLab",
-      "status": "live \u00b7 Cloudflare + GitHub Pages",
-      "url": "https://drought-interp-lab.aih2o.workers.dev/",
+      "status": "published \u00b7 GitHub Pages",
+      "url": "https://sanh2o.github.io/drought-interp-lab/",
       "path": "~/projects/DroughtInterpLab/",
       "uses_layers": [
         "Spatial CV & conformal UQ benchmark"
@@ -287,7 +287,7 @@
       "layer": "Counterfactual Sandboxes",
       "title": "Western Ghats 20 km Tunnel Sandbox",
       "status": "live in IndiaGeoHarness",
-      "url": "https://india-geo-harness.aih2o.workers.dev/#transects",
+      "url": "https://sanh2o.github.io/india-geo-harness/#transects",
       "path": "~/projects/IndiaGeoHarness/",
       "uses_layers": [
         "copernicus_glo30",
@@ -300,7 +300,7 @@
       "layer": "Counterfactual Sandboxes",
       "title": "Desalination + Inland Trunk Pipe Lab",
       "status": "live in IndiaGeoHarness",
-      "url": "https://india-geo-harness.aih2o.workers.dev/#transects",
+      "url": "https://sanh2o.github.io/india-geo-harness/#transects",
       "path": "~/projects/IndiaGeoHarness/",
       "uses_layers": [
         "copernicus_glo30",
@@ -314,7 +314,7 @@
       "layer": "Counterfactual Sandboxes",
       "title": "Kutch-Rajasthan Reverse River & Desalination Study",
       "status": "live in IndiaGeoHarness",
-      "url": "https://india-geo-harness.aih2o.workers.dev/reverse-river/",
+      "url": "https://sanh2o.github.io/india-geo-harness/reverse-river/",
       "path": "~/projects/IndiaGeoHarness/",
       "uses_layers": [
         "copernicus_glo90",
@@ -322,6 +322,20 @@
         "imd_rain_temp"
       ],
       "notes": "Models 80%-cheaper SWRO/CCRO + Kutch solar + 4 low-head GJ->RJ reverse river spines + industry/urban viability."
+    },
+    {
+      "id": "civic-layers-v2",
+      "layer": "Civic Geospatial Transparency (v2)",
+      "title": "Civic Catchment Resolver, Video Corridors & Tender Pilot",
+      "status": "live in IndiaGeoHarness v2",
+      "url": "https://sanh2o.github.io/india-geo-harness/#civic",
+      "path": "~/projects/IndiaGeoHarness/",
+      "uses_layers": [
+        "datameet_maps (States/Districts/PC/AC/Divisions/SOI)",
+        "osm_spine",
+        "MargaGrid hubs"
+      ],
+      "notes": "Layer A official catchment & 'is NOT' resolver + open-data absence ledger; Layer C geostamped infra YouTube corridors; Layer B 1-source road tender pilot."
     }
   ]
 }

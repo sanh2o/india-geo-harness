@@ -3,7 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>IndiaGeoHarness · Pan-India DEM, OSM Spine &amp; Infrastructure Counterfactuals</title>
+  <title>IndiaGeoHarness · Pan-India DEM, Civic Catchment Resolver &amp; Infrastructure Spine</title>
+  <meta name="description" content="Open static geospatial harness for India: Official Catchment & 'Is Not' Resolver (DataMeet + OSM), geostamped infrastructure YouTube corridors, neutral road tender pilot, Copernicus GLO-30/90 DEMs, and counterfactual transects.">
+  <link rel="canonical" href="https://sanh2o.github.io/india-geo-harness/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://sanh2o.github.io/india-geo-harness/">
+  <meta property="og:title" content="IndiaGeoHarness · Pan-India DEM, Civic Catchment Resolver &amp; Infrastructure Spine">
+  <meta property="og:description" content="Inspect official Indian catchments vs. adjacent exclusions and open-data gaps, geostamped infrastructure video corridors, neutral public works tender pilots, and Copernicus 30m/90m elevation profiles.">
+  <meta property="og:image" content="https://sanh2o.github.io/india-geo-harness/og-card.png">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="styles.css">
   <script src="vendor/d3.v7.min.js"></script>
 </head>
@@ -12,20 +20,21 @@
     <div class="wrap">
       <div class="masthead-top">
         <div>
-          <div class="kicker">IndiaGeoHarness · Non-Destructive Base-Layer Spine</div>
-          <h1>Pan-India DEM, OSM Corridor Spine &amp; Counterfactual Twin</h1>
+          <div class="kicker">IndiaGeoHarness v2 · Open Geospatial &amp; Civic Transparency Spine</div>
+          <h1>Pan-India DEM, Civic Catchment Resolver &amp; Corridor Twin</h1>
           <p class="subtitle">
-            Unified open geospatial foundation — 100% India Copernicus GLO-90 (90 m), Western Ghats GLO-30 (30 m),
-            single-pass OSM built-environment Parquet spine, IMD climate grids, and DataMeet districts — linked
-            without disturbing published or scheduled projects.
+            Static open-data geospatial harness uniting Copernicus GLO-90/GLO-30 DEMs, DataMeet official catchments
+            (&ldquo;IS IN&rdquo;, &ldquo;IS NOT IN&rdquo; &amp; open-data absence maps), OSM infrastructure corridors,
+            geostamped video corridor slots, neutral road tender pilots, and counterfactual engineering transects.
           </p>
         </div>
         <div class="mono" style="font-size:12px;color:#9CC7C4">
-          Copernicus DEM + OSM India + IMD
+          DataMeet + OSM India + Copernicus DEM + IMD
         </div>
       </div>
       <nav class="tabs" aria-label="Primary views">
-        <button class="tab-btn active" data-tab="transects">DEM &amp; Tunnel/Pipe Lab</button>
+        <button class="tab-btn active" data-tab="civic">Civic Layers (Catchment &middot; Corridors &middot; Tenders)</button>
+        <button class="tab-btn" data-tab="transects">DEM &amp; Tunnel/Pipe Lab</button>
         <button class="tab-btn" data-tab="reverse-river">Kutch&ndash;Rajasthan Reverse River</button>
         <a class="tab-btn" href="reverse-river/" style="text-decoration:none;border-color:rgba(156,199,196,0.55)">Dedicated Kutch&ndash;RJ Dashboard &rarr;</a>
         <button class="tab-btn" data-tab="layers">Base Layers &amp; OSM Spine</button>
@@ -37,7 +46,185 @@
   <main class="wrap">
     <section class="kpi-strip" id="kpi-strip"></section>
 
-    <section id="tab-transects" class="panel active">
+    <section id="tab-civic" class="panel active">
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <div class="eyebrow">Layer A &middot; Official Catchment &amp; Jurisdiction Resolver</div>
+            <h2>Whose Catchment Is It &mdash; and Whose Is It NOT?</h2>
+            <p class="lead">
+              Click anywhere on the India vector/OSM map, enter any <code class="mono">lat, lon</code>, or select a civic landmark to inspect
+              which open-data jurisdictions contain it, which neighboring boundaries explicitly exclude it, and which civic layers are absent from public open data.
+            </p>
+          </div>
+          <div class="civic-jump-links">
+            <a class="pill" href="#civic-corridors">Layer C: Video Corridors</a>
+            <a class="pill" href="#civic-tenders">Layer B: Tender Pilot</a>
+            <a class="pill" href="#civic-contribute">Contribute via GitHub</a>
+          </div>
+        </div>
+
+        <div class="civic-toolbar">
+          <div class="civic-toolbar-group">
+            <label for="civic-landmark-select" class="mono toolbar-label">Landmark:</label>
+            <select id="civic-landmark-select" class="civic-select" aria-label="Select civic landmark"></select>
+          </div>
+          <div class="civic-toolbar-group">
+            <label for="civic-lat-input" class="mono toolbar-label">Lat / Lon:</label>
+            <input id="civic-lat-input" class="civic-input" type="number" step="0.0001" value="18.9700" aria-label="Latitude">
+            <input id="civic-lon-input" class="civic-input" type="number" step="0.0001" value="73.0300" aria-label="Longitude">
+            <button id="civic-resolve-btn" class="pill active" type="button">Resolve Pin</button>
+          </div>
+          <div class="civic-toolbar-group">
+            <label class="toggle-chip"><input type="checkbox" id="toggle-districts" checked> Districts (641)</label>
+            <label class="toggle-chip"><input type="checkbox" id="toggle-pcs"> Lok Sabha PCs (543)</label>
+            <label class="toggle-chip"><input type="checkbox" id="toggle-corridors" checked> Video Corridors (8)</label>
+            <label class="toggle-chip"><input type="checkbox" id="toggle-tenders" checked> Tender Pins (6)</label>
+            <label class="toggle-chip"><input type="checkbox" id="toggle-osm-tiles"> OSM Tiles (online)</label>
+          </div>
+        </div>
+
+        <div class="civic-grid">
+          <div class="civic-map-wrap">
+            <div class="civic-map-stage" id="civic-map-stage">
+              <canvas id="civic-osm-canvas" width="680" height="720"></canvas>
+              <svg id="civic-map-svg" viewBox="0 0 680 720" aria-label="Interactive India Civic Catchment Map"></svg>
+              <div class="map-zoom-controls">
+                <button id="civic-zoom-in" type="button" title="Zoom in">+</button>
+                <button id="civic-zoom-out" type="button" title="Zoom out">&minus;</button>
+                <button id="civic-zoom-reset" type="button" title="Reset view">India</button>
+              </div>
+              <div class="map-legend">
+                <span><i class="swatch swatch-in"></i> IS IN District</span>
+                <span><i class="swatch swatch-not"></i> IS NOT IN Neighbor</span>
+                <span><i class="swatch swatch-corr"></i> Video Corridor</span>
+                <span><i class="swatch swatch-tender"></i> Tender Pilot Pin</span>
+              </div>
+            </div>
+            <div class="readout-bar">
+              <span id="civic-hover-readout">Hover map to inspect District &amp; State; click anywhere to resolve catchment</span>
+              <span id="civic-pin-readout">Pin: 18.9700&deg;N, 73.0300&deg;E</span>
+            </div>
+          </div>
+
+          <div class="civic-inspector" id="civic-inspector">
+            <div class="inspector-head">
+              <div>
+                <div class="mono" style="font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:0.06em" id="ci-subtitle">Resolved Civic Pin</div>
+                <h3 id="ci-title" style="margin:2px 0 0;font:600 20px/1.2 var(--serif)">Loading Layer A index&hellip;</h3>
+              </div>
+              <span class="badge" id="ci-match-badge">Exact Polygon</span>
+            </div>
+            <p class="ci-why" id="ci-why"></p>
+
+            <div class="ci-section">
+              <div class="ci-section-title teal">1. IS IN &mdash; Official Open-Data Catchments</div>
+              <div class="ci-kv-grid" id="ci-is-in"></div>
+            </div>
+
+            <div class="ci-section">
+              <div class="ci-section-title terra">2. IS NOT IN &mdash; Adjacent Excluded Catchments</div>
+              <div id="ci-is-not-in"></div>
+            </div>
+
+            <div class="ci-section">
+              <div class="ci-section-title indigo">3. Nearest Open Infrastructure Context (OSM Spine + MargaGrid)</div>
+              <div id="ci-infra"></div>
+            </div>
+
+            <div class="callout warn" id="ci-caveats"></div>
+            <div class="ci-actions">
+              <a class="pill" id="ci-issue-link" href="https://github.com/sanh2o/india-geo-harness/issues/new?template=catchment_correction.yml" target="_blank" rel="noopener">Report Boundary Correction (GitHub Issue) &rarr;</a>
+              <span class="mono" style="font-size:11.5px;color:var(--muted)" id="ci-cli-hint"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <div class="eyebrow">Absence Map &middot; Explicit Open-Data Coverage Gaps</div>
+            <h2>Missing in Open Public Data &mdash; NOT Guessed</h2>
+            <p class="lead">
+              A trustworthy civic resolver refuses to fabricate boundaries absent from pan-India open records. These six critical
+              local jurisdictions are explicitly flagged as missing until authoritative open polygons exist.
+            </p>
+          </div>
+          <span class="badge bad">Official &ne; Real World</span>
+        </div>
+        <div class="absence-grid" id="civic-absence-grid"></div>
+      </div>
+
+      <div class="card" id="civic-corridors">
+        <div class="card-head">
+          <div>
+            <div class="eyebrow">Layer C &middot; Geostamped Infrastructure YouTube Corridors</div>
+            <h2>Infrastructure Corridor Video Catalog (Seed Slots &amp; Creator Attribution)</h2>
+            <p class="lead">
+              Maps public Indian infrastructure corridors to creator-attributed aerial/ground progress footage over OSM coordinates and Layer A catchments.
+              Outward YouTube links &amp; timestamps only &mdash; <strong>zero creator video files downloaded or rehosted</strong>.
+            </p>
+          </div>
+          <a class="pill active" href="https://github.com/sanh2o/india-geo-harness/issues/new?template=corridor_video_pin.yml" target="_blank" rel="noopener">Pin Verified YouTube Video ID &rarr;</a>
+        </div>
+        <div class="callout" id="corridor-policy-banner"></div>
+        <div class="pill-bar" id="corridor-creator-filters" style="margin-top:12px"></div>
+        <div class="corridor-grid" id="corridor-cards"></div>
+      </div>
+
+      <div class="card" id="civic-tenders">
+        <div class="card-head">
+          <div>
+            <div class="eyebrow">Layer B &middot; 1-Source Public Works &amp; Road Tender Pilot</div>
+            <h2 id="tender-pilot-title">Public Works &amp; Road Tender Pilot</h2>
+            <p class="lead" id="tender-pilot-lead"></p>
+          </div>
+          <a class="pill active" href="https://github.com/sanh2o/india-geo-harness/issues/new?template=tender_record.yml" target="_blank" rel="noopener">Submit Verified Public NIT &rarr;</a>
+        </div>
+        <div class="callout warn" id="tender-framing-banner"></div>
+        <div class="confidence-legend" id="tender-confidence-legend"></div>
+        <div style="overflow-x:auto;margin-top:12px">
+          <table id="tender-pilot-table">
+            <thead>
+              <tr>
+                <th>Slot / Tender ID</th>
+                <th>Corridor &amp; Pin</th>
+                <th>Layer A Catchment</th>
+                <th>Agency</th>
+                <th>Quoted / Est. &#8377;</th>
+                <th>Geocoding Confidence</th>
+                <th>Official Portal &amp; Action</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card" id="civic-contribute">
+        <div class="card-head">
+          <div>
+            <div class="eyebrow">Vetted Contribution Loop &amp; Data Provenance</div>
+            <h2>GitHub Issue Review Gate &amp; Open-Data Citations</h2>
+            <p class="lead">
+              Every community correction, YouTube timestamp pin, or public tender record enters via structured GitHub Issue Forms and requires human review before merging to GitHub Pages. No unvetted public upload backend.
+            </p>
+          </div>
+        </div>
+        <div class="proj-grid" id="civic-issue-forms"></div>
+        <div style="overflow-x:auto;margin-top:16px">
+          <table id="civic-sources-table">
+            <thead>
+              <tr><th>Layer</th><th>Source Dataset</th><th>Snapshot Vintage</th><th>License</th></tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="tab-transects" class="panel">
       <div class="card">
         <div class="card-head">
           <div>
@@ -217,5 +404,6 @@
   </footer>
 
   <script src="app.js"></script>
+  <script src="civic.js"></script>
 </body>
 </html>

@@ -36,6 +36,9 @@
     else if (h === "tab-architecture" || h === "arch" || h === "architecture") activateTab("architecture");
     else if (h === "tab-reverse-river" || h === "reverse-river") activateTab("reverse-river");
     else if (h === "tab-transects" || h === "transects") activateTab("transects");
+    else if (h === "tab-civic" || h === "civic" || h === "catchment" || h === "civic-corridors" || h === "civic-tenders" || h === "civic-contribute") {
+      activateTab("civic");
+    }
   }
   window.addEventListener("hashchange", syncHash);
   syncHash();

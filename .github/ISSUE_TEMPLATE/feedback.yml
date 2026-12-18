@@ -1,0 +1,32 @@
+name: "Methodology, Corridor Proposal or General Feedback"
+description: "Suggest a new corridor, critique DEM/catchment methodology, or report a bug in IndiaGeoHarness."
+title: "[Feedback] "
+labels: ["feedback"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: "Area"
+      options:
+        - "Layer A — Catchment & Jurisdiction Resolver"
+        - "Layer B — Public Works Tender Pilot"
+        - "Layer C — Infrastructure Video Corridors"
+        - "DEM & Engineering Transect Lab"
+        - "Kutch–Rajasthan Reverse River Study"
+        - "General UX / Documentation / Open-Data Citations"
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: "Details, Sources or Repro Steps"
+      description: "Share your idea, methodology critique, or bug report."
+    validations:
+      required: true
+  - type: input
+    id: reference_url
+    attributes:
+      label: "Optional Reference Link"
+      placeholder: "https://..."
+    validations:
+      required: false

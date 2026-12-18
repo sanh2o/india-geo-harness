@@ -1,0 +1,937 @@
+{
+  "schema_version": "2.0.0",
+  "generated_utc": "2026-12-18T16:45:16Z",
+  "attribution_policy": "Outward YouTube links, timestamps, corridor coordinates, and creator attribution ONLY. IndiaGeoHarness never downloads, mirrors, or rehosts creator video files. All unverified seed slots carry status='seed_corridor_slot' and verified=false until a human reviewer pins a verified YouTube video ID.",
+  "summary": {
+    "corridor_count": 8,
+    "slot_count": 24,
+    "verified_video_pins": 0,
+    "seed_slots_awaiting_pin": 24
+  },
+  "creators": [
+    {
+      "id": "droneman",
+      "name": "Droneman",
+      "focus": "High-resolution aerial drone updates across Mumbai Coastal Road, Atal Setu (MTHL), Navi Mumbai Airport, Mumbai-Pune Missing Link, and expressways.",
+      "discovery_url": "https://www.youtube.com/results?search_query=Droneman+Mumbai+infrastructure+drone"
+    },
+    {
+      "id": "jaideep_kane",
+      "name": "Jaideep Kane",
+      "focus": "Ground & corridor documentation across Maharashtra highways (Mumbai-Goa NH-66, Samruddhi Mahamarg, Mumbai transit & coastal infrastructure).",
+      "discovery_url": "https://www.youtube.com/results?search_query=Jaideep+Kane+infrastructure+highway"
+    },
+    {
+      "id": "saurabh_raut",
+      "name": "Saurabh Raut",
+      "focus": "Indian Railways, Mumbai-Ahmedabad High-Speed Rail (MAHSR Bullet Train), viaducts, and rail corridor engineering trackers.",
+      "discovery_url": "https://www.youtube.com/results?search_query=Saurabh+Raut+bullet+train+railway"
+    },
+    {
+      "id": "rs_live",
+      "name": "RS Live",
+      "focus": "Pan-India 4K aerial corridor logs across Delhi-Mumbai Expressway, MAHSR Bullet Train, Atal Setu, Samruddhi Mahamarg, and expressway megaprojects.",
+      "discovery_url": "https://www.youtube.com/results?search_query=RS+Live+expressway+drone+update"
+    },
+    {
+      "id": "open_community_slot",
+      "name": "Open Regional Creator Slot",
+      "focus": "Awaiting vetted local creator attribution and verified YouTube timestamp pins via GitHub Issue review.",
+      "discovery_url": "https://www.youtube.com/results?search_query=India+infrastructure+drone+progress"
+    }
+  ],
+  "corridors": [
+    {
+      "id": "mumbai-coastal-road",
+      "name": "Mumbai Coastal Road (Phase 1 & Bandra Connector)",
+      "mode": "coastal_highway",
+      "agency": "BMC (Brihanmumbai Municipal Corporation)",
+      "states": [
+        "Maharashtra"
+      ],
+      "length_km": 10.6,
+      "color": "#1A6B6D",
+      "geometry": [
+        [
+          72.823,
+          18.9438
+        ],
+        [
+          72.8118,
+          18.9605
+        ],
+        [
+          72.8058,
+          18.976
+        ],
+        [
+          72.8125,
+          18.9945
+        ],
+        [
+          72.8162,
+          19.0176
+        ],
+        [
+          72.8185,
+          19.0355
+        ]
+      ],
+      "video_slots": [
+        {
+          "slot_id": "mcr-01",
+          "corridor_id": "mumbai-coastal-road",
+          "segment_title": "Marine Drive Portal & Twin Tunnel Entry",
+          "lat": 18.9438,
+          "lon": 72.823,
+          "creator_id": "droneman",
+          "creator_name": "Droneman",
+          "status": "seed_corridor_slot",
+          "verified": false,
+          "youtube_video_id": null,
+          "watch_url": null,
+          "timestamp_sec": null,
+          "capture_date": null,
+          "upload_date": null,
+          "search_discovery_url": "https://www.youtube.com/results?search_query=Droneman+Mumbai+Coastal+Road+Marine+Drive+tunnel",
+          "pin_issue_url": "https://github.com/sanh2o/india-geo-harness/issues/new?template=corridor_video_pin.yml&title=%5BVideo+Pin%5D+Mumbai+Coastal+Road+%28Phase+1+%26+Bandra+Connector%29+%E2%80%94+Marine+Drive+Portal+%26+Twin+Tunnel+Entry",
+          "catchment_anchor": {
+            "state": "Maharashtra",
+            "district_2011": "Mumbai",
+            "pc_2019": "Mumbai South",
+            "soi_50k": "E43G13"
+          }
+        },
+        {
+          "slot_id": "mcr-02",
+          "corridor_id": "mumbai-coastal-road",
+          "segment_title": "Haji Ali Interchange & Reclaimed Promenade",
+          "lat": 18.9827,
+          "lon": 72.809,
+          "creator_id": "droneman",
+          "creator_name": "Droneman",
+          "status": "seed_corridor_slot",
+          "verified": false,
+          "youtube_video_id": null,
+          "watch_url": null,
+          "timestamp_sec": null,
+          "capture_date": null,
+          "upload_date": null,
+          "search_discovery_url": "https://www.youtube.com/results?search_query=Droneman+Mumbai+Coastal+Road+Haji+Ali+interchange",
+          "pin_issue_url": "https://github.com/sanh2o/india-geo-harness/issues/new?template=corridor_video_pin.yml&title=%5BVideo+Pin%5D+Mumbai+Coastal+Road+%28Phase+1+%26+Bandra+Connector%29+%E2%80%94+Haji+Ali+Interchange+%26+Reclaimed+Promenade",
+          "catchment_anchor": {
+            "state": null,
+            "district_2011": "Mumbai",
+            "pc_2019": null,
+            "soi_50k": "E43G13"
+          }
+        },
+        {
+          "slot_id": "mcr-03",
+          "corridor_id": "mumbai-coastal-road",
+          "segment_title": "Worli Sea Face Arch Bridge & BWSL Connector",
+          "lat": 19.0176,
+          "lon": 72.8162,
+          "creator_id": "jaideep_kane",
+          "creator_name": "Jaideep Kane",
+          "status": "seed_corridor_slot",
+          "verified": false,
+          "youtube_video_id": null,
+          "watch_url": null,
+          "timestamp_sec": null,
+          "capture_date": null,
+          "upload_date": null,
+          "search_discovery_url": "https://www.youtube.com/results?search_query=Jaideep+Kane+Mumbai+Coastal+Road+Worli+connector",
+          "pin_issue_url": "https://github.com/sanh2o/india-geo-harness/issues/new?template=corridor_video_pin.yml&title=%5BVideo+Pin%5D+Mumbai+Coastal+Road+%28Phase+1+%26+Bandra+Connector%29+%E2%80%94+Worli+Sea+Face+Arch+Bridge+%26+BWSL+Connector",
+          "catchment_anchor": {
+            "state": "Maharashtra",
+            "district_2011": "Mumbai",
+            "pc_2019": "Mumbai South",
+            "soi_50k": "E43A16"
+          }
+        }
+      ]
+    },
+    {
+      "id": "atal-setu-mthl",
+      "name": "Atal Setu (Mumbai Trans Harbour Link / MTHL)",
+      "mode": "sea_bridge",
+      "agency": "MMRDA (Mumbai Metropolitan Region Development Authority)",
+      "states": [
+        "Maharashtra"
+      ],
+      "length_km": 21.8,
+      "color": "#445B7E",
+      "geometry": [
+        [
+          72.856,
+          19.0005
+        ],
+        [
+          72.905,
+          18.9875
+        ],
+        [
+          72.961,
+          18.975
+        ],
+        [
+          73.012,
+          18.969
+        ],
+        [
+          73.046,
+          18.9615
+        ]
+      ],
+      "video_slots": [
+        {
+          "slot_id": "mthl-01",
+          "corridor_id": "atal-setu-mthl",
+          "segment_title": "Sewri Interchange & Eastern Freeway Ramp",
+          "lat": 19.0005,
+          "lon": 72.856,
+          "creator_id": "droneman",
+          "creator_name": "Droneman",
+          "status": "seed_corridor_slot",
+          "verified": false,
+          "youtube_video_id": null,
+          "watch_url": null,
+          "timestamp_sec": null,
+          "capture_date": null,
+          "upload_date": null,
+          "search_discovery_url": "https://www.youtube.com/results?search_query=Droneman+Atal+Setu+MTHL+Sewri+interchange",
+          "pin_issue_url": "https://github.com/sanh2o/india-geo-harness/issues/new?template=corridor_video_pin.yml&title=%5BVideo+Pin%5D+Atal+Setu+%28Mumbai+Trans+Harbour+Link+%2F+MTHL%29+%E2%80%94+Sewri+Interchange+%26+Eastern+Freeway+Ramp",
+          "catchment_anchor": {
+            "state": "Maharashtra",
+            "district_2011": "Mumbai",
+            "pc_2019": "Mumbai South",
+            "soi_50k": "E43A16"
+          }
+        },
+        {
+          "slot_id": "mthl-02",
+          "corridor_id": "atal-setu-mthl",
+          "segment_title": "Thane Creek Orthotropic Steel Deck Span",
+          "lat": 18.981,
+          "lon": 72.933,
+          "creator_id": "rs_live",
+          "creator_name": "RS Live",
+          "status": "seed_corridor_slot",
+          "verified": false,
+          "youtube_video_id": null,
+          "watch_url": null,
+          "timestamp_sec": null,
+          "capture_date": null,
+          "upload_date": null,
+          "search_discovery_url": "https://www.youtube.com/results?search_query=RS+Live+Atal+Setu+MTHL+sea+bridge",
+          "pin_issue_url": "https://github.com/sanh2o/india-geo-harness/issues/new?template=corridor_video_pin.yml&title=%5BVideo+Pin%5D+Atal+Setu+%28Mumbai+Trans+Harbour+Link+%2F+MTHL%29+%E2%80%94+Thane+Creek+Orthotropic+Steel+Deck+Span",
+          "catchment_anchor": {
+            "state": "Maharashtra",
+            "district_2011": "Raigarh",
+            "pc_2019": null,
+            "soi_50k": "E43G13"
+          }
+        },
+        {
+          "slot_id": "mthl-03",
+          "corridor_id": "atal-setu-mthl",
+          "segment_title": "Ulwe / Chirle Navi Mumbai Landing & NMIA Link",
+          "lat": 18.969,
+          "lon": 73.018,
+          "creator_id": "droneman",
+          "creator_name": "Droneman",
+          "status": "seed_corridor_slot",
+          "verified": false,
+          "youtube_video_id": null,
+          "watch_url": null,
+          "timestamp_sec": null,
+          "capture_date": null,
+          "upload_date": null,
+          "search_discovery_url": "https://www.youtube.com/results?search_query=Droneman+Atal+Setu+Chirle+Ulwe+Navi+Mumbai",
+          "pin_issue_url": "https://github.com/sanh2o/india-geo-harness/issues/new?template=corridor_video_pin.yml&title=%5BVideo+Pin%5D+Atal+Setu+%28Mumbai+Trans+Harbour+Link+%2F+MTHL%29+%E2%80%94+Ulwe+%2F+Chirle+Navi+Mumbai+Landing+%26+NMIA+Link",
+          "catchment_anchor": {
+            "state": "Maharashtra",
+            "district_2011": "Raigarh",
+            "pc_2019": "Maval",
+            "soi_50k": "E43H01"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mahsr-bullet-train",
+      "name": "Mumbai\u2013Ahmedabad High-Speed Rail (MAHSR Bullet Train)",
+      "mode": "high_speed_rail",
+      "agency": "NHSRCL (National High Speed Rail Corporation Ltd)",
+      "states": [
+        "Maharashtra",
+        "Gujarat",
+        "Dadra & Nagar Haveli"
+      ],
+      "length_km": 508.0,
+      "color": "#C0553A",
+      "geometry": [
+        [
+          72.8685,
+          19.0655
+        ],
+        [
+          72.996,
+          19.168
+        ],
+        [
+          72.832,
+          19.46
+        ],
+        [
+          72.93,
+          20.38
+        ],
+        [
+          72.89,
+          21.17
+        ],
+        [
+          73.18,
+          22.31
+        ],
+        [
+          72.587,
+          23.076
+        ]
+      ],
+      "video_slots": [
+        {
+          "slot_id": "mahsr-01",
+          "corridor_id": "mahsr-bullet-train",
+          "segment_title": "BKC Underground Station Box & Shilphata Tunnel Shaft",
+          "lat": 19.0655,
+          "lon": 72.8685,
+          "creator_id": "saurabh_raut",
+          "creator_name": "Saurabh Raut",
+          "status": "seed_corridor_slot",
+          "verified": false,
+          "youtube_video_id": null,
+          "watch_url": null,
+          "timestamp_sec": null,
+          "capture_date": null,
+          "upload_date": null,
+          "search_discovery_url": "https://www.youtube.com/results?search_query=Saurabh+Raut+MAHSR+BKC+Shilphata+tunnel",
+          "pin_issue_url": "https://github.com/sanh2o/india-geo-harness/issues/new?template=corridor_video_pin.yml&title=%5BVideo+Pin%5D+Mumbai%E2%80%93Ahmedabad+High-Speed+Rail+%28MAHSR+Bullet+Train%29+%E2%80%94+BKC+Underground+Station+Box+%26+Shilphata+Tunnel+Shaft",
+          "catchment_anchor": {
+            "state": "Maharashtra",
+            "district_2011": "Mumbai Suburban",
+            "pc_2019": "Mumbai North Central",
+            "soi_50k": "E43A16"
+          }
+        },
+        {
+          "slot_id": "mahsr-02",
+          "corridor_id": "mahsr-bullet-train",
+          "segment_title": "Thane Creek 21 km Undersea Tunnel Corridor",
+          "lat": 19.168,
+          "lon": 72.996,
+          "creator_id": "droneman",
+          "creator_name": "Droneman",
+          "status": "seed_corridor_slot",
+          "verified": false,
+          "youtube_video_id": null,
+          "watch_url": null,
+          "timestamp_sec": null,
+          "capture_date": null,
+          "upload_date": null,
+          "search_discovery_url": "https://www.youtube.com/results?search_query=Droneman+bullet+train+Thane+Creek+undersea+tunnel",
+          "pin_issue_url": "https://github.com/sanh2o/india-geo-harness/issues/new?template=corridor_video_pin.yml&title=%5BVideo+Pin%5D+Mumbai%E2%80%93Ahmedabad+High-Speed+Rail+%28MAHSR+Bullet+Train%29+%E2%80%94+Thane+Creek+21+km+Undersea+Tunnel+Corridor",
+          "catchment_anchor": {
+            "state": "Maharashtra",
+            "district_2011": "Thane",
+            "pc_2019": "Thane",
+            "soi_50k": "E43A16"
+          }
+        },
+        {
+          "slot_id": "mahsr-03",
+          "corridor_id": "mahsr-bullet-train",
+          "segment_title": "Surat\u2013Bilimora Viaduct & Narmada River Bridge",
+          "lat": 21.17,
+          "lon": 72.89,
+          "creator_id": "saurabh_raut",
+          "creator_name": "Saurabh Raut",
+          "status": "seed_corridor_slot",
+          "verified": false,
+          "youtube_video_id": null,
+          "watch_url": null,
+          "timestamp_sec": null,
+          "capture_date": null,
+          "upload_date": null,
+          "search_discovery_url": "https://www.youtube.com/results?search_query=Saurabh+Raut+Surat+Bilimora+bullet+train+viaduct",
+          "pin_issue_url": "https://github.com/sanh2o/india-geo-harness/issues/new?template=corridor_video_pin.yml&title=%5BVideo+Pin%5D+Mumbai%E2%80%93Ahmedabad+High-Speed+Rail+%28MAHSR+Bullet+Train%29+%E2%80%94+Surat%E2%80%93Bilimora+Viaduct+%26+Narmada+River+Bridge",
+          "catchment_anchor": {
+            "state": "Gujarat",
+            "district_2011": "Surat",
+            "pc_2019": "Bardoli",
+            "soi_50k": "F43M16"
+          }
+        },
+        {
+          "slot_id": "mahsr-04",
+          "corridor_id": "mahsr-bullet-train",
+          "segment_title": "Sabarmati Multimodal Hub Terminal, Ahmedabad",
+          "lat": 23.076,
+          "lon": 72.587,
+          "creator_id": "rs_live",
+          "creator_name": "RS Live",
+          "status": "seed_corridor_slot",
+          "verified": false,
+          "youtube_video_id": null,
+          "watch_url": null,
+          "timestamp_sec": null,
+          "capture_date": null,
+          "upload_date": null,
+          "search_discovery_url": "https://www.youtube.com/results?search_query=RS+Live+Sabarmati+bullet+train+hub",
+          "pin_issue_url": "https://github.com/sanh2o/india-geo-harness/issues/new?template=corridor_video_pin.yml&title=%5BVideo+Pin%5D+Mumbai%E2%80%93Ahmedabad+High-Speed+Rail+%28MAHSR+Bullet+Train%29+%E2%80%94+Sabarmati+Multimodal+Hub+Terminal%2C+Ahmedabad",
+          "catchment_anchor": {
+            "state": "Gujarat",
+            "district_2011": "Ahmadabad",
+            "pc_2019": "Ahmedabad West",
+            "soi_50k": "F43A12"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mumbai-pune-missing-link",
+      "name": "Mumbai\u2013Pune Expressway Missing Link (Khopoli\u2013Kusgaon)",
+      "mode": "tunnel_missing_link",
+      "agency": "MSRDC (Maharashtra State Road Development Corporation)",
+      "states": [
+        "Maharashtra"
+      ],
+      "length_km": 13.3,
+      "color": "#B58129",
+      "geometry": [
+        [
+          73.32,
+          18.798
+        ],
+        [
+          73.356,
+          18.774
+        ],
+        [
+          73.395,
+          18.758
+        ],
+        [
+          73.438,
+          18.751
+        ]
+      ],
+      "video_slots": [
+        {
+          "slot_id": "mpml-01",
+          "corridor_id": "mumbai-pune-missing-link",
+          "segment_title": "Khopoli Exit Portal & Twin 8.9 km Sahyadri Tunnel",
+          "lat": 18.792,
+          "lon": 73.332,
+          "creator_id": "droneman",
+          "creator_name": "Droneman",
+          "status": "seed_corridor_slot",
+          "verified": false,
+          "youtube_video_id": null,
+          "watch_url": null,
+          "timestamp_sec": null,
+          "capture_date": null,
+          "upload_date": null,
+          "search_discovery_url": "https://www.youtube.com/results?search_query=Droneman+Mumbai+Pune+Missing+Link+tunnel",
+          "pin_issue_url": "https://github.com/sanh2o/india-geo-harness/issues/new?template=corridor_video_pin.yml&title=%5BVideo+Pin%5D+Mumbai%E2%80%93Pune+Expressway+Missing+Link+%28Khopoli%E2%80%93Kusgaon%29+%E2%80%94+Khopoli+Exit+Portal+%26+Twin+8.9+km+Sahyadri+Tunnel",
+          "catchment_anchor": {
+            "state": "Maharashtra",
+            "district_2011": "Raigarh",
+            "pc_2019": "Maval",
+            "soi_50k": "E43H05"
+          }
+        },
+        {
+          "slot_id": "mpml-02",
+          "corridor_id": "mumbai-pune-missing-link",
+          "segment_title": "Tiger Valley Cable-Stayed Viaduct (Bor Ghat Bypass)",
+          "lat": 18.765,
+          "lon": 73.378,
+          "creator_id": "jaideep_kane",
+          "creator_name": "Jaideep Kane",
+          "status": "seed_corridor_slot",
+          "verified": false,
+          "youtube_video_id": null,
+          "watch_url": null,
+          "timestamp_sec": null,
+          "capture_date": null,
+          "upload_date": null,
+          "search_discovery_url": "https://www.youtube.com/results?search_query=Jaideep+Kane+Mumbai+Pune+Missing+Link+cable+stayed+bridge",
+          "pin_issue_url": "https://github.com/sanh2o/india-geo-harness/issues/new?template=corridor_video_pin.yml&title=%5BVideo+Pin%5D+Mumbai%E2%80%93Pune+Expressway+Missing+Link+%28Khopoli%E2%80%93Kusgaon%29+%E2%80%94+Tiger+Valley+Cable-Stayed+Viaduct+%28Bor+Ghat+Bypass%29",
+          "catchment_anchor": {
+            "state": "Maharashtra",
+            "district_2011": "Pune",
+            "pc_2019": "Maval",
+            "soi_50k": "E43H05"
+          }
+        },
+        {
+          "slot_id": "mpml-03",
+          "corridor_id": "mumbai-pune-missing-link",
+          "segment_title": "Kusgaon / Lonavala Eastern Merge",
+          "lat": 18.751,
+          "lon": 73.438,
+          "creator_id": "droneman",
+          "creator_name": "Droneman",
+          "status": "seed_corridor_slot",
+          "verified": false,
+          "youtube_video_id": null,
+          "watch_url": null,
+          "timestamp_sec": null,
+          "capture_date": null,
+          "upload_date": null,
+          "search_discovery_url": "https://www.youtube.com/results?search_query=Droneman+Mumbai+Pune+Missing+Link+Kusgaon",
+          "pin_issue_url": "https://github.com/sanh2o/india-geo-harness/issues/new?template=corridor_video_pin.yml&title=%5BVideo+Pin%5D+Mumbai%E2%80%93Pune+Expressway+Missing+Link+%28Khopoli%E2%80%93Kusgaon%29+%E2%80%94+Kusgaon+%2F+Lonavala+Eastern+Merge",
+          "catchment_anchor": {
+            "state": "Maharashtra",
+            "district_2011": "Pune",
+            "pc_2019": "Maval",
+            "soi_50k": "E43H05"
+          }
+        }
+      ]
+    },
+    {
+      "id": "samruddhi-mahamarg",
+      "name": "Samruddhi Mahamarg (Mumbai\u2013Nagpur Expressway ME-2)",
+      "mode": "expressway",
+      "agency": "MSRDC",
+      "states": [
+        "Maharashtra"
+      ],
+      "length_km": 701.0,
+      "color": "#4B7957",
+      "geometry": [
+        [
+          73.175,
+          19.345
+        ],
+        [
+          73.56,
+          19.7
+        ],
+        [
+          74.47,
+          19.77
+        ],
+        [
+          75.34,
+          19.88
+        ],
+        [
+          76.68,
+          20.36
+        ],
+        [
+          77.77,
+          20.89
+        ],
+        [
+          79.045,
+          21.055
+        ]
+      ],
+      "video_slots": [
+        {
+          "slot_id": "sm-01",
+          "corridor_id": "samruddhi-mahamarg",
+          "segment_title": "Igatpuri\u2013Kasara Ghat 7.78 km Twin Tunnel & Viaduct",
+          "lat": 19.7,
+          "lon": 73.56,
+          "creator_id": "jaideep_kane",
+          "creator_name": "Jaideep Kane",
+          "status": "seed_corridor_slot",
+          "verified": false,
+          "youtube_video_id": null,
+          "watch_url": null,
+          "timestamp_sec": null,
+          "capture_date": null,
+          "upload_date": null,
+          "search_discovery_url": "https://www.youtube.com/results?search_query=Jaideep+Kane+Samruddhi+Mahamarg+Igatpuri+Kasara+tunnel",
+          "pin_issue_url": "https://github.com/sanh2o/india-geo-harness/issues/new?template=corridor_video_pin.yml&title=%5BVideo+Pin%5D+Samruddhi+Mahamarg+%28Mumbai%E2%80%93Nagpur+Expressway+ME-2%29+%E2%80%94+Igatpuri%E2%80%93Kasara+Ghat+7.78+km+Twin+Tunnel+%26+Viaduct",
+          "catchment_anchor": {
+            "state": "Maharashtra",
+            "district_2011": "Nashik",
+            "pc_2019": "Nashik",
+            "soi_50k": "E43B10"
+          }
+        },
+        {
+          "slot_id": "sm-02",
+          "corridor_id": "samruddhi-mahamarg",
+          "segment_title": "Amane / Thane Western Terminus Package",
+          "lat": 19.345,
+          "lon": 73.175,
+          "creator_id": "droneman",
+          "creator_name": "Droneman",
+          "status": "seed_corridor_slot",
+          "verified": false,
+          "youtube_video_id": null,
+          "watch_url": null,
+          "timestamp_sec": null,
+          "capture_date": null,
+          "upload_date": null,
+          "search_discovery_url": "https://www.youtube.com/results?search_query=Droneman+Samruddhi+Mahamarg+Amane+Igatpuri",
+          "pin_issue_url": "https://github.com/sanh2o/india-geo-harness/issues/new?template=corridor_video_pin.yml&title=%5BVideo+Pin%5D+Samruddhi+Mahamarg+%28Mumbai%E2%80%93Nagpur+Expressway+ME-2%29+%E2%80%94+Amane+%2F+Thane+Western+Terminus+Package",
+          "catchment_anchor": {
+            "state": "Maharashtra",
+            "district_2011": "Thane",
+            "pc_2019": "Bhiwandi",
+            "soi_50k": "E43B03"
+          }
+        },
+        {
+          "slot_id": "sm-03",
+          "corridor_id": "samruddhi-mahamarg",
+          "segment_title": "Nagpur MIHAN Zero-Mile Eastern Interchange",
+          "lat": 21.055,
+          "lon": 79.045,
+          "creator_id": "rs_live",
+          "creator_name": "RS Live",
+          "status": "seed_corridor_slot",
+          "verified": false,
+          "youtube_video_id": null,
+          "watch_url": null,
+          "timestamp_sec": null,
+          "capture_date": null,
+          "upload_date": null,
+          "search_discovery_url": "https://www.youtube.com/results?search_query=RS+Live+Samruddhi+Mahamarg+Nagpur",
+          "pin_issue_url": "https://github.com/sanh2o/india-geo-harness/issues/new?template=corridor_video_pin.yml&title=%5BVideo+Pin%5D+Samruddhi+Mahamarg+%28Mumbai%E2%80%93Nagpur+Expressway+ME-2%29+%E2%80%94+Nagpur+MIHAN+Zero-Mile+Eastern+Interchange",
+          "catchment_anchor": {
+            "state": "Maharashtra",
+            "district_2011": "Nagpur",
+            "pc_2019": "Ramtek",
+            "soi_50k": "F44N04"
+          }
+        }
+      ]
+    },
+    {
+      "id": "delhi-mumbai-expressway",
+      "name": "Delhi\u2013Mumbai Expressway (NE-4 Corridor)",
+      "mode": "expressway",
+      "agency": "NHAI (National Highways Authority of India)",
+      "states": [
+        "Haryana",
+        "Rajasthan",
+        "Madhya Pradesh",
+        "Gujarat",
+        "Maharashtra"
+      ],
+      "length_km": 1350.0,
+      "color": "#6D4C7D",
+      "geometry": [
+        [
+          77.07,
+          28.248
+        ],
+        [
+          76.33,
+          26.89
+        ],
+        [
+          75.86,
+          25.18
+        ],
+        [
+          74.63,
+          23.33
+        ],
+        [
+          73.18,
+          22.3
+        ],
+        [
+          72.99,
+          21.7
+        ],
+        [
+          72.88,
+          19.46
+        ]
+      ],
+      "video_slots": [
+        {
+          "slot_id": "dme-01",
+          "corridor_id": "delhi-mumbai-expressway",
+          "segment_title": "Sohna\u2013Dausa Operational Section & Interchange",
+          "lat": 27.6,
+          "lon": 76.85,
+          "creator_id": "rs_live",
+          "creator_name": "RS Live",
+          "status": "seed_corridor_slot",
+          "verified": false,
+          "youtube_video_id": null,
+          "watch_url": null,
+          "timestamp_sec": null,
+          "capture_date": null,
+          "upload_date": null,
+          "search_discovery_url": "https://www.youtube.com/results?search_query=RS+Live+Delhi+Mumbai+Expressway+Sohna+Dausa",
+          "pin_issue_url": "https://github.com/sanh2o/india-geo-harness/issues/new?template=corridor_video_pin.yml&title=%5BVideo+Pin%5D+Delhi%E2%80%93Mumbai+Expressway+%28NE-4+Corridor%29+%E2%80%94+Sohna%E2%80%93Dausa+Operational+Section+%26+Interchange",
+          "catchment_anchor": {
+            "state": "Rajasthan",
+            "district_2011": "Alwar",
+            "pc_2019": "Alwar",
+            "soi_50k": "G43E14"
+          }
+        },
+        {
+          "slot_id": "dme-02",
+          "corridor_id": "delhi-mumbai-expressway",
+          "segment_title": "Vadodara\u2013Bharuch\u2013Kim Gujarat Packages",
+          "lat": 22.0,
+          "lon": 73.08,
+          "creator_id": "rs_live",
+          "creator_name": "RS Live",
+          "status": "seed_corridor_slot",
+          "verified": false,
+          "youtube_video_id": null,
+          "watch_url": null,
+          "timestamp_sec": null,
+          "capture_date": null,
+          "upload_date": null,
+          "search_discovery_url": "https://www.youtube.com/results?search_query=RS+Live+Delhi+Mumbai+Expressway+Vadodara+Bharuch",
+          "pin_issue_url": "https://github.com/sanh2o/india-geo-harness/issues/new?template=corridor_video_pin.yml&title=%5BVideo+Pin%5D+Delhi%E2%80%93Mumbai+Expressway+%28NE-4+Corridor%29+%E2%80%94+Vadodara%E2%80%93Bharuch%E2%80%93Kim+Gujarat+Packages",
+          "catchment_anchor": {
+            "state": "Gujarat",
+            "district_2011": "Vadodara",
+            "pc_2019": "Bharuch",
+            "soi_50k": "F43N01"
+          }
+        },
+        {
+          "slot_id": "dme-03",
+          "corridor_id": "delhi-mumbai-expressway",
+          "segment_title": "Virar\u2013JNPT Maharashtra Spur Corridor",
+          "lat": 19.46,
+          "lon": 72.88,
+          "creator_id": "droneman",
+          "creator_name": "Droneman",
+          "status": "seed_corridor_slot",
+          "verified": false,
+          "youtube_video_id": null,
+          "watch_url": null,
+          "timestamp_sec": null,
+          "capture_date": null,
+          "upload_date": null,
+          "search_discovery_url": "https://www.youtube.com/results?search_query=Droneman+Delhi+Mumbai+Expressway+Virar+JNPT",
+          "pin_issue_url": "https://github.com/sanh2o/india-geo-harness/issues/new?template=corridor_video_pin.yml&title=%5BVideo+Pin%5D+Delhi%E2%80%93Mumbai+Expressway+%28NE-4+Corridor%29+%E2%80%94+Virar%E2%80%93JNPT+Maharashtra+Spur+Corridor",
+          "catchment_anchor": {
+            "state": "Maharashtra",
+            "district_2011": "Thane",
+            "pc_2019": "Palghar",
+            "soi_50k": "E43A15"
+          }
+        }
+      ]
+    },
+    {
+      "id": "bengaluru-suburban-metro",
+      "name": "Bengaluru Suburban Rail (BSRP) & Airport Metro Blue Line",
+      "mode": "suburban_rail_metro",
+      "agency": "K-RIDE / BMRCL",
+      "states": [
+        "Karnataka"
+      ],
+      "length_km": 148.0,
+      "color": "#2E7D6F",
+      "geometry": [
+        [
+          77.571,
+          12.978
+        ],
+        [
+          77.641,
+          12.9905
+        ],
+        [
+          77.68,
+          13.005
+        ],
+        [
+          77.63,
+          13.06
+        ],
+        [
+          77.706,
+          13.1986
+        ]
+      ],
+      "video_slots": [
+        {
+          "slot_id": "blr-01",
+          "corridor_id": "bengaluru-suburban-metro",
+          "segment_title": "Baiyappanahalli\u2013KR Pura\u2013Hebbal Blue Line Viaduct",
+          "lat": 13.005,
+          "lon": 77.68,
+          "creator_id": "open_community_slot",
+          "creator_name": "Open Regional Creator Slot",
+          "status": "seed_corridor_slot",
+          "verified": false,
+          "youtube_video_id": null,
+          "watch_url": null,
+          "timestamp_sec": null,
+          "capture_date": null,
+          "upload_date": null,
+          "search_discovery_url": "https://www.youtube.com/results?search_query=Bengaluru+Namma+Metro+Blue+Line+Airport+drone",
+          "pin_issue_url": "https://github.com/sanh2o/india-geo-harness/issues/new?template=corridor_video_pin.yml&title=%5BVideo+Pin%5D+Bengaluru+Suburban+Rail+%28BSRP%29+%26+Airport+Metro+Blue+Line+%E2%80%94+Baiyappanahalli%E2%80%93KR+Pura%E2%80%93Hebbal+Blue+Line+Viaduct",
+          "catchment_anchor": {
+            "state": "Karnataka",
+            "district_2011": "Bangalore",
+            "pc_2019": "Bangalore North",
+            "soi_50k": "D43R12"
+          }
+        },
+        {
+          "slot_id": "blr-02",
+          "corridor_id": "bengaluru-suburban-metro",
+          "segment_title": "KSR Bengaluru\u2013Yelahanka\u2013Devanahalli BSRP Corridor",
+          "lat": 13.1,
+          "lon": 77.61,
+          "creator_id": "open_community_slot",
+          "creator_name": "Open Regional Creator Slot",
+          "status": "seed_corridor_slot",
+          "verified": false,
+          "youtube_video_id": null,
+          "watch_url": null,
+          "timestamp_sec": null,
+          "capture_date": null,
+          "upload_date": null,
+          "search_discovery_url": "https://www.youtube.com/results?search_query=Bengaluru+Suburban+Rail+BSRP+K-RIDE+progress",
+          "pin_issue_url": "https://github.com/sanh2o/india-geo-harness/issues/new?template=corridor_video_pin.yml&title=%5BVideo+Pin%5D+Bengaluru+Suburban+Rail+%28BSRP%29+%26+Airport+Metro+Blue+Line+%E2%80%94+KSR+Bengaluru%E2%80%93Yelahanka%E2%80%93Devanahalli+BSRP+Corridor",
+          "catchment_anchor": {
+            "state": "Karnataka",
+            "district_2011": "Bangalore",
+            "pc_2019": "Bangalore North",
+            "soi_50k": "D43R12"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mumbai-goa-nh66",
+      "name": "Mumbai\u2013Goa Highway (NH-66 Four-Laning Corridor)",
+      "mode": "coastal_highway",
+      "agency": "MoRTH / NHAI / Maharashtra PWD",
+      "states": [
+        "Maharashtra",
+        "Goa"
+      ],
+      "length_km": 471.0,
+      "color": "#9E5A3C",
+      "geometry": [
+        [
+          73.117,
+          18.989
+        ],
+        [
+          73.245,
+          18.435
+        ],
+        [
+          73.412,
+          17.89
+        ],
+        [
+          73.51,
+          17.533
+        ],
+        [
+          73.55,
+          17.185
+        ],
+        [
+          73.71,
+          16.01
+        ]
+      ],
+      "video_slots": [
+        {
+          "slot_id": "nh66-01",
+          "corridor_id": "mumbai-goa-nh66",
+          "segment_title": "Panvel\u2013Indapur Widening & Nagothane Section",
+          "lat": 18.535,
+          "lon": 73.195,
+          "creator_id": "jaideep_kane",
+          "creator_name": "Jaideep Kane",
+          "status": "seed_corridor_slot",
+          "verified": false,
+          "youtube_video_id": null,
+          "watch_url": null,
+          "timestamp_sec": null,
+          "capture_date": null,
+          "upload_date": null,
+          "search_discovery_url": "https://www.youtube.com/results?search_query=Jaideep+Kane+Mumbai+Goa+Highway+NH66+Panvel+Indapur",
+          "pin_issue_url": "https://github.com/sanh2o/india-geo-harness/issues/new?template=corridor_video_pin.yml&title=%5BVideo+Pin%5D+Mumbai%E2%80%93Goa+Highway+%28NH-66+Four-Laning+Corridor%29+%E2%80%94+Panvel%E2%80%93Indapur+Widening+%26+Nagothane+Section",
+          "catchment_anchor": {
+            "state": "Maharashtra",
+            "district_2011": "Raigarh",
+            "pc_2019": "Raigad",
+            "soi_50k": "E43H02"
+          }
+        },
+        {
+          "slot_id": "nh66-02",
+          "corridor_id": "mumbai-goa-nh66",
+          "segment_title": "Kashedi Ghat Twin Tunnel & Poladpur Bypass",
+          "lat": 17.89,
+          "lon": 73.412,
+          "creator_id": "jaideep_kane",
+          "creator_name": "Jaideep Kane",
+          "status": "seed_corridor_slot",
+          "verified": false,
+          "youtube_video_id": null,
+          "watch_url": null,
+          "timestamp_sec": null,
+          "capture_date": null,
+          "upload_date": null,
+          "search_discovery_url": "https://www.youtube.com/results?search_query=Jaideep+Kane+Kashedi+Ghat+tunnel+Mumbai+Goa+Highway",
+          "pin_issue_url": "https://github.com/sanh2o/india-geo-harness/issues/new?template=corridor_video_pin.yml&title=%5BVideo+Pin%5D+Mumbai%E2%80%93Goa+Highway+%28NH-66+Four-Laning+Corridor%29+%E2%80%94+Kashedi+Ghat+Twin+Tunnel+%26+Poladpur+Bypass",
+          "catchment_anchor": {
+            "state": "Maharashtra",
+            "district_2011": "Raigarh",
+            "pc_2019": "Raigad",
+            "soi_50k": "E43N05"
+          }
+        },
+        {
+          "slot_id": "nh66-03",
+          "corridor_id": "mumbai-goa-nh66",
+          "segment_title": "Chiplun Flyover & Parshuram Ghat Realignment",
+          "lat": 17.533,
+          "lon": 73.51,
+          "creator_id": "jaideep_kane",
+          "creator_name": "Jaideep Kane",
+          "status": "seed_corridor_slot",
+          "verified": false,
+          "youtube_video_id": null,
+          "watch_url": null,
+          "timestamp_sec": null,
+          "capture_date": null,
+          "upload_date": null,
+          "search_discovery_url": "https://www.youtube.com/results?search_query=Jaideep+Kane+Chiplun+Parshuram+Ghat+NH66",
+          "pin_issue_url": "https://github.com/sanh2o/india-geo-harness/issues/new?template=corridor_video_pin.yml&title=%5BVideo+Pin%5D+Mumbai%E2%80%93Goa+Highway+%28NH-66+Four-Laning+Corridor%29+%E2%80%94+Chiplun+Flyover+%26+Parshuram+Ghat+Realignment",
+          "catchment_anchor": {
+            "state": "Maharashtra",
+            "district_2011": "Ratnagiri",
+            "pc_2019": "Ratnagiri-Sindhudurg",
+            "soi_50k": "E43N10"
+          }
+        }
+      ]
+    }
+  ],
+  "issue_pin_url": "https://github.com/sanh2o/india-geo-harness/issues/new?template=corridor_video_pin.yml"
+}

@@ -1,0 +1,67 @@
+name: "Layer C: Pin Geostamped Corridor Video"
+description: "Attach a verified public YouTube video ID, timestamp (?t=seconds), and WGS84 pin to an Indian infrastructure corridor."
+title: "[Video Pin] "
+labels: ["layer-c-corridor-video", "needs-verification"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Pin a public YouTube infrastructure video (e.g., drone/corridor progress footage) to a physical corridor coordinate.
+        **Policy:** IndiaGeoHarness stores metadata, creator attribution, coordinates, and outward YouTube links only — never video files.
+  - type: input
+    id: corridor_id
+    attributes:
+      label: "Corridor ID or Name"
+      description: "Existing corridor slug (e.g., mumbai-coastal-road, atal-setu-mthl, mahsr-bullet-train, mumbai-pune-missing-link, samruddhi-mahamarg, delhi-mumbai-expressway, bengaluru-suburban-metro, mumbai-goa-nh66) or propose a new corridor."
+      placeholder: "mumbai-coastal-road"
+    validations:
+      required: true
+  - type: input
+    id: slot_id
+    attributes:
+      label: "Seed Slot ID (if pinning an existing slot)"
+      placeholder: "mcr-01 (or 'new segment')"
+    validations:
+      required: false
+  - type: input
+    id: creator_name
+    attributes:
+      label: "Creator / Channel Name (Attribution)"
+      placeholder: "Droneman / Jaideep Kane / Saurabh Raut / RS Live / ..."
+    validations:
+      required: true
+  - type: input
+    id: youtube_url
+    attributes:
+      label: "Public YouTube Video URL (with optional &t=seconds timestamp)"
+      placeholder: "https://www.youtube.com/watch?v=...&t=120"
+    validations:
+      required: true
+  - type: input
+    id: coordinates
+    attributes:
+      label: "WGS84 Pin Coordinate Shown in Footage (lat, lon)"
+      placeholder: "19.0176, 72.8162"
+    validations:
+      required: true
+  - type: input
+    id: capture_date
+    attributes:
+      label: "Upload or Capture Date (YYYY-MM-DD)"
+      placeholder: "2026-11-15"
+    validations:
+      required: true
+  - type: textarea
+    id: segment_notes
+    attributes:
+      label: "What Infrastructure Milestone Is Visible?"
+      description: "Brief factual description (e.g., 'Worli arch span deck launch at 02:10')."
+    validations:
+      required: true
+  - type: checkboxes
+    id: attribution_confirm
+    attributes:
+      label: "Attribution & Link-Only Confirmation"
+      options:
+        - label: "I verified this public YouTube URL opens directly and accurately depicts the stated corridor coordinate."
+          required: true

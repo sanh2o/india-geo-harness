@@ -1,0 +1,84 @@
+name: "Layer B: Public Works / Road Tender Record"
+description: "Submit a verified public NIT / awarded tender record anchored to a road or public works corridor."
+title: "[Tender Record] "
+labels: ["layer-b-tender", "needs-verification"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Submit strictly neutral, factual public procurement metadata from an official government tender portal (e.g., eTenders.gov.in, MahaTenders, NHAI/MoRTH).
+        **Guardrails:** Zero allegations or accusatory wording; zero individual bidder PII (no personal emails, mobile numbers, PAN, or Aadhaar).
+  - type: input
+    id: tender_id
+    attributes:
+      label: "Official Tender / NIT ID"
+      placeholder: "2026_MORTH_123456_1"
+    validations:
+      required: true
+  - type: input
+    id: agency
+    attributes:
+      label: "Issuing Agency"
+      placeholder: "MoRTH / NHAI / Maharashtra PWD (NH Division) / MSRDC"
+    validations:
+      required: true
+  - type: input
+    id: work_title
+    attributes:
+      label: "Official Tender Work Title (Verbatim from NIT)"
+    validations:
+      required: true
+  - type: input
+    id: amount_inr_crore
+    attributes:
+      label: "Quoted or Estimated Value (INR Crore)"
+      placeholder: "42.50"
+    validations:
+      required: true
+  - type: dropdown
+    id: cost_basis
+    attributes:
+      label: "Cost Basis"
+      options:
+        - "estimated_nit"
+        - "awarded_contract"
+    validations:
+      required: true
+  - type: input
+    id: published_date
+    attributes:
+      label: "Official Publication / Award Date (YYYY-MM-DD)"
+      placeholder: "2026-10-15"
+    validations:
+      required: true
+  - type: input
+    id: coordinates
+    attributes:
+      label: "Corridor Anchor Coordinate (lat, lon) & Chainage"
+      placeholder: "17.8900, 73.4120 — NH-66 Kashedi Ghat km 152-160"
+    validations:
+      required: true
+  - type: dropdown
+    id: geocoding_confidence
+    attributes:
+      label: "Geocoding Confidence"
+      options:
+        - "exact_chainage"
+        - "corridor_match"
+        - "approximate"
+    validations:
+      required: true
+  - type: input
+    id: source_url
+    attributes:
+      label: "Official Portal / NIT Source URL"
+      placeholder: "https://etenders.gov.in/..."
+    validations:
+      required: true
+  - type: checkboxes
+    id: neutral_policy
+    attributes:
+      label: "Neutrality & Privacy Confirmation"
+      options:
+        - label: "Contains strictly neutral public NIT facts (zero allegations, zero individual bidder PII)."
+          required: true
