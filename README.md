@@ -20,6 +20,10 @@ Static, open-data geospatial harness for India uniting Copernicus elevation data
 4. **Pan-India DEM, OSM Spine & Counterfactual Labs:**
    - Copernicus GLO-90 (90 m) & GLO-30 (30 m) elevation sampling, straight-line tunnel overburden & pumping energy transects, and the Kutch–Rajasthan Reverse River desalination physics simulator.
 
+5. **30 m Copernicus GLO-30 2D Flood Screening Engine (`geoharness/hydro2d.py`):**
+   - In-memory hydrologically-connected coastal inundation + 2D explicit Manning diffusive-wave surge routing (`scripts/run_hydro2d_mumbai.py`).
+   - Greater Mumbai screening benchmark (`docs/HYDRO2D_G30_REPORT.md`, `data/hydro2d_mumbai_glo30.json`): at `+2.5 m` tide, naive bathtub gives `97.82 km²` vs `64.06 km²` ocean-connected (`34.5%` isolated inland low pockets) vs `22.44 km²` 2D dynamic surge (`n=0.045`, 3-hr tide).
+
 ## Vetted Community Contribution Loop
 
 All additions enter through structured GitHub Issue Forms and require human review before merging:

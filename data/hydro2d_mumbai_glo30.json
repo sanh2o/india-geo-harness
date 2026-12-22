@@ -1,0 +1,129 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-21T21:31:05Z",
+  "elapsed_s": 46.99,
+  "region": "Greater Mumbai (18.88-19.32 N, 72.77-73.02 E)",
+  "dem_meta": {
+    "tiles": [
+      "Copernicus_DSM_COG_10_N18_00_E072_00_DEM.tif",
+      "Copernicus_DSM_COG_10_N18_00_E073_00_DEM.tif",
+      "Copernicus_DSM_COG_10_N19_00_E072_00_DEM.tif",
+      "Copernicus_DSM_COG_10_N19_00_E073_00_DEM.tif"
+    ],
+    "shape": [
+      1584,
+      900
+    ],
+    "bbox": [
+      72.77,
+      18.88,
+      73.02,
+      19.32
+    ],
+    "dx_m": 29.22,
+    "dy_m": 30.706,
+    "cell_area_m2": 897.21,
+    "ram_mb": 5.44,
+    "valid_land_km2": 848.09,
+    "ocean_km2": 428.75
+  },
+  "depression_storage": {
+    "threshold_m": 0.25,
+    "depression_area_km2": 291.09,
+    "depression_volume_mm3": 49915.9,
+    "max_depth_m": 482.89
+  },
+  "static_vs_connected_levels": [
+    {
+      "level_m": 2.5,
+      "bathtub_area_km2": 97.82,
+      "bathtub_pct_land": 11.53,
+      "bathtub_vol_mm3": 60.81,
+      "ocean_connected_area_km2": 64.06,
+      "ocean_connected_pct_land": 7.55,
+      "ocean_connected_vol_mm3": 42.86,
+      "isolated_inland_low_km2": 33.76,
+      "isolated_share_of_bathtub_pct": 34.51
+    },
+    {
+      "level_m": 3.0,
+      "bathtub_area_km2": 133.26,
+      "bathtub_pct_land": 15.71,
+      "bathtub_vol_mm3": 118.88,
+      "ocean_connected_area_km2": 97.56,
+      "ocean_connected_pct_land": 11.5,
+      "ocean_connected_vol_mm3": 93.77,
+      "isolated_inland_low_km2": 35.7,
+      "isolated_share_of_bathtub_pct": 26.79
+    },
+    {
+      "level_m": 3.5,
+      "bathtub_area_km2": 160.03,
+      "bathtub_pct_land": 18.87,
+      "bathtub_vol_mm3": 192.32,
+      "ocean_connected_area_km2": 124.28,
+      "ocean_connected_pct_land": 14.65,
+      "ocean_connected_vol_mm3": 161.74,
+      "isolated_inland_low_km2": 35.75,
+      "isolated_share_of_bathtub_pct": 22.34
+    },
+    {
+      "level_m": 4.0,
+      "bathtub_area_km2": 185.17,
+      "bathtub_pct_land": 21.83,
+      "bathtub_vol_mm3": 278.56,
+      "ocean_connected_area_km2": 154.78,
+      "ocean_connected_pct_land": 18.25,
+      "ocean_connected_vol_mm3": 248.08,
+      "isolated_inland_low_km2": 30.39,
+      "isolated_share_of_bathtub_pct": 16.41
+    }
+  ],
+  "diffusive_wave_2d": [
+    {
+      "peak_level_m": 2.5,
+      "duration_s": 10800.0,
+      "grid_shape": [
+        792,
+        450
+      ],
+      "cell_size_m": [
+        58.44,
+        61.41
+      ],
+      "dt_s": 9.0,
+      "steps": 1200,
+      "manning_n": 0.045,
+      "dynamic_inundated_km2": 22.44,
+      "static_connected_km2": 60.84,
+      "attenuation_ratio": 0.369,
+      "peak_volume_mm3": 15.32,
+      "mean_depth_m": 0.683,
+      "p95_depth_m": 1.764,
+      "max_depth_m": 2.488
+    },
+    {
+      "peak_level_m": 3.5,
+      "duration_s": 10800.0,
+      "grid_shape": [
+        792,
+        450
+      ],
+      "cell_size_m": [
+        58.44,
+        61.41
+      ],
+      "dt_s": 9.0,
+      "steps": 1200,
+      "manning_n": 0.045,
+      "dynamic_inundated_km2": 59.13,
+      "static_connected_km2": 132.75,
+      "attenuation_ratio": 0.445,
+      "peak_volume_mm3": 58.9,
+      "mean_depth_m": 0.996,
+      "p95_depth_m": 2.353,
+      "max_depth_m": 3.488
+    }
+  ],
+  "disclaimer": "Copernicus GLO-30 DSM screening hydrology (excludes seawalls, flap gates, and urban drains). Not an operational flood-warning product."
+}
