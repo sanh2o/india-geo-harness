@@ -1,5 +1,7 @@
 # IndiaGeoHarness — Pan-India DEM, Civic Catchment Resolver & Infrastructure Spine
 
+> **Sources:** Copernicus DEM, OpenStreetMap, IMD, DataMeet. **Limits:** heights include trees and buildings, and some boundaries date from 2011; for study only, not for survey, legal or engineering use.
+
 Static, open-data geospatial harness for India uniting Copernicus elevation data, OSM infrastructure corridors, IMD climate surfaces, interactive tunnel/desalination counterfactuals, and **v2 Civic Geospatial Transparency layers**.
 
 - **Live Explorer (GitHub Pages):** https://sanh2o.github.io/india-geo-harness/
